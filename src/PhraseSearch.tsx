@@ -1,4 +1,5 @@
 import {useEffect,useMemo,useState,type FormEvent} from 'react';
+import {takeHint} from './searchHint';
 import {bibleHubUrl} from './bibleLink';
 import './phrase.css';
 
@@ -51,15 +52,16 @@ function Hl({text,qt,mode,syn}:{text:string,qt:string[],mode:Mode,syn:boolean}){
 
 function Engine({kind,active}:{kind:'bible'|'quran',active:boolean}){
  const isQ=kind==='quran';
+ const [h0]=useState(()=>takeHint(isQ?'phraseQuran':'phraseSearch'));
  const [tr,setTr]=useState<'bsb'|'kjv'>('bsb');
  const [syn,setSyn]=useState(true);
  const [data,setData]=useState<any>(null);
  const [err,setErr]=useState('');
- const [input,setInput]=useState('');
- const [q,setQ]=useState('');
+ const [input,setInput]=useState(h0?.q||'');
+ const [q,setQ]=useState(h0?.q||'');
  const [test,setTest]=useState<'all'|'ot'|'nt'>('all');
- const [book,setBook]=useState('all');
- const [surah,setSurah]=useState('all');
+ const [book,setBook]=useState(!isQ&&h0?.key?h0.key:'all');
+ const [surah,setSurah]=useState(h0?.surah||'all');
  const [ctx,setCtx]=useState(3);
  const [shown,setShown]=useState(40);
  const [open,setOpen]=useState<Record<string,boolean>>({});

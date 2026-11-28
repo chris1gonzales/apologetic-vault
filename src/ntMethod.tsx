@@ -1,5 +1,6 @@
 import {useMemo,useState} from 'react';
 import {useUrlTab} from './urlState';
+import {takeKey} from './searchHint';
 import {bibleHubUrl} from './bibleLink';
 import './ntMethod.css';
 type B='checked'|'secondary'|'verify';
@@ -57,7 +58,7 @@ export const ntMethodSearch={parts,views,variants};
 const Refs=({refs}:{refs:string[]})=><div className="ntm-refs">{refs.map(r=>{const u=bibleHubUrl(r);return u?<a key={r} href={u} target="_blank" rel="noopener noreferrer">{r} ↗</a>:<span key={r}>{r}</span>})}</div>;
 export default function NTMethod(){
 const [tab,setTab]=useUrlTab<'study'|'views'|'variants'|'sources'>('study',['study','views','variants','sources']);
-const [active,setActive]=useState('what');const [q,setQ]=useState('');
+const [active,setActive]=useState(()=>takeKey('ntMethod')||'what');const [q,setQ]=useState('');
 const matches=useMemo(()=>parts.filter(p=>[p.title,p.sub,...p.body,p.differ].join(' ').toLowerCase().includes(q.toLowerCase())),[q]);
 const part=parts.find(p=>p.id===active)||parts[0];
 return <div className="ntm"><div className="page-head"><span className="eyebrow">MANUSCRIPTS · NEW TESTAMENT</span><h1>How New Testament textual criticism works</h1><p>The witnesses, the two kinds of evidence, the text-types, one worked example and the Reformed approach. Scripture is the final authority; scholarly views are stated with where they differ.</p></div>

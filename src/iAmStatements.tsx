@@ -1,5 +1,6 @@
 import {useMemo,useState} from 'react';
 import {useUrlTab} from './urlState';
+import {takeKey} from './searchHint';
 import {bibleHubUrl} from './bibleLink';
 import './iAm.css';
 type B='checked'|'secondary'|'verify';
@@ -65,7 +66,7 @@ export const iAmSearch={parts,lxx,objections};
 const Refs=({refs}:{refs:string[]})=><div className="iam-refs">{refs.map(r=>{const u=bibleHubUrl(r);return u?<a key={r} href={u} target="_blank" rel="noopener noreferrer">{r} ↗</a>:<span key={r}>{r}</span>})}</div>;
 export default function IAmStatements(){
 const [tab,setTab]=useUrlTab<'study'|'lxx'|'objections'|'sources'>('study',['study','lxx','objections','sources']);
-const [active,setActive]=useState('start');const [q,setQ]=useState('');
+const [active,setActive]=useState(()=>takeKey('iAm')||'start');const [q,setQ]=useState('');
 const matches=useMemo(()=>parts.filter(p=>[p.title,p.sub,...p.body,...(p.rows||[]).map(r=>r.say+' '+r.ot)].join(' ').toLowerCase().includes(q.toLowerCase())),[q]);
 const part=parts.find(p=>p.id===active)||parts[0];
 return <div className="iam"><div className="page-head"><span className="eyebrow">DEITY OF CHRIST · JOHN’S GOSPEL</span><h1>Jesus’ “I am” statements</h1><p>The seven sayings with a predicate, the sayings without one, and a comparison with the Greek Old Testament (Septuagint). Scripture is the final authority; scholarly views are stated with what each rests on.</p></div>

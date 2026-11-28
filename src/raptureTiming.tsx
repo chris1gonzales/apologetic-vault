@@ -1,5 +1,6 @@
 import {useState} from 'react';
 import {useUrlTab} from './urlState';
+import {takeKey} from './searchHint';
 import {bibleHubUrl} from './bibleLink';
 import './raptureTiming.css';
 type B='checked'|'secondary'|'verify';
@@ -49,7 +50,7 @@ export const raptureSearch={views,passages,history,puritans};
 const Refs=({refs}:{refs:string[]})=><div className="rpt-refs">{refs.map(r=>{const u=bibleHubUrl(r);return u?<a key={r} href={u} target="_blank" rel="noopener noreferrer">{r} ↗</a>:<span key={r}>{r}</span>})}</div>;
 export default function RaptureTiming(){
 const [tab,setTab]=useUrlTab<'views'|'passages'|'history'|'puritans'|'sources'>('views',['views','passages','history','puritans','sources']);
-const [open,setOpen]=useState('pre');const v=views.find(x=>x.id===open)||views[0];
+const [open,setOpen]=useState(()=>takeKey('rapture')||'pre');const v=views.find(x=>x.id===open)||views[0];
 return <div className="rpt"><div className="page-head"><span className="eyebrow">THEOLOGY · LAST THINGS</span><h1>The timing of the rapture</h1><p>Five positions, each stated by its own defenders, with its main difficulty. Scripture is the final authority; the 1689 Confession does not name a timing, so this is a matter on which Reformed Baptists differ.</p></div>
 <div className="rpt-tabs" role="tablist" aria-label="Rapture timing views">{([['views','Views'],['passages','Passages'],['history','History'],['puritans','Puritans & Confession'],['sources','Sources']] as const).map(([id,l])=><button key={id} role="tab" aria-selected={tab===id} className={tab===id?'active':''} onClick={()=>setTab(id)}>{l}</button>)}</div>
 {tab==='views'&&<div className="rpt-layout"><aside className="rpt-index panel">{views.map(x=><button key={x.id} className={open===x.id?'active':''} onClick={()=>setOpen(x.id)}>{x.name}</button>)}</aside>
