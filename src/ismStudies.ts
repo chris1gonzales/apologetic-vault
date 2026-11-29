@@ -108,4 +108,55 @@ links:[
 {t:'McCallum: Optimistic Secular Humanism (Christian critique)',u:'https://monergism.com/node/563012',b:'secondary'},
 {t:'Humanist Manifesto (overview)',u:'https://en.wikipedia.org/wiki/Humanist_Manifesto',b:'verify'}]}
 
+,{id:'ism-materialism',title:'Materialism and Physicalism: Understanding and Answering Them',module:'apologetics',
+summary:'What materialism and physicalism claim, why they appeal, where the knowledge argument and the hard problem press, and how to talk with kindness and honesty.',
+passages:['Genesis 2:7','Psalm 139:13–14','Colossians 1:16–17','1 Corinthians 15:42–44'],
+sections:[
+{heading:'What it claims',body:'Materialism, often now called physicalism, holds that everything that exists is physical or depends on the physical. The IEP notes that physicalism is widely accepted among philosophers, though some doubt that conscious experience is physical (secondary source). Ask what the person means by “physical”; the term is harder to pin down than it looks (verify details before citing).'},
+{heading:'Why people hold it',body:'Science has explained many things physically, brain damage changes persons, and a physical world seems simpler than a divided one. These are real reasons, often held by caring people who work with suffering patients.'},
+{heading:'What Scripture says',body:'Scripture says God made the physical world and called it good, formed man from the dust and gave him life (Genesis 2:7), and promises bodily resurrection (1 Corinthians 15). So Christianity honors matter and the body. It also speaks of persons as more than what the lab measures, and Christians explain how in different ways.'},
+{heading:'Where the view is pressed',body:'Jackson’s knowledge argument (Mary’s room) claims that someone who knew every physical fact about color would still learn something new on seeing red. Many physicalists reply with the ability hypothesis or similar answers, and Jackson himself later changed his mind (IEP, Stanford; secondary sources). So present it as a serious challenge, not a proof. Van Til’s point (Apologetics syllabus, ch. 4) is that no one reasons from neutral ground, so compare what each worldview can account for.'},
+{heading:'Fair replies',body:'Brain damage: dependence on the brain does not by itself prove identity; honor the person’s experience first. Free will and neuroscience: ask what is meant, and note that the experiments are disputed; Reformed writers affirm God’s decree and human responsibility together (1689 ch. 3 and 9; verify). AI consciousness: separate processing from experience. “Faith is brain chemistry”: all beliefs have brain causes, so how a belief arises does not settle whether it is true.'},
+{heading:'Mistakes to avoid',body:'Do not say neuroscience has explained nothing, do not claim the soul is proven, do not use gap arguments, and do not press arguments on a grieving or caring person before listening. Do not claim certainty about how body and soul fit; Christians differ.'},
+practice('Materialism')],
+sources:['IEP: The Knowledge Argument Against Physicalism (secondary)','Stanford Encyclopedia: Qualia: The Knowledge Argument and Physicalism (secondary; verify)','Van Til, Apologetics (1959 syllabus), ch. 4 (read in part; OCR scan)'],
+tags:['materialism','physicalism','knowledge argument','Mary','consciousness','free will','worldview','Van Til'],
+links:[
+{t:'IEP: The Knowledge Argument Against Physicalism',u:'https://iep.utm.edu/know-arg/',b:'secondary'},
+{t:'Stanford Encyclopedia: Qualia: The Knowledge Argument',u:'https://plato.stanford.edu/entries/qualia-knowledge/',b:'secondary'},
+{t:'Stanford Encyclopedia: Physicalism (overview)',u:'https://plato.stanford.edu/entries/physicalism/',b:'verify'}]}
+
+,{id:'ism-scientism',title:'Scientism: Understanding and Answering It',module:'apologetics',
+summary:'What people mean when they say only science gives knowledge, why the label is mostly used by critics, and how to affirm science while asking fair questions.',
+passages:['Psalm 19:1','Proverbs 1:7','Colossians 2:2–3','Acts 17:11'],
+sections:[
+{heading:'What it claims',body:'Scientism is often described as the view that all real knowledge is scientific knowledge. The IEP notes that the term is mostly used derogatively and that few people defend it by name, and a 2020 paper argues the main critiques rely on an uncharitable definition (secondary sources). So start from what the person actually says, such as “only science gives knowledge” or “if you cannot measure it, it is not real.”'},
+{heading:'Why people hold it',body:'Science’s success is real, and people who work with data and experiments naturally trust it. Many have also seen religion misused. Affirm the good before asking questions.'},
+{heading:'What Scripture says',body:'Scripture honors the study of creation (Psalm 19:1; 111:2; Proverbs 25:2) and teaches that wisdom begins with the fear of the Lord (Proverbs 1:7) and that all treasures of wisdom are in Christ (Colossians 2:2–3). Christianity does not oppose science; it gives reason to expect an ordered world that minds can know.'},
+{heading:'Fair questions',body:'Is the claim “only science gives knowledge” itself a scientific result? (The IEP lists logical circularity among critiques; defenders reply.) Do we know history, love, and that cruelty is wrong by a scientific method? Do definitions such as “justice” come before measurement? Van Til (Apologetics syllabus, ch. 4) cites A. E. Taylor on the uniformity of nature: science assumes what it cannot itself prove. Present this as a question, not a trap.'},
+{heading:'Science, history, and morality',body:'Different questions call for different evidence. On the church and science, historians debate the “warfare” thesis, and Galileo’s case was a real conflict that is often over-simplified (verify specifics). On morality, explaining how we judge does not by itself justify what we ought to do; critics of proposals to define right as flourishing say that the choice of standard is itself a moral premise (verify attributions).'},
+{heading:'Mistakes to avoid',body:'Do not say “self-refuting” as a gotcha, do not belittle scientists, do not deny evolution as a slogan (Christians differ on origins), and do not say science cannot touch morality. Do not argue against a strawman; many who sound like this hold milder versions.'},
+practice('Scientism')],
+sources:['IEP: Scientism (secondary)','Karisto and others on charitable definitions of scientism (secondary; advocate-leaning)','Van Til, Apologetics (1959 syllabus), ch. 4 (read in part; OCR scan)'],
+tags:['scientism','science','knowledge','epistemology','Galileo','morality','worldview','Van Til'],
+links:[
+{t:'IEP: Scientism',u:'https://iep.utm.edu/scientism/',b:'secondary'},
+{t:'Charitable definitions of scientism (paper)',u:'https://philarchive.org/archive/HIEHNT',b:'secondary'}]}
+
+,{id:'ism-dualism',title:'Dualism: Two Different Meanings',module:'apologetics',
+summary:'Keeps apart mind-body dualism (soul and body) and theological dualism (two equal powers of good and evil), and shows how Christianity answers each.',
+passages:['Genesis 2:7','Matthew 10:28','2 Corinthians 5:6–8','Colossians 2:15'],
+sections:[
+{heading:'Two meanings of one word',body:'The Stanford entry defines mind-body dualism, the view that the mental and the physical are distinct, and notes that in theology “dualism” means independent, roughly equal powers of Good and Evil (secondary source). These are different questions. Say which one is meant before answering.'},
+{heading:'Mind-body dualism: the question',body:'The classic objection from Descartes’ day is how two things as different as thought and extension could interact (Stanford). It is a real difficulty, not a knockdown. The premise that the physical world is causally closed is itself philosophical (verify before citing). Physicalism has its own hard problem with experience.'},
+{heading:'What Scripture says about persons',body:'Genesis 2:7 describes man formed from dust and given life. Scripture speaks of soul and spirit, of being with the Lord after death (Luke 23:43; 2 Corinthians 5:8; Philippians 1:23), and of the hope of bodily resurrection (1 Corinthians 15). The 1689 Confession (ch. 31) speaks of the soul after death and the resurrection of the body (verify wording). Christians explain the relation in different ways, and some scholars debate how far Greek ideas shaped later teaching; verify before claiming. Most stress that we are embodied persons, not ghosts in machines.'},
+{heading:'Theological dualism: the answer',body:'Christianity rejects two equal powers. There is one God, creator of everything including the angels; Satan is a created being who rebelled and is defeated (Colossians 1:16; 2:15). Scripture does not give a full explanation of why evil is allowed, and it points to the cross. Teachings that matter is evil, as in some ancient groups, were rejected by the church (verify history); God called creation good, and the problem is sin, not matter.'},
+{heading:'Mistakes to avoid',body:'Do not mix the two senses, do not describe the soul as a ghost, do not treat the body as a shell, do not offer a tidy answer to evil, and do not claim a settled explanation of how soul and body interact.'},
+practice('Dualism')],
+sources:['Stanford Encyclopedia: Dualism (secondary)','Stanford Encyclopedia: Physicalism (verify)','1689 Baptist Confession, ch. 31 (verify wording)'],
+tags:['dualism','mind','soul','body','Descartes','two powers','Gnosticism','resurrection','worldview'],
+links:[
+{t:'Stanford Encyclopedia: Dualism',u:'https://plato.stanford.edu/entries/dualism/',b:'secondary'},
+{t:'Stanford Encyclopedia: Physicalism (overview)',u:'https://plato.stanford.edu/entries/physicalism/',b:'verify'}]}
+
 ];

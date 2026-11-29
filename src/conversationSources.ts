@@ -18,5 +18,11 @@ export const S:Record<string,Src>={
   ahaHumanism:{t:"American Humanist Association: what is humanism (advocate)",u:"https://americanhumanist.org/what-is-humanism/edwords-what-is-humanism/",b:"secondary"},
   mccallumHumanism:{t:"McCallum, Optimistic Secular Humanism (Christian critique, Monergism)",u:"https://monergism.com/node/563012",b:"secondary"},
   humanistManifesto:{t:"Humanist Manifesto I, II, III (overview)",u:"https://en.wikipedia.org/wiki/Humanist_Manifesto",b:"verify"},
+  sepPhysicalism:{t:"Stanford Encyclopedia: Physicalism (overview)",u:"https://plato.stanford.edu/entries/physicalism/",b:"verify"},
+  iepKnowledge:{t:"IEP: The Knowledge Argument Against Physicalism (Jackson’s Mary; Jackson’s later retraction)",u:"https://iep.utm.edu/know-arg/",b:"secondary"},
+  sepQualia:{t:"Stanford Encyclopedia: Qualia: The Knowledge Argument",u:"https://plato.stanford.edu/entries/qualia-knowledge/",b:"secondary"},
+  iepScientism:{t:"IEP: Scientism (definitions, defenses, critiques)",u:"https://iep.utm.edu/scientism/",b:"secondary"},
+  karistoScientism:{t:"Karisto et al.: critiques of scientism and charitable definitions (advocate-leaning)",u:"https://philarchive.org/archive/HIEHNT",b:"secondary"},
+  sepDualism:{t:"Stanford Encyclopedia: Dualism (mind and body; also the theological sense)",u:"https://plato.stanford.edu/entries/dualism/",b:"secondary"},
   tag:{t:"Transcendental argument for the existence of God (overview, includes critics)",u:"https://en.wikipedia.org/wiki/Transcendental_argument_for_the_existence_of_God",b:"verify"}
 };
