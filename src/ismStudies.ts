@@ -1,5 +1,5 @@
 import type{Study}from './data';
-// Worldview studies (v3.60). Original summaries, paraphrased. Source status: Secondary or Verify unless a link says Checked.
+// Worldview studies (v3.61). Original summaries, paraphrased. Source status: Secondary or Verify unless a link says Checked.
 const practice=(ism:string)=>({heading:'Practice this study',body:'Open Apologetics Simulator, choose the Conversations tab, and filter by '+ism+'. Each conversation has branching replies and a debrief. They are curated scripts, not AI-generated.'});
 export const ismStudies:Study[]=[
 {id:'ism-atheism',title:'Atheism: Understanding and Answering It',module:'apologetics',
@@ -56,4 +56,56 @@ sources:['Stanford Encyclopedia: Atheism and Agnosticism (definitions; secondary
 tags:['agnosticism','worldview','unknowable','evidence','Van Til','apologetics','humility'],
 links:[
 {t:'Stanford Encyclopedia: Atheism and Agnosticism',u:'https://plato.stanford.edu/entries/atheism-agnosticism/',b:'secondary'}]}
+,{id:'ism-relativism',title:'Relativism and Postmodern Thought: Understanding and Answering Them',module:'apologetics',
+summary:'What relativism claims, the difference between cultures disagreeing and there being no truth, and how to talk about tolerance, interpretation, and “truth for you”.',
+passages:['John 8:32','John 14:6','Romans 2:14–15','Ephesians 4:15'],
+sections:[
+{heading:'What it claims',body:'Relativism says that truth, knowledge, or morality is relative to a person, culture, or framework. Philosophers separate descriptive relativism (people and cultures differ) from metaethical or normative relativism (there is no truth beyond the framework). Postmodern thought, in its common forms, adds that claims to truth are tied to power and perspective. Stanford’s overview notes that relativism is attributed to others far more often than it is professed, and that serious philosophers defend some forms of it (such as Harman, Prinz and Wong). Do not assume the person holds the strong version.'},
+{heading:'Why people hold it',body:'Cultural diversity, the history of misused authority, the experience of changing scientific theories, a wish to be tolerant, and unease with arrogance all push people toward it. Many “relativists” simply mean “I don’t want to be pushy” or “I’m not sure.” Treat those as honest motives.'},
+{heading:'What Scripture says',body:'Scripture presents truth as grounded in God and revealed (John 14:6; John 17:17), and speaks of a law written on every heart (Romans 2:14–15). It also calls believers to speak the truth in love (Ephesians 4:15), to be humble (1 Peter 3:15–16), and to expect people to suppress what they know (Romans 1:18). It does not teach that every claim of truth is a power play, nor that we should refuse to say anything is wrong.'},
+{heading:'The presuppositional lens (Van Til)',body:'Van Til’s Apologetics syllabus (1959) argues that no one reasons from neutral ground (ch. 4), and that modern thought swings between rationalism and irrationalism, with chance as the ultimate (ch. 5). A fair use: grant the true insight (no one speaks from nowhere), then ask whether that means there is no truth. These claims are Secondary or Verify, and the self-refutation point should be used gently; Stanford’s treatment shows it is not a simple knockout.'},
+{heading:'Fair replies to common claims',body:'“True for you”: ask what the person means (belief, or no fact). “Who are you to judge?”: grant that God is judge, then use a case nearly everyone shares. “Every culture differs”: separate disagreement from the absence of truth. “No absolute truth”: ask, curiously, how he holds that. “All truth is power”: grant the history of abuse and ask about the basis of the protest. “Just your interpretation”: give a method (words, context, author, whole of Scripture). “Tolerance”: distinguish respect for people from agreeing with all beliefs. “Science changes”: separate changing knowledge from changing truth.'},
+{heading:'Mistakes to avoid',body:'Do not open with “self-refuting” as a gotcha, do not caricature, do not start with hot-button topics, do not claim the Bible is equally clear everywhere, and do not use Hitler as an argument. Do not assume a relativist is immoral; many are kind and principled.'},
+{heading:'Practice this study',body:'Open Apologetics Simulator, choose the Conversations tab, and filter by Relativism. Each conversation has branching replies and a debrief. They are curated scripts, not AI-generated.'}],
+sources:['Stanford Encyclopedia of Philosophy: Moral Relativism (read in part; secondary)','Van Til, Apologetics (1959 syllabus), chs. 4 and 5 (read in part; OCR scan)'],
+tags:['relativism','postmodernism','tolerance','truth','interpretation','Van Til','apologetics','worldview'],
+links:[
+{t:'Stanford Encyclopedia: Moral Relativism',u:'https://plato.stanford.edu/entries/moral-relativism/',b:'secondary'}]},
+
+{id:'ism-nihilism',title:'Nihilism: Understanding and Answering It',module:'apologetics',
+summary:'Moral, existential, and other nihilisms, why some people drift into it, and how to respond with presence first and arguments in their season.',
+passages:['Ecclesiastes 1:2','Psalm 8:3–5','Matthew 11:28–30','Genesis 1:27'],
+sections:[
+{heading:'What it claims',body:'“Nihilism” is not one view. Joyce’s encyclopedia entry (secondary) distinguishes moral nihilism (often tied to J. L. Mackie’s error theory: moral claims systematically fail to be true), existential nihilism (life has no meaning or purpose), and political nihilism. Some philosophers also treat non-cognitivism as moral nihilism. Ask which one the person means; the right response differs.'},
+{heading:'Why people hold it',body:'Intellectual arguments (such as Mackie’s argument that objective moral properties would be strange in a natural world), a sense of the universe’s vastness, grief, exhaustion, and loss of enjoyment all lead people to say nothing matters. Some are debating; some are tired or hurting.'},
+{heading:'Care first',body:'If someone says nothing matters in a flat, tired way, listen before you argue. Ask calmly and directly whether they have thoughts of hurting themselves or not wanting to be here. If they do, stay with them and help them reach a crisis line (in the US, call or text 988) or emergency services. Encourage professional help without diagnosing. Do not minimize, promise outcomes you cannot guarantee, or prescribe prayer as a fix. Argument belongs to a later conversation.'},
+{heading:'What Scripture says',body:'Ecclesiastes names the vanity of life “under the sun” honestly and still calls us to fear God and enjoy His gifts (Ecclesiastes 2:24–25; 12:13–14). The Psalms contain lament (Psalm 88). Psalm 8 answers the sense of cosmic smallness: human beings are made in God’s image and crowned with honor. Christ invites the weary (Matthew 11:28–30).'},
+{heading:'Fair replies to common claims',body:'Moral nihilism (Mackie): know the argument, compare the costs of worldviews, and ask how the person lives it; sources here are Secondary or Verify. Cosmic accident: join the awe, note that worth is not a function of size, and ask where love and wonder come from on his view. “Create your own meaning”: take Camus and Sartre seriously, ask whether such meaning holds in hard times and whether there is a standard for comparing meanings. “Nothing matters, so enjoy”: Ecclesiastes shows enjoyment is a gift with limits; ask gently about the crash.'},
+{heading:'Mistakes to avoid',body:'Do not argue at a person in pain. Do not use atrocities as debating points casually. Do not mistake moral nihilism for immorality; many hold it and live decently. Do not promise that everything will be fine.'},
+{heading:'Practice this study',body:'Open Apologetics Simulator, choose the Conversations tab, and filter by Nihilism. Two of the conversations involve a low or burned-out friend; they model care first. If anyone mentions ending their life, stop the exercise and help them reach 988 (US) or emergency services. The conversations are curated scripts, not AI-generated.'}],
+sources:['Joyce, Nihilism (International Encyclopedia of Ethics, 2013; abstract read)','Mackie’s error theory (secondary overview; verify)','Van Til, Apologetics (1959 syllabus), ch. 5 (read in part; OCR scan)'],
+tags:['nihilism','meaning','error theory','Mackie','existentialism','Camus','Sartre','care','apologetics'],
+links:[
+{t:'Joyce, Nihilism (abstract)',u:'https://philpapers.org/rec/JOYN',b:'secondary'},
+{t:'Moral nihilism / error theory (overview)',u:'https://en.wikipedia.org/wiki/Moral_nihilism',b:'verify'}]},
+
+{id:'ism-humanism',title:'Secular Humanism: Understanding and Answering It',module:'apologetics',
+summary:'What secular humanists affirm, why many are kind and principled, and how to compare the grounds of human dignity, progress, and ethics.',
+passages:['Genesis 1:26–27','Psalm 8:4–6','Jeremiah 17:9','Matthew 25:35–40'],
+sections:[
+{heading:'What it claims',body:'Humanist Manifesto III (2003) describes humanism as a progressive philosophy of life that, without supernaturalism, affirms our ability and responsibility to lead ethical lives of personal fulfillment that aspire to the greater good of humanity (quoted by an advocate summary). Humanism has religious and secular streams; Manifestos I (1933), II (1973) and III (2003) differ. Ask which the person means, and read the document before quoting it.'},
+{heading:'Why people hold it',body:'Many humanists value reason, science, compassion, human rights, and cooperation, and have often seen religion misused. Many do real good: feeding the hungry, tutoring, advocating for the vulnerable. Treat the good as real; Scripture speaks of common grace (Matthew 5:45; Romans 2:14–15).'},
+{heading:'What Scripture says',body:'Scripture grounds human dignity in being made in God’s image (Genesis 1:26–27; Genesis 9:6), calls us to love our neighbor (Matthew 22:39; Matthew 25:35–40), and diagnoses the human heart as deceitful (Jeremiah 17:9). It does not teach that unbelievers can do no good in any sense, but that no one’s good earns salvation.'},
+{heading:'The comparison to make',body:'Rather than debate labels, compare grounds. What makes human beings worth caring for: a shared value, capacities, or the image of God? Can a shared value protect someone whom society excludes? Can science alone tell us what ought to be done (is versus ought)? Does knowledge guarantee goodness? Christian critics such as McCallum (secondary) press these points; read advocates (AHA) and critics. Van Til (Apologetics syllabus, ch. 4) says no one is neutral; a fair use is to ask everyone to name their starting points.'},
+{heading:'Fair replies to common claims',body:'“Good without God”: honor the good and ask what grounds dignity. “Reason, science and compassion are enough”: affirm all three and ask about obligation. “Humanity is progressing”: grant the gains and ask whether knowledge guarantees goodness. “Religion should stay private”: distinguish the state not coercing belief from the claim that policy is neutral. “Humanists do more good”: grant what is fair and serve without strings. “Dignity without a Creator”: give an argument and ask hard questions about trait-based accounts, with respect.'},
+{heading:'Mistakes to avoid',body:'Do not call humanist good works “filthy rags.” Do not equate secularism with atheism. Do not compare opponents to Nazis. Do not claim that humanism led to atrocities without distinction. Do not quote a manifesto without verifying the wording.'},
+{heading:'Practice this study',body:'Open Apologetics Simulator, choose the Conversations tab, and filter by Secular humanism. Each conversation has branching replies and a debrief. They are curated scripts, not AI-generated.'}],
+sources:['Humanist Manifesto III, as quoted in an advocate summary (secondary; verify wording)','American Humanist Association, what is humanism (advocate)','McCallum, Optimistic Secular Humanism (Christian critique)','Van Til, Apologetics (1959 syllabus), ch. 4 (read in part; OCR scan)'],
+tags:['secular humanism','humanism','human dignity','ethics','progress','secularism','apologetics','worldview'],
+links:[
+{t:'Humanism as a belief system (quotes Manifesto III) (advocate summary)',u:'https://pluralism.org/humanism-as-a-belief-system',b:'secondary'},
+{t:'American Humanist Association: what is humanism (advocate)',u:'https://americanhumanist.org/what-is-humanism/edwords-what-is-humanism/',b:'secondary'},
+{t:'McCallum: Optimistic Secular Humanism (Christian critique)',u:'https://monergism.com/node/563012',b:'secondary'},
+{t:'Humanist Manifesto (overview)',u:'https://en.wikipedia.org/wiki/Humanist_Manifesto',b:'verify'}]}
+
 ];

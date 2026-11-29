@@ -11,5 +11,12 @@ export const S:Record<string,Src>={
   frameBahnsen:{t:"Frame on the Bahnsen–Stein debate",u:"https://frame-poythress.org/bahnsen-at-the-stein-debate/",b:"secondary"},
   eaan:{t:"Evolutionary argument against naturalism (overview; Plantinga, 1993)",u:"https://en.wikipedia.org/wiki/Evolutionary_argument_against_naturalism",b:"verify"},
   sepNaturalism:{t:"Stanford Encyclopedia: Naturalism (overview)",u:"https://plato.stanford.edu/entries/naturalism/",b:"verify"},
+  sepMoralRelativism:{t:"Stanford Encyclopedia: Moral Relativism",u:"https://plato.stanford.edu/entries/moral-relativism/",b:"secondary"},
+  joyceNihilism:{t:"Joyce, Nihilism (International Encyclopedia of Ethics, 2013; abstract read)",u:"https://philpapers.org/rec/JOYN",b:"secondary"},
+  moralNihilism:{t:"Moral nihilism / error theory (overview; Mackie’s argument from queerness)",u:"https://en.wikipedia.org/wiki/Moral_nihilism",b:"verify"},
+  humanistPluralism:{t:"Humanism as a belief system (quotes Humanist Manifesto III) (advocate summary)",u:"https://pluralism.org/humanism-as-a-belief-system",b:"secondary"},
+  ahaHumanism:{t:"American Humanist Association: what is humanism (advocate)",u:"https://americanhumanist.org/what-is-humanism/edwords-what-is-humanism/",b:"secondary"},
+  mccallumHumanism:{t:"McCallum, Optimistic Secular Humanism (Christian critique, Monergism)",u:"https://monergism.com/node/563012",b:"secondary"},
+  humanistManifesto:{t:"Humanist Manifesto I, II, III (overview)",u:"https://en.wikipedia.org/wiki/Humanist_Manifesto",b:"verify"},
   tag:{t:"Transcendental argument for the existence of God (overview, includes critics)",u:"https://en.wikipedia.org/wiki/Transcendental_argument_for_the_existence_of_God",b:"verify"}
 };
