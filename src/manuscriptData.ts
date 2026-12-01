@@ -53,7 +53,7 @@ export const quranSections:Qsec[]=[
 'These reports can be read in the Hadith Research module. They are Muslim sources, quoted to show what Muslims believe about their text.']},
 {id:'mss',title:'Early manuscripts',body:[
 'The earliest manuscripts are written in the Hijazi script, which lacks most vowels and does not distinguish many consonants. Readers had to know the text beforehand.',
-'Radiocarbon dates published by the holding institutions: the Birmingham folios, parchment 568–645 AD (95.4%); the Tübingen fragment, 649–675 AD (more than 95%); the Sana’a palimpsest’s lower text, 578–669 AD (95%).',
+'Radiocarbon dates: the Birmingham folios, parchment 568–645 AD (95.4%, from the University of Birmingham). Figures for the Tübingen fragment and the Sana’a palimpsest were not checked at their primary publications and are Verify.',
 'The radiocarbon date is for the parchment, and the writing could be later. Ranges are not always straightforward to interpret.',
 'One scholarly assessment of the Birmingham folios is that they descend from the ‘Uthmanic text type and are not a pre-‘Uthmanic copy.']},
 {id:'sanaa',title:'The Sana’a palimpsest',body:[
@@ -159,9 +159,9 @@ export const manuscripts:Ms[]=[
 {id:'aleppo',side:'Torah',name:'Aleppo Codex',date:'about 930 AD',what:'Hebrew Bible with Masoretic vowel and accent markings.',note:'Partly damaged; key reference for the Masoretic tradition.',url:'http://www.aleppocodex.org/'},
 {id:'len',side:'Torah',name:'Leningrad Codex',date:'1008–1009 AD',what:'Complete Hebrew Bible; basis of modern critical editions.',note:'Public-domain text widely available online.',url:'https://www.sefaria.org/'},
 {id:'birm',side:'Qur’an',name:'Birmingham Qur’an folios (Mingana 1572a)',date:'radiocarbon 568–645 AD (reported)',what:'Two parchment leaves with parts of Q 18–20 in Hijazi script.',note:'Dating applies to the parchment, not necessarily the writing; ranges are debated.'},
-{id:'sanaa',side:'Qur’an',name:'Ṣan‘ā’ palimpsest (DAM 01-27.1)',date:'lower text radiocarbon about 578–669 AD (reported)',what:'A manuscript with an erased earlier text beneath the visible Qur’an.',note:'The lower text shows some differences in wording and order from the standard text; scholars discuss their significance.',url:'https://corpuscoranicum.de/'},
+{id:'sanaa',side:'Qur’an',name:'Ṣan‘ā’ palimpsest (DAM 01-27.1)',date:'lower text dated by radiocarbon to the 7th century AD by Sadeghi and Bergmann (Arabica 57, 2010); exact range not checked, Verify',what:'A manuscript with an erased earlier text beneath the visible Qur’an.',note:'The lower text shows some differences in wording and order from the standard text; scholars discuss their significance.',url:'https://corpuscoranicum.de/'},
 {id:'tub',side:'Qur’an',name:'Tübingen fragment (Ma VI 165)',date:'radiocarbon about 649–675 AD (reported; verify)',what:'An early Qur’an fragment.',note:'Among the earliest dated copies.'},
-{id:'topkapi',side:'Qur’an',name:'Topkapı and Samarkand Kufic manuscripts',date:'about 8th–9th century AD (Samarkand radiocarbon 775–995 at 95.4%, another folio 595–855; Topkapı dating verify)',what:'Large early codices traditionally linked to the ‘Uthmanic text.',note:'The link to ‘Uthman is a tradition. Neither is shown to be a copy he sent; dating is a range and under discussion.'}
+{id:'topkapi',side:'Qur’an',name:'Topkapı and Samarkand Kufic manuscripts',date:'Samarkand: Déroche suggests the late 8th century (reign of al-Mahdi, 775–85); one detached leaf was radiocarbon-dated in 1992 to 640–765 CE (68%) and 595–855 CE (95%), as reported by Cellard; the test report was not seen. Topkapı: dating not checked, Verify',what:'Large early codices traditionally linked to the ‘Uthmanic text.',note:'The link to ‘Uthman is a tradition. Neither is shown to be a copy he sent; dating is a range and under discussion.'}
 ];
 
 
