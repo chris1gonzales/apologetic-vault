@@ -768,12 +768,12 @@ export const contradictions:Contra[]=[
 "s": "verify"
 },
 {
-"w": "Scholar Joseph Witztum (Princeton, 2011), as reported on WikiIslam",
+"w": "Scholar Joseph Witztum (Princeton, 2011 dissertation; the claim was seen second-hand and the dissertation is not read)",
 "t": "Argues the Qur’an’s version is earlier than the Jewish sources, and that Pirke de-Rabbi Eliezer is a post-Islamic midrash. I did not read the thesis.",
 "s": "secondary"
 }
 ],
-"assess": "Genesis has no burial and no raven. In the Jewish sources the story takes two forms: in Pirke de-Rabbi Eliezer it is Adam who learns from a raven, and in Tanḥuma it is Cain who learns from two birds (reported on WikiIslam; verify in the texts). Which came first is disputed. Genesis 4:13 records Cain’s complaint, not repentance, so “became repentant” is a difference. It is judged by Scripture.",
+"assess": "Genesis has no burial and no raven. In the Jewish sources the story takes two forms: in Pirke de-Rabbi Eliezer ch. 21 it is Adam who learns from a raven (Tisdall quotes it, and TheTorah.com cites ch. 21), while a Sefaria note on Tanḥuma Bereshit 10 also says a raven taught Adam, so the claim that Cain learns from two birds in Tanḥuma is Verify. Which came first is disputed. Genesis 4:13 records Cain’s complaint, not repentance, so “became repentant” is a difference. It is judged by Scripture.",
 "mss": "Genesis is attested at Qumran, in the SP and in the LXX. I know of no copy with a burial story in Genesis 4 (verify). The Targums add material, and their dates are debated (verify).",
 "src": [
 "ik531",

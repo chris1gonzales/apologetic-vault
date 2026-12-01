@@ -30,17 +30,17 @@ note:'Kirby (a defender of Q) calls these the most serious objection to Q. Gooda
 // ---------- SOLUTIONS ----------
 export const solutionItems:Item[]=[
 {id:'s-2sh',t:'Two-Source Hypothesis (2SH)',b:'secondary',body:[
-'Mark was written first. Matthew and Luke each used Mark and each used a second source, Q, which is lost and independent of both. Q is not a manuscript. It is reconstructed from the double tradition. The idea is usually credited to Christian Hermann Weisse in the nineteenth century (Wikipedia; verify the date).',
+'Mark was written first. Matthew and Luke each used Mark and each used a second source, Q, which is lost and independent of both. Q is not a manuscript. It is reconstructed from the double tradition. The two-source hypothesis developed in the nineteenth century, and Britannica names Holtzmann (1863) and Weiss (1887–88) among its early formulators.',
 'Holders: Streeter gave it its classic form. Kloppenborg, Tuckett, Fitzmyer, Evans and others defend it today. Among evangelicals, Strickland shows that Warfield, Vos, A. T. Robertson and Scroggie accepted it early in the twentieth century, and Blomberg judges that on the whole Q remains preferable to its competitors.',
 'Main objections: the minor agreements, the Mark–Q overlaps, and the need for a document that no one in antiquity names.']},
 {id:'s-farrer',t:'Farrer hypothesis (also Farrer–Goulder, Mark without Q)',b:'secondary',body:[
 'Mark was written first. Matthew used Mark. Luke used both Mark and Matthew. No Q is needed. The double tradition is what Luke took from Matthew. It was proposed by Austin Farrer in 1955 (“On Dispensing with Q”) and was developed by Michael Goulder and Mark Goodacre.',
 'Main objections: Fitzmyer’s question of why Luke would break up Matthew’s sermons and rarely keep a saying in Matthew’s setting, and why Luke would pass over Matthew’s additions to Mark. Goodacre has answered each of these. Watson says the matter is open until both procedures are reconstructed in full.'],
-note:'The Wikipedia entry for this hypothesis was read from excerpts and is Verify.'},
+note:'Described in Goodacre, The Synoptic Problem: A Way Through the Maze (2001, open at archive.org), whose preface favours the Farrer theory.'},
 {id:'s-matthean-post',t:'Matthean posteriority (Mark → Luke → Matthew)',b:'verify',body:[
 'A variant that accepts Markan priority but has Matthew using Luke rather than the reverse. Garrow (2023) argues that once Luke’s use of Q is dropped, the simple solutions reduce to two: Luke used Matthew, or Matthew used Luke. I read an excerpt only.']},
 {id:'s-griesbach',t:'Two-Gospel (Griesbach) hypothesis',b:'secondary',body:[
-'Matthew was written first, Luke used Matthew, and Mark drew on both. It was proposed in the eighteenth century by Johann Jakob Griesbach. William Farmer revived it in 1964, and it was named the two-gospel hypothesis in 1979 (Wikipedia; verify). David Peabody defends it in Four Views.',
+'Matthew was written first, Luke used Matthew, and Mark drew on both. It is named for Johann Jakob Griesbach, who accepted Augustine’s view that Luke used Matthew but placed Mark after Luke (Cambridge, New Testament Studies abstract). William Farmer later revived it; the exact dates are Verify. David Peabody defends it in Four Views.',
 'Strength: it explains the minor agreements and needs no Q. Weakness: it must explain why Mark would omit nearly all the double tradition. Bigg (c. 1980) found that Farmer’s view raises serious problems of its own, especially in the parable of the mustard seed. Blomberg makes the same point about Mark omitting Q material.']},
 {id:'s-aug',t:'Augustinian hypothesis (Matthew → Mark → Luke)',b:'secondary',body:[
 'The order of the church fathers’ reports. Matthew wrote first, Mark followed and used Matthew, and Luke used both. Strickland’s survey of early orthodox Protestant and evangelical scholars finds that conservative views before the twentieth century were first independence of the Gospels and then this view. He concludes that evangelicals have never had a single orthodox solution.',
@@ -166,7 +166,8 @@ export const sources:{t:string;u?:string;b:B;r:string}[]=[
 {t:'Dunn, “Altering the Default Setting,” NTS 49 (2003); Gerhardsson, NTS (2005)',u:'https://www.cambridge.org/core/product/839C40D71DB348907B809F1AF740AF33',b:'verify',r:'Abstracts only.'},
 {t:'Garrow, “Gnats, Camels and Matthew’s Use of Luke” (2023)',u:'https://eprints.whiterose.ac.uk/id/eprint/230757/1/garrow-2023-gnats-camels-and-matthew-s-use-of-luke.pdf',b:'verify',r:'Excerpt only.'},
 {t:'Porter and Dyer (eds.), The Synoptic Problem: Four Views (Baker)',u:'https://bakerpublishinggroup.com/books/the-synoptic-problem/348490',b:'verify',r:'Publisher’s listing only: Evans (2SH), Goodacre (Farrer), Peabody (Two-Gospel), Riesner (orality). Not read.'},
-{t:'Wikipedia: Two-source hypothesis; Farrer hypothesis; Two-gospel hypothesis; Q source',u:'https://en.wikipedia.org/wiki/Two-source_hypothesis',b:'verify',r:'Excerpts only. Used for dates and labels. Verify before citing.'}
+{t:'Britannica: The Synoptic problem',u:'https://www.britannica.com/topic/biblical-literature/The-Synoptic-problem',b:'secondary',r:'Excerpt read. Names Holtzmann (1863) and Weiss (1887–88) for the two-source hypothesis as the generally accepted solution.'},
+{t:'Goodacre, The Synoptic Problem: A Way Through the Maze (2001)',u:'https://archive.org/stream/synopticproblemw00good/synopticproblemw00good_djvu.txt',b:'secondary',r:'Public-domain full text, opened in part: double tradition about 200–250 verses (ch. 2); describes the Farrer theory (Markan priority, Luke knew Matthew, no Q). Advocate for Farrer.'}
 ];
 
 const TABS=['data','solutions','for','against','gospel','reformed','sources'] as const;

@@ -84,7 +84,7 @@ passage:{ref:'2 Timothy 3:16',line:'Scripture is “inspired by God.” Early da
 facts:[
 {x:'The Sana’a palimpsest has an erased lower text and a later upper text. The upper text is close to the standard text; the lower text has variants, and its chapter order differs in places.',b:'secondary'},
 {x:'Scholars disagree about its meaning: some treat the lower text as a witness to a non-standard recension; others say it was a collection of leaves.',b:'secondary'},
-{x:'Ibn Mujāhid (d. 324/936) surveyed seven earlier readers, and his seven became widely recognized readings (qirāʾāt). In Q 1:4, Ḥafṣ reads māliki (Master/Owner) and Warsh reads maliki (King).',b:'secondary'},
+{x:'Ibn Mujāhid (d. 324/936) surveyed seven earlier readers, and his seven became widely recognized readings (qirāʾāt). In Q 1:4, Ḥafṣ reads māliki (Master/Owner) and Warsh reads maliki (King) (the reader assignment is Verify).',b:'secondary'},
 {x:'The same command to bow to Adam appears in Q 2:34 and 18:50. The app calls this narrative expansion, not inherent contradiction. Internal parallels are not manuscript variants.',b:'secondary'},
 {x:'The same caution applies to the Bible’s manuscripts. Never claim a manuscript proves more than it shows, and never equate a variant with wholesale corruption.',b:'secondary'}],
 refs:[
@@ -95,7 +95,7 @@ refs:[
 {r:'Q 18:50',what:'The same account; Iblis is one of the jinn.',side:'other',kind:'Qur’an'}],
 qs:[
 {q:'What is the Sana’a palimpsest?',a:'A manuscript with an erased lower text and a later upper text; the lower text has variants.',b:'secondary'},
-{q:'What are the two readings of Q 1:4 in the app’s example?',a:'Ḥafṣ: māliki (Master/Owner). Warsh: maliki (King).',b:'secondary'},
+{q:'What are the two readings of Q 1:4 in the app’s example?',a:'Ḥafṣ: māliki (Master/Owner). Warsh: maliki (King).',b:'verify'},
 {q:'Why does the app say 2:34 and 18:50 are not manuscript variants?',a:'They are internal parallels, classified as narrative expansion, not manuscript disagreement.',b:'secondary'}],
 explain:'In your own words: why does an early manuscript not make a text revelation?'},
 

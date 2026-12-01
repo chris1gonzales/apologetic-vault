@@ -36,7 +36,7 @@ const lxx:LRow[]=[
 {ref:'Isaiah 43:25',greek:'Ἐγώ εἰμι ἐγώ εἰμι ὁ ἐξαλείφων τὰς ἀνομίας σου',hebrew:'אנכי אנכי הוא (’anokhi ’anokhi hu)',note:'The Greek doubles ἐγώ εἰμι. God alone blots out transgressions.',badge:'checked'},
 {ref:'Isaiah 46:4',greek:'ἕως γήρους ἐγώ εἰμι',hebrew:'אֲנִי הוּא (ani hu)',note:'“Even to old age I am he.” The same phrase for God’s unchanging care.',badge:'checked'},
 {ref:'Isaiah 51:12',greek:'ἐγώ εἰμι ἐγώ εἰμι ὁ παρακαλῶν σε',hebrew:'אנכי אנכי הוא (reported in a scholarly table; not read in the Leningrad Codex)',note:'God as the one who comforts. Greek confirmed in several online editions.',badge:'verify'},
-{ref:'Isaiah 52:6',greek:'ὅτι ἐγώ εἰμι αὐτὸς ὁ λαλῶν',hebrew:'אני הוא המדבר (ani hu hamdaber)',note:'“I am he who speaks.” Compare John 4:26, where Jesus says he is the one speaking to the Samaritan woman. (The parallel is commonly noted; Verify.)',badge:'checked'},
+{ref:'Isaiah 52:6',greek:'ὅτι ἐγώ εἰμι αὐτὸς ὁ λαλῶν',hebrew:'אני הוא המדבר (ani hu hamdaber)',note:'“I am he who speaks.” Compare John 4:26, where Jesus says he is the one speaking to the Samaritan woman. (The parallel is commonly noted; Verify.)',badge:'verify'},
 {ref:'Deuteronomy 32:39',greek:'Ἴδετε ἴδετε ὅτι ἐγώ εἰμι, καὶ οὐκ ἔστι Θεὸς πλὴν ἐμοῦ',hebrew:'כִּי אֲנִי אֲנִי הוּא (ki ani ani hu)',note:'“See now that I, I am he, and there is no god besides me.” The earliest of these uses.',badge:'checked'},
 {ref:'John 8:58',greek:'πρὶν Ἀβραὰμ γενέσθαι ἐγὼ εἰμί',hebrew:'(New Testament)',note:'SBL Greek New Testament. The Byzantine text and the Textus Receptus end the verse the same way.',badge:'checked'}];
 const objections:{claim:string;answer:string}[]=[
@@ -57,7 +57,6 @@ const sources:[string,string,string][]=[
 ['Deuteronomy 32:39 Hebrew text','https://biblehub.com/texts/deuteronomy/32-39.htm','Read for the Hebrew line.'],
 ['NETS: New English Translation of the Septuagint (Penn)','https://ccat.sas.upenn.edu/nets/','Link only. Not copied here and not read for this page.'],
 ['Septuagint editions and resources (Göttingen/IOSCS)','https://septuaginta.uni-goettingen.de/ioscs/resources','Link only. Not read for this page.'],
-['Ego eimi (overview article)','https://en.wikipedia.org/wiki/Ego_eimi','Seen in search results only. A general overview; check its own sources.'],
 ['The Divine “I AM”: John 8:48–59 (Hamblin)','https://www.patheos.com/Resources/Additional-Resources/Divine-I-Am-William-Hamblin-07-01-2011.html','Page text read. It is an installment of a series, not the full article.'],
 ['Watchtower study notes on John 8:58','https://wol.jw.org/en/wol/d/r1/lp-e/1101985099','Note read (summarized). A Jehovah’s Witnesses source, cited to state their view.'],
 ['Vasileiadis, no-connection paper (Zenodo)','https://zenodo.org/record/4265320','Title and opening pages seen in search only. Not read in full; not shown to be peer reviewed.'],

@@ -189,6 +189,4 @@ export const ibnMasudSources:{t:string,u:string,b:'secondary'|'verify'|'advocate
  {t:'Seekers Guidance: Did Ibn Mas‘ud view al-Falaq and al-Nas as non-Quranic?',u:'https://seekersguidance.org/answers/quran/did-ibn-masud-view-surat-al-falaq-and-al-nas-as-non-quranic/',b:'secondary',n:'Summary of classical positions (al-Nawawī, Ibn Ḥazm, al-Bāqillānī, Ibn Ḥajar, Ibn Kathīr). Read from search excerpts; the quotations of classical scholars should be checked in the original works.'},
  {t:'IslamWeb fatwa: the reports about Ibn Mas‘ud and the Mu‘awwidhatayn',u:'https://www.islamweb.net/en/fatwa/260482',b:'secondary',n:'Gives Ibn Ḥajar’s explanation. Read from search excerpts.'},
  {t:'Gilchrist, Jam‘ al-Qur’ān, chapter 3',u:'https://answering-islam.org/Gilchrist/Jam/chap3.html',b:'advocate',n:'A Christian apologetic account of Ibn Mas‘ūd and Uthmān’s order. Read from a search excerpt only.'},
- {t:'Codex of Ibn Mas‘ud (Wikipedia)',u:'https://en.wikipedia.org/wiki/Codex_of_Ibn_Mas%27ud',b:'verify',n:'Overview only. Verify any detail against the sources it cites.'},
- {t:'Abd Allah b. Mas‘ud (Wikishia)',u:'https://en.wikishia.net/view/Abd_Allah_b._Mas%27ud',b:'verify',n:'Shia encyclopedia. Verify details.'}
 ];

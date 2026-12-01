@@ -111,7 +111,7 @@ facts:[
 {x:'The Sana’a palimpsest has two layers: an erased lower text and a later upper text. The upper text is close to the standard text; the lower text has variants, and its chapter order differs in places.',b:'secondary'},
 {x:'Scholars disagree about its meaning: some treat the lower text as a witness to a non-standard recension; others say it was a collection of leaves.',b:'secondary'},
 {x:'Ibn Mujāhid (d. 324/936) surveyed seven earlier readers, and his seven became widely recognized readings (qirāʾāt).',b:'secondary'},
-{x:'In al-Fātiḥah 1:4, Ḥafṣ reads māliki (Master/Owner) and Warsh reads maliki (King).',b:'secondary'},
+{x:'In al-Fātiḥah 1:4, Ḥafṣ reads māliki (Master/Owner) and Warsh reads maliki (King). The quran.com readings page confirms that this variant exists; the Ḥafṣ and Warsh assignment has not been confirmed on that page.',b:'verify'},
 {x:'The same command to bow to Adam appears in Q 2:34 and 18:50; 18:50 says Iblis was among the jinn. The app calls this narrative expansion, not inherent contradiction.',b:'secondary'},
 {x:'The same standing caution applies: early manuscript dates do not make a text revelation.'}],
 refs:[
@@ -124,7 +124,7 @@ refs:[
 {r:'2 Timothy 3:16',what:'Scripture is inspired by God.',side:'bible'}],
 qs:[
 {q:'What is the Sana’a palimpsest?',a:'A manuscript with an erased lower text and a later upper text; the lower text has variants from the standard text.',b:'secondary'},
-{q:'Which verse is the Ḥafṣ and Warsh example, and what are the two readings?',a:'Q 1:4. Ḥafṣ: māliki (Master/Owner). Warsh: maliki (King).',b:'secondary'},
+{q:'Which verse is the Ḥafṣ and Warsh example, and what are the two readings?',a:'Q 1:4. Ḥafṣ: māliki (Master/Owner). Warsh: maliki (King).',b:'verify'},
 {q:'Which two verses give the bowing-to-Adam account, and what does 18:50 add?',a:'Q 2:34 and 18:50. 18:50 says Iblis was one of the jinn.',b:'secondary'}]},
 
 {id:'muhammad',n:7,title:'Muhammad, the sources and the hadith',group:'Islam and the Qur’an',

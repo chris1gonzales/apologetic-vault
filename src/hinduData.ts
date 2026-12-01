@@ -19,7 +19,7 @@ const BR_PIL:Src={t:'Britannica: Hinduism, rites of passage and pilgrimage',u:'h
 const BR_DEI:Src={t:'Britannica: Hinduism, deities and worship',u:'https://www.britannica.com/topic/Hinduism/Deities',b:'secondary',n:'Reference work, limited use.'};
 const BR_AVA:Src={t:'Britannica: Avatar',u:'https://britannica.com/EBchecked/topic/45474/avatar',b:'secondary',n:'Reference work, limited use.'};
 const BR_GITA:Src={t:'Britannica: Bhagavadgita, study and analysis',u:'https://www.britannica.com/topic/Bhagavadgita/Study-and-analysis',b:'secondary',n:'Reference work, limited use.'};
-const CAM_KARMA:Src={t:'Cambridge Element: Karma and Rebirth in Hinduism (open access)',u:'https://www.cambridge.org/core/elements/karma-and-rebirth-in-hinduism/93C67F86CB4CA592A37E8BBD96F18018',b:'secondary',n:'University-press series. Seen as excerpts; not read in full.'};
+const CAM_KARMA:Src={t:'Cambridge Element: Karma and Rebirth in Hinduism (open access)',u:'https://www.cambridge.org/core/elements/karma-and-rebirth-in-hinduism/93C67F86CB4CA592A37E8BBD96F18018',b:'secondary',n:'University-press series. Seen as excerpts; not read in full. The Element argues a thesis (variety within Hindu views of karma), so treat it as an argued survey, not a neutral reference.'};
 const SEP_PERS:Src={t:'Stanford Encyclopedia of Philosophy: Personhood in Classical Indian Philosophy',u:'https://plato.stanford.edu/entries/personhood-india/',b:'secondary',n:'Seen as an excerpt.'};
 const DASG:Src={t:'Dasgupta, A History of Indian Philosophy, vol. 1 (Cambridge, 1922; free at Project Gutenberg)',u:'https://www.gutenberg.org/ebooks/12956',b:'secondary',n:'Chapters on the Upaniṣads and Śaṅkara were read through a summarizing tool. A 1922 work, so used for how the schools argue, not for modern dating.'};
 const IEP_MAD:Src={t:'Internet Encyclopedia of Philosophy: Madhva',u:'https://iep.utm.edu/madhva/',b:'secondary',n:'Seen as a search excerpt; the Hindu Philosophy entry above is the page read in full.'};
@@ -98,7 +98,7 @@ points:[
 {x:'The four aims of life are dharma, artha, kāma and mokṣa (the puruṣārthas). The Hindu Philosophy entry lists them and notes that early Pūrvamīmāṃsā does not treat liberation as an end.',b:'checked'},
 {x:'Most classical Indian philosophers hold that living beings are caught in saṃsāra, which is marked by suffering, and that the highest goal is liberation.',b:'secondary'},
 {x:'Hindu views of karma and rebirth vary by text, tradition and figure, and a sweeping generalization about “the” Hindu doctrine misleads.',b:'secondary',n:'From a Cambridge University Press Element, read as excerpts.'},
-{x:'Avatāra means a “descent” of a deity into the world and usually refers to the ten appearances of Viṣṇu (the daśāvatāra). The list varies by region, and the Bhāgavata Purāṇa lists twenty-four while noting Viṣṇu’s forms are innumerable.',b:'secondary'},
+{x:'Avatāra means a “descent” of a deity into the world and usually refers to the ten appearances of Viṣṇu (the daśāvatāra). The list varies by region, and the Bhāgavata Purāṇa gives a longer list (counted as twenty-two or twenty-four, depending on the edition and the counting) and says Viṣṇu’s forms are innumerable (1.3.26).',b:'secondary'},
 {x:'The Gītā names three paths: karma yoga, jñāna yoga and bhakti yoga. It resolves the tension between ritual action and knowledge with devotion, since one need not renounce action, only desire for its results.',b:'checked'},
 {x:'For Rāmānuja, bhakti is joined with disinterested action and is itself a direct, perception-like knowledge of brahman. His heirs divide over grace: the Northern school holds that grace depends on effort, and the Southern that it is freely given.',b:'checked'}],
 src:[IEP_UP,IEP_RAM,IEP_HP,DASG,BR_AVA,CAM_KARMA,SEP_PERS]}];
@@ -125,7 +125,7 @@ points:[
 {x:'Worship (pūjā) is described as the central action of practical Hinduism and as a transactional exchange in which worshippers approach a deity through respectful interaction with its powers. Many rituals aim at auspiciousness.',b:'secondary'},
 {x:'Temple pūjā uses water, bells, hymns and incense. The food offered is eaten by devotees as prasād, “grace.” The heart of pūjā is described as an exchange of glances with the image (darśan).',b:'checked'},
 {x:'Images are consecrated: an image-maker consecrates the image, life-breath (prāṇa) is established in it by a mantra, and the eyes are painted last. The deity is then awakened, fed and fanned.',b:'checked'},
-{x:'Images are treasured and believed to hold power, but are also understood as dispensable.',b:'secondary'},
+{x:'Images are treasured and believed to hold power. The claim that they are also understood as dispensable was not found in the source read: Verify.',b:'verify'},
 {x:'Vedic fire rituals were largely replaced in Purāṇic and modern Hinduism by image worship and devotion, though many rites can be traced to the Vedic period.',b:'secondary'}],
 src:[SAET,BR_DEI,BR_PIL]},
 {id:'samskara',title:'Life-cycle rites (saṃskāra) and pilgrimage',
