@@ -37,7 +37,7 @@ facts:[
 {x:'In that one being are three subsistences, the Father, the Son and the Holy Spirit, of one substance, power and eternity, each with the whole essence, the essence undivided (1689 2.3).',b:'checked'},
 {x:'The Father is neither begotten nor proceeding; the Son is eternally begotten; the Spirit proceeds (1689 2.3).',b:'checked'},
 {x:'Matthew 28:19 gives one name for three persons. 2 Corinthians 13:14 names Father, Son and Spirit together in one blessing.',b:'checked'},
-{x:'1689 2.3 lists 1 John 5:7 among its proofs. That verse’s Greek text is disputed, so the doctrine here stands on the other passages.',b:'verify',n:'Open the app’s manuscripts pages for the textual evidence.'}],
+{x:'1689 2.3 lists 1 John 5:7 among its proofs. That verse’s Greek text is disputed, so the doctrine here stands on the other passages.',b:'verify',n:'Kept as the Confession gives it. The doctrine does not rest on this verse (1689 2.3 cites other proofs, such as Matthew 28:19). Open the app’s manuscripts pages for the textual evidence.'}],
 refs:[
 {r:'Deuteronomy 6:4',what:'The LORD is one.',side:'bible'},
 {r:'Matthew 28:19–20',what:'Baptize in the one name of Father, Son and Holy Spirit.',side:'bible'},

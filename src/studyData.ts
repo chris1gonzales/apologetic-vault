@@ -1,7 +1,7 @@
 // Study course content (v3.39). Every fact below is restated from a page already in the app.
 // Badge rule: a fact carries the badge shown on the app page it comes from. Where the page
 // shows no badge for the line, the course uses "secondary" (never higher). Open the linked page for the sources.
-export type B='checked'|'secondary'|'verify';
+export type B='checked'|'secondary'|'verify'|'ours';
 export type Fact={x:string,b?:B,n?:string};
 export type RefRow={r:string,what:string,side:'bible'|'other',kind?:string,answers?:string};
 export type QA={q:string,a:string,b?:B};

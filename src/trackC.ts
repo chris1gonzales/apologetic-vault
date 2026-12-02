@@ -103,12 +103,12 @@ explain:'In your own words: what does Romans 8:9 say about whether a believer mu
 pages:[['logicArgumentation','Logic and transcendental apologetics'],['hinduResponse','Hinduism: Reformed response']],
 passage:{ref:'1 Peter 3:15',line:'Be ready to give a defense, with gentleness and respect.'},
 facts:[
-{x:'An internal critique grants the other position’s commitments for the sake of argument and asks whether they hold together and account for their own standards. It is not misquoting an opponent or manufacturing a contradiction.',b:'secondary'},
-{x:'State the opposing view as its informed adherents would recognize it, then find a precise gap. This is how Track B and the earlier lessons in this track treat each tradition.',b:'secondary'},
+{x:'An internal critique grants the other position’s commitments for the sake of argument and asks whether they hold together and account for their own standards. It is not misquoting an opponent or manufacturing a contradiction.',b:'ours'},
+{x:'State the opposing view as its informed adherents would recognize it, then find a precise gap. This is how Track B and the earlier lessons in this track treat each tradition.',b:'ours'},
 {x:'Van Til stressed that no one is religiously neutral, and that unbelievers still know much in God’s world through common grace. The conflict is over the source and ground of that knowledge, not over whether non-Christians can reason.',b:'secondary'},
-{x:'The transcendental argument asks what must be true for reasoning, knowledge and moral judgment to be possible. The page presents it as valid in form but says that its premise that only the triune God makes these possible must be argued, not merely asserted.',b:'secondary'},
-{x:'Worked example: Advaita says unity is ultimate and plurality an appearance. But the argument for Advaita is given by a teacher to a student, and it uses distinctions between speaker and hearer, truth and error. The page says that is a transcendental problem for the position. Rāmānuja makes a related point inside Hinduism.',b:'secondary',n:'The Hindu claim is Checked on the page. The response is the app’s argument and is Secondary here.'},
-{x:'Worked example: “All paths lead to the same goal” is a modern reformulation of Advaita and not what the classical teachers held. It also makes an exclusive claim about ultimate reality, so it does not stand above the disagreement.',b:'secondary'},
+{x:'The transcendental argument asks what must be true for reasoning, knowledge and moral judgment to be possible. The page presents it as valid in form but says that its premise that only the triune God makes these possible must be argued, not merely asserted.',b:'ours'},
+{x:'Worked example: Advaita says unity is ultimate and plurality an appearance. But the argument for Advaita is given by a teacher to a student, and it uses distinctions between speaker and hearer, truth and error. The page says that is a transcendental problem for the position. Rāmānuja makes a related point inside Hinduism.',b:'ours',n:'The Hindu claim is Checked on the page. The response is the app’s own argument, not a source claim.'},
+{x:'Worked example: “All paths lead to the same goal” is a modern reformulation of Advaita and not what the classical teachers held. It also makes an exclusive claim about ultimate reality, so it does not stand above the disagreement.',b:'ours'},
 {x:'Scripture grounds both parts of the method. Test everything (Acts 17:11) and reason with people on their ground (Acts 17:22–31), while every thought is taken captive to Christ (2 Corinthians 10:5).',b:'checked'}],
 refs:[
 {r:'1 Peter 3:15',what:'Be ready to give a defense, with gentleness and respect.',side:'bible'},
@@ -119,8 +119,8 @@ refs:[
 {r:'Proverbs 1:7',what:'The fear of the LORD is the beginning of knowledge.',side:'bible'},
 {r:'John 14:6',what:'Christ is the way, the truth and the life.',side:'bible'}],
 qs:[
-{q:'What is an internal critique?',a:'Granting the other position’s commitments and asking whether they hold together and account for their own standards.',b:'secondary'},
-{q:'What does the transcendental argument page say about its key premise?',a:'It must be argued against serious alternatives, not merely asserted.',b:'secondary'},
+{q:'What is an internal critique?',a:'Granting the other position’s commitments and asking whether they hold together and account for their own standards.',b:'ours'},
+{q:'What does the transcendental argument page say about its key premise?',a:'It must be argued against serious alternatives, not merely asserted.',b:'ours'},
 {q:'Which verse tells you to test even apostolic preaching by the Scriptures?',a:'Acts 17:11.',b:'checked'}],
 explain:'In your own words: how would you state a view you disagree with so its own adherents would agree with your summary?'}
 ];
