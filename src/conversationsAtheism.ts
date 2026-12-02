@@ -16,7 +16,7 @@ turns:[
  c:{t:"Scientists agree the universe had a beginning, so God exists.",f:"This overclaims. Debates about the universe’s beginning don’t by themselves reach the Christian God, and he will spot the gap.",push:"That’s not what scientists say. They don’t say God."},
  fix:{t:"You’re right, I overstated that. Let me put it differently: we each have an ultimate starting point. Which one makes sense of logic and morality?",f:"Admitting overreach protects your credibility."}},
 {say:"Logic and morality are just how evolved brains work. We don’t need God for that.",
- a:{t:"Evolution rewards survival, not necessarily truth. Why trust a survival-shaped mind to grasp universal, unchanging laws of logic? How do you ground your own reasoning?",f:"You asked instead of accusing. The point is one Christian philosophers press (Plantinga’s argument), without claiming he is irrational."},
+ a:{t:"Evolution rewards survival, not necessarily truth. Why trust a survival-shaped mind to grasp universal, unchanging laws of logic? How do you ground your own reasoning?",f:"You asked instead of accusing. The point is one Christian philosophers press (Plantinga’s argument), without claiming he is irrational. Note: Plantinga’s version is about the reliability of our cognitive faculties generally, given naturalism plus evolution, and not about logic in particular."},
  b:{t:"That’s circular. You’re borrowing from my worldview!",f:"The core insight may be right, but as an accusation it sounds like a debating trick.",push:"So everyone’s circular. Why is yours better?"},
  c:{t:"You’re without excuse! Romans 1 says so.",f:"Scripture is true, but thrown at him cold it is a club. He does not yet accept its authority.",push:"I don’t accept your book, and now you’re insulting me."},
  fix:{t:"Let me slow down. Both of us reason from starting points. I’m asking which starting point makes reasoning itself trustworthy, and I’d like to hear how you see it.",f:"You returned to a question he can answer, and you invited him to speak."}},
@@ -27,8 +27,8 @@ turns:[
  fix:{t:"Sorry, that came out like a score. I’m glad you said it. Can we keep talking? I’d like to hear what would count as evidence for you.",f:"You retreated from the trap and invited him back."}}
 ],
 ending:{strong:"He leaves unconvinced but with a question to think about, and the door is open.",repaired:"You stumbled, recovered, and he is still talking, which matters more than a debate point.",closed:"He ended the conversation. Pressing the same point harder rarely works; come back later, gentler."},
-debrief:["Clarify the claim first: Christians do not say everything needs a cause.","Ask what grounds his reasoning; don’t only assert yours.","Use Scripture gently and in context, not as a weapon.","Don’t turn honesty into a trap. Aim at the person, not the win.","Van Til (Apologetics syllabus, ch. 4): neutrality is not available; both sides start from ultimate commitments."],
-scripture:["Romans 1:18–20","Colossians 1:16–17","Psalm 90:2"],study:"ism-atheism",sources:[S.sepAtheism,S.eaan]},
+debrief:["Clarify the claim first: Christians do not say everything needs a cause.","Ask what grounds his reasoning; don’t only assert yours.","Use Scripture gently and in context, not as a weapon.","Don’t turn honesty into a trap. Aim at the person, not the win.","Van Til (The Defense of the Faith, 1955, ch. VI, p. 117): every method, even the supposedly neutral one, presupposes either the truth or the falsity of Christian theism."],
+scripture:["Romans 1:18–20","Colossians 1:16–17","Psalm 90:2"],study:"ism-atheism",sources:[S.dof,S.sepAtheism,S.eaan]},
 
 {id:"cv-ath-02",ism:"atheism",title:"“I just lack belief”",persona:"College student",level:2,
 opener:"A student in your small group says she is an atheist, but only in the sense that she lacks belief. She says you are the one making the claim.",
@@ -139,8 +139,8 @@ turns:[
  fix:{t:"Sorry, that was unfair. You were honest and I appreciate it. I haven’t figured it all out either. Can we keep talking about it?",f:"A humble repair."}}
 ],
 ending:{strong:"He sees the problem is deeper than gaps, and he left curious, not cornered.",repaired:"You recovered from a weak start and he’s still engaged.",closed:"He ended it. Defending a gap argument, or insulting him, will not move an engineer."},
-debrief:["Don’t defend the gap argument. Grant that it is weak.","Shift from gaps to foundations: why does an ordered, knowable world exist?","The uniformity of nature (Van Til, Apologetics syllabus, ch. 4, using A. E. Taylor’s point) is a good example.","Never claim science is an enemy; the Christian view grounds it.","Reformed Christians differ on details of origins; keep the focus on the worldview question."],
-scripture:["Genesis 1:1","Psalm 19:1–4","Colossians 1:17"],study:"ism-atheism",sources:[S.tag,S.frameBahnsen]},
+debrief:["Don’t defend the gap argument. Grant that it is weak.","Shift from gaps to foundations: why does an ordered, knowable world exist?","The uniformity of nature (Van Til, The Defense of the Faith, 1955, ch. VI, p. 120, quoting A. E. Taylor) is a good example.","Never claim science is an enemy; the Christian view grounds it.","Reformed Christians differ on details of origins; keep the focus on the worldview question."],
+scripture:["Genesis 1:1","Psalm 19:1–4","Colossians 1:17"],study:"ism-atheism",sources:[S.dof,S.tag,S.frameBahnsen]},
 
 {id:"cv-ath-06",ism:"atheism",title:"“Religion causes wars”",persona:"Online skeptic, hostile",level:2,
 opener:"In a comment thread, a skeptic posts that religion is the cause of most wars and abuse. His tone is sharp.",
@@ -195,8 +195,8 @@ turns:[
  fix:{t:"Sorry. You agreed to look, and that’s open-minded. Let’s read together and see.",f:"You honored his openness."}}
 ],
 ending:{strong:"He agreed to look at the evidence, with honest standards, and he’s no longer sure the slogan settles it.",repaired:"You recovered and he agreed to read together.",closed:"He decided you were trading slogans, and he left."},
-debrief:["Apply the slogan to itself gently; don’t gloat.","Faith in Scripture is trust, but arguing the word usually fails; give the evidence instead.","Evidence is never neutral: worldview shapes what counts (Van Til, Apologetics syllabus, ch. 4).","Persuasion is God’s work; keep honest about what you can do.","Hitchens’s razor is a slogan, and it too needs support (verify before using)."],
-scripture:["Hebrews 11:1","1 Corinthians 15:3–8","John 6:44"],study:"ism-atheism",sources:[S.sepAtheism,S.tag]},
+debrief:["Apply the slogan to itself gently; don’t gloat.","Faith in Scripture is trust, but arguing the word usually fails; give the evidence instead.","Evidence is never neutral: worldview shapes what counts (Van Til, The Defense of the Faith, 1955, ch. VI, p. 117).","Persuasion is God’s work; keep honest about what you can do.","Hitchens’s razor is a slogan, and it too needs support (verify before using)."],
+scripture:["Hebrews 11:1","1 Corinthians 15:3–8","John 6:44"],study:"ism-atheism",sources:[S.dof,S.sepAtheism,S.tag]},
 
 {id:"cv-ath-08",ism:"atheism",title:"“God is too complex to be probable”",persona:"Philosophy graduate student",level:3,
 opener:"A graduate student has read Dawkins and respectable critics. He is charitable but demanding, and he spots weak arguments quickly.",
@@ -229,5 +229,5 @@ turns:[
 ],
 ending:{strong:"A skeptical philosopher left impressed by your honesty and willing to continue the conversation.",repaired:"You made missteps, but you stayed honest and he stayed engaged.",closed:"He decided you were bluffing, and the conversation ended."},
 debrief:["Know the argument you are answering: Dawkins’s Ultimate 747 Gambit and its critics (Gage; Wielenberg; Plantinga’s review).","A common reply: his “God” differs from the God of classical theism. Verify the details before using.","Say “I don’t know” when you don’t. Philosophers respect it.","Compare worldviews as wholes; don’t rest on one argument, and note its critics.","Plantinga’s evolutionary argument is not Van Til’s approach; label it as Plantinga’s."],
-scripture:["Isaiah 40:28","Psalm 147:5","Deuteronomy 6:4"],study:"ism-atheism",sources:[S.gageDawkins,S.wielenberg,S.plantingaDawkins,S.eaan]}
+scripture:["Isaiah 40:28","Psalm 147:5","Deuteronomy 6:4"],study:"ism-atheism",sources:[S.gageDawkins,S.wielenberg,S.plantingaDawkins,S.wcb,S.eaan]}
 ];

@@ -923,8 +923,8 @@ export const contradictions:Contra[]=[
 "muslim": [
 {
 "w": "Hadith (Ṣaḥīḥ Muslim)",
-"t": "The Prophet is said to have answered that people named their children after prophets and righteous men before them. I have not opened the hadith to check the number or wording.",
-"s": "verify"
+"t": "Ṣaḥīḥ Muslim 2135 (Book 38, Hadith 13), read in Arabic and English: al-Mughīra ibn Shuʿba says the Christians of Najran asked him why the Qur’an says “sister of Aaron” when Moses came long before Jesus. He put it to the Prophet, who said people used to give names after their prophets and the righteous before them. The report gives no commentator and does not say whether the name means descent or likeness.",
+"s": "checked"
 },
 {
 "w": "“Sister” as descendant",

@@ -111,8 +111,8 @@ turns:[
  fix:{t:"Sorry. I’m glad to work on this together.",f:"A graceful return."}}
 ],
 ending:{strong:"You found common ground on fair rules while naming that no policy is neutral.",repaired:"You recovered and the meeting stayed civil.",closed:"She decided Christians want to impose."},
-debrief:["Distinguish the state not coercing belief from the claim that policy is neutral.","Secularism and humanism are not the same; avoid false equation with atheism.","Honest talk about presuppositions (Van Til, Apologetics syllabus, ch. 4).","Affirm parents’ rights both ways.","Work for fair, practical rules."],
-scripture:["Romans 13:1–4","Jeremiah 29:7","Proverbs 22:6"],study:"ism-humanism",sources:[S.humanistPluralism,S.ahaHumanism]},
+debrief:["Distinguish the state not coercing belief from the claim that policy is neutral.","Secularism and humanism are not the same; avoid false equation with atheism.","Honest talk about presuppositions (Van Til, The Defense of the Faith, 1955, ch. VI, p. 117).","Affirm parents’ rights both ways.","Work for fair, practical rules."],
+scripture:["Romans 13:1–4","Jeremiah 29:7","Proverbs 22:6"],study:"ism-humanism",sources:[S.dof,S.humanistPluralism,S.ahaHumanism]},
 
 {id:"cv-hum-05",ism:"humanism",title:"“Humanists do more good than churches”",persona:"Volunteer coordinator",level:1,
 opener:"A volunteer coordinator says secular groups do more practical good than churches, which are about doctrine and buildings.",

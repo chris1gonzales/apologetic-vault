@@ -55,8 +55,8 @@ turns:[
  fix:{t:"Sorry. Honest doubt is not a crime. Let’s read together and you can tell me where it fails.",f:"A gracious return."}}
 ],
 ending:{strong:"He sees that the argument assumes what it needs to prove, and he is willing to examine the resurrection.",repaired:"You recovered, and he’s willing to read.",closed:"He felt pressed and left."},
-debrief:["Hume’s argument is serious; critics say it assumes what it needs to show (verify the details before citing).","Concede that most miracle reports are mistaken.","Focus on the central Christian claim: the resurrection.","Neutrality is not available (Van Til, Apologetics syllabus, ch. 4), but be fair about his standards.","Don’t threaten. Invite."],
-scripture:["1 Corinthians 15:3–8","Luke 24:36–43","John 20:24–29"],study:"ism-naturalism",sources:[S.sepNaturalism,S.tag]},
+debrief:["Hume’s argument is serious. In Enquiry X he calls miracles violations of laws set by “a firm and unalterable experience” (X.12), and holds that testimony suffices only if its falsehood would be more miraculous than the event (X.13). Critics say the first premise assumes what it needs to show. That reading of the critics is not from Hume and is still to be verified.","Be exact about Hume: he does not say a miracle is impossible. He allows that a miracle might be proved by testimony (his eight days of darkness, X.36) but denies it can ever found a system of religion (X.35–36). His closing irony (X.40–41) is a further point of dispute.","Concede that most miracle reports are mistaken.","Focus on the central Christian claim: the resurrection.","Neutrality is not available (Van Til, The Defense of the Faith, 1955, ch. VI, p. 117), but be fair about his standards.","Don’t threaten. Invite."],
+scripture:["1 Corinthians 15:3–8","Luke 24:36–43","John 20:24–29"],study:"ism-naturalism",sources:[S.dof,S.humeMiracles,S.sepNaturalism,S.tag]},
 
 {id:"cv-nat-03",ism:"naturalism",title:"“The mind is just the brain”",persona:"Neuroscience student",level:2,
 opener:"A neuroscience student says thoughts are just brain activity, and so there’s no room for a soul or an immaterial mind.",
@@ -83,8 +83,8 @@ turns:[
  fix:{t:"Sorry. Your reply is the standard one and deserves a real hearing. I’d like to read the critics with you.",f:"Respect restored."}}
 ],
 ending:{strong:"He appreciated a Christian who admitted the difficulties, and he’s willing to read both sides.",repaired:"You made missteps but he stayed.",closed:"He felt dismissed and left."},
-debrief:["Don’t deny the neuroscience. Separate the data from the interpretation.","Admit the interaction problem is hard. Christians have different views on body and soul.","Plantinga’s evolutionary argument is one argument among others, with critics. Label it.","1689 chapter 31 treats the soul after death; Reformed writers differ on details of anthropology (verify before using).","Offer to read both sides."],
-scripture:["Genesis 2:7","Matthew 10:28","Ecclesiastes 12:7"],study:"ism-naturalism",sources:[S.eaan,S.sepNaturalism]},
+debrief:["Don’t deny the neuroscience. Separate the data from the interpretation.","Admit the interaction problem is hard. Christians have different views on body and soul.","Plantinga’s evolutionary argument is one argument among others, with critics. Label it. State it exactly: it targets naturalism combined with evolution, not evolution itself. Plantinga argues the chance that our faculties are reliable, given both, is low or inscrutable, so the naturalist has a defeater for every belief, naturalism included (Warranted Christian Belief, pp. 227–232). He also concedes that his earlier probability argument against naturalism had a flaw and offers a repair (pp. 230–231).","Expect the tu quoque from Lehrer: the theist’s faculties might be unreliable too (the fall, Satan). Plantinga replies that the Christian also knows by revelation of the fall and its repair, so the defeater does not arise (pp. 282–283); critics dispute that reply.","Know the standard critique (Fitelson and Sober, as summarized): naturalism does not by itself entail evolution; the step from a low or inscrutable probability to actually withholding belief in R is unsupported; and defeating a high-reliability claim need not defeat a modest one.","1689 chapter 31 treats the soul after death; Reformed writers differ on details of anthropology (verify before using).","Offer to read both sides."],
+scripture:["Genesis 2:7","Matthew 10:28","Ecclesiastes 12:7"],study:"ism-naturalism",sources:[S.wcb,S.wpf12,S.fitelsonSober,S.eaan,S.sepNaturalism]},
 
 {id:"cv-nat-04",ism:"naturalism",title:"“Logic is just a human convention”",persona:"Software developer",level:2,
 opener:"A developer who loves logic says it’s just a useful tool our brains developed, and has no deeper basis.",
@@ -111,8 +111,8 @@ turns:[
  fix:{t:"Sorry. I’m not trying to win. I’m glad it was interesting.",f:"A warm repair."}}
 ],
 ending:{strong:"He is curious how his own worldview accounts for logic, and the door is open.",repaired:"You recovered and he’s still listening.",closed:"He felt cornered and left."},
-debrief:["Ask a question; don’t claim victory.","Naturalists have replies: Platonism, evolutionary accounts, conventionalism. Acknowledge them.","Van Til’s point (Apologetics syllabus, ch. 4) is that no one reasons from neutral ground.","Be careful: this is a worldview comparison, not a proof that ends debate (verify before using).","Keep it friendly and shared."],
-scripture:["John 1:1","Colossians 2:3","Proverbs 3:19"],study:"ism-naturalism",sources:[S.tag,S.sepNaturalism]},
+debrief:["Ask a question; don’t claim victory.","Naturalists have replies: Platonism, evolutionary accounts, conventionalism. Acknowledge them.","Van Til’s point (The Defense of the Faith, 1955, ch. VI, p. 117) is that every method, even a supposedly neutral one, presupposes the truth or falsity of Christian theism.","Be careful: this is a worldview comparison, not a proof that ends debate (verify before using).","Keep it friendly and shared."],
+scripture:["John 1:1","Colossians 2:3","Proverbs 3:19"],study:"ism-naturalism",sources:[S.dof,S.tag,S.sepNaturalism]},
 
 {id:"cv-nat-05",ism:"naturalism",title:"“The universe is a brute fact”",persona:"Physics hobbyist",level:2,
 opener:"A friend who reads popular physics says the universe needs no explanation. It simply exists.",
@@ -139,8 +139,8 @@ turns:[
  fix:{t:"I’m sorry, that wasn’t fair. We all have a stopping point. I’d like to compare mine and yours.",f:"A gracious return."}}
 ],
 ending:{strong:"He acknowledged everyone has a stopping point, and wants to compare.",repaired:"You recovered and he stayed engaged.",closed:"He felt dismissed and left."},
-debrief:["Grant that a brute fact is coherent. Ask about consistency.","Don’t overstate what physicists believe.","The multiverse is speculative, not nonsense. Be fair.","Everyone has an ultimate starting point (Van Til, Apologetics syllabus, chs. 3–4).","Compare stopping points on what each explains."],
-scripture:["Genesis 1:1","Psalm 33:6–9","Hebrews 11:3"],study:"ism-naturalism",sources:[S.sepNaturalism]},
+debrief:["Grant that a brute fact is coherent. Ask about consistency.","Don’t overstate what physicists believe.","The multiverse is speculative, not nonsense. Be fair.","Everyone has an ultimate starting point (Van Til, The Defense of the Faith, 1955, ch. III, pp. 64–65; ch. VI, p. 117).","Compare stopping points on what each explains."],
+scripture:["Genesis 1:1","Psalm 33:6–9","Hebrews 11:3"],study:"ism-naturalism",sources:[S.dof,S.sepNaturalism]},
 
 {id:"cv-nat-06",ism:"naturalism",title:"“Science has shown Genesis is false”",persona:"Biology student",level:2,
 opener:"A biology student says evolution and an old universe prove Genesis is a myth, so the Bible can’t be trusted.",

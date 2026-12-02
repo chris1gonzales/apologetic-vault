@@ -212,7 +212,7 @@ turns:[
  c:{t:"That’s circular.",f:"A label.",push:"It’s a definition."},
  fix:{t:"I’m sorry. Let me restate: the real question is whether mind is fundamental, which is where Christians and physicalists differ.",f:"A clear reframing."}},
 {say:"Right. Physicalists say mind comes late; theists say mind comes first. I don’t see how to settle that.",
- a:{t:"I don’t either, in a way that is neutral. I’d say each view has to account for what we observe: order, reason, consciousness, morality. Van Til argued that nobody reasons from neutral ground (Apologetics syllabus, ch. 4). I’d be glad to compare accounts.",f:"An honest statement about neutrality, with a fair offer."},
+ a:{t:"I don’t either, in a way that is neutral. I’d say each view has to account for what we observe: order, reason, consciousness, morality. Van Til argued that nobody reasons from neutral ground (The Defense of the Faith, 1955, ch. VI, p. 117). I’d be glad to compare accounts.",f:"An honest statement about neutrality, with a fair offer."},
  b:{t:"The evidence settles it in favor of mind first.",f:"Overclaim.",push:"That’s not true."},
  c:{t:"You’re just stubborn.",f:"An insult.",push:"No."},
  fix:{t:"I overstated. It’s hard to settle neutrally. I’m happy to compare accounts honestly.",f:"A humble reset."}},
@@ -223,6 +223,6 @@ turns:[
  fix:{t:"Sorry. Let’s trade readings and talk.",f:"A graceful reset."}}
 ],
 ending:{strong:"A physicist saw you take the philosophy seriously and name the real disagreement.",repaired:"You recovered and he’s willing to compare readings.",closed:"He felt you were arguing past him."},
-debrief:["The meaning of “physical” is a known problem for physicalists; verify the details before citing it.","Identify the real disagreement: is mind fundamental or late?","Admit that neutral settlement is hard (Van Til, Apologetics syllabus, ch. 4).","Avoid gap arguments.","Offer a reading exchange."],
-scripture:["John 1:1–3","Proverbs 8:22–31","Colossians 1:16"],study:"ism-materialism",sources:[S.sepPhysicalism]}
+debrief:["The meaning of “physical” is a known problem for physicalists; verify the details before citing it.","Identify the real disagreement: is mind fundamental or late?","Admit that neutral settlement is hard (Van Til, The Defense of the Faith, 1955, ch. VI, p. 117).","Avoid gap arguments.","Offer a reading exchange."],
+scripture:["John 1:1–3","Proverbs 8:22–31","Colossians 1:16"],study:"ism-materialism",sources:[S.dof,S.sepPhysicalism]}
 ];

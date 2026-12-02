@@ -56,8 +56,8 @@ turns:[
  fix:{t:"Sorry. “Lucky” is an honest answer, and I’d like to explore it.",f:"A graceful return."}}
 ],
 ending:{strong:"He acknowledged philosophical assumptions behind science and agreed to explore them.",repaired:"You recovered and he’s curious.",closed:"He felt condescended to."},
-debrief:["Grant what science has answered.","The question of what makes a good explanation is not itself a lab question.","Assumptions like uniformity of nature come before the experiment (Van Til, Apologetics syllabus, ch. 4, citing A. E. Taylor).","Don’t belittle scientists.","Offer a mutual reading."],
-scripture:["Psalm 19:1","Colossians 1:17","Proverbs 25:2"],study:"ism-scientism",sources:[S.iepScientism]},
+debrief:["Grant what science has answered.","The question of what makes a good explanation is not itself a lab question.","Assumptions like uniformity of nature come before the experiment (Van Til, The Defense of the Faith, 1955, ch. VI, p. 120, quoting A. E. Taylor).","Don’t belittle scientists.","Offer a mutual reading."],
+scripture:["Psalm 19:1","Colossians 1:17","Proverbs 25:2"],study:"ism-scientism",sources:[S.dof,S.iepScientism]},
 
 {id:"cv-sci-03",ism:"scientism",title:"“If you can’t measure it, it’s not real”",persona:"Data analyst",level:1,
 opener:"A data analyst says that if something can’t be measured, it isn’t real, and talk about it is empty.",

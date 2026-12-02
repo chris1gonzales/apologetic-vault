@@ -111,8 +111,8 @@ turns:[
  fix:{t:"I’m sorry. You’re being honest, and I appreciate it. Let’s talk more some time.",f:"A gracious repair."}}
 ],
 ending:{strong:"He moved from a slogan to an honest “I’m not convinced,” which is a conversation you can have.",repaired:"You recovered and he stayed.",closed:"He felt mocked and left."},
-debrief:["Ask a curious question about the self-reference; don’t gloat. Stanford notes self-refutation arguments against relativism are not simple knockouts, so don’t oversell them.","He may retreat to “we can’t know.” Ask how he knows our limits.","Separate “I’m not convinced” from “there’s no truth.”","Van Til (Apologetics syllabus, ch. 5) says modern thought swings between rationalism and irrationalism; see the study.","Aim at the person."],
-scripture:["John 8:32","Proverbs 14:12","1 Corinthians 15:3–8"],study:"ism-relativism",sources:[S.sepMoralRelativism]},
+debrief:["Ask a curious question about the self-reference; don’t gloat. Stanford notes self-refutation arguments against relativism are not simple knockouts, so don’t oversell them.","He may retreat to “we can’t know.” Ask how he knows our limits.","Separate “I’m not convinced” from “there’s no truth.”","Van Til (The Defense of the Faith, 1955, ch. VII, p. 143) says modern irrationalism descends from earlier rationalism and works with it by a “secret treaty”; see the study.","Aim at the person."],
+scripture:["John 8:32","Proverbs 14:12","1 Corinthians 15:3–8"],study:"ism-relativism",sources:[S.dof,S.sepMoralRelativism]},
 
 {id:"cv-rel-05",ism:"relativism",title:"“All claims to truth are power plays”",persona:"Graduate student in cultural studies",level:3,
 opener:"A grad student says claims to truth are always bids for power, and no story is neutral. She has read a lot and expects you to bluster.",
@@ -144,8 +144,8 @@ turns:[
  fix:{t:"Sorry. I don’t want to psychoanalyze you. Thank you for the conversation.",f:"A graceful repair."}}
 ],
 ending:{strong:"She met a Christian who listened, granted what is true, and asked fair questions.",repaired:"You recovered and she respected the listening.",closed:"She decided you hadn’t listened."},
-debrief:["Grant the true parts: people have misused power; no one speaks from nowhere.","Distinguish “no neutrality” from “no truth.”","Ask about the basis of her own moral protest.","Van Til’s rationalism/irrationalism pattern (Apologetics syllabus, ch. 5) is a background lens, not a line to recite.","Read before you reject; she will notice."],
-scripture:["John 18:37–38","Micah 6:8","Isaiah 10:1–2"],study:"ism-relativism",sources:[S.sepMoralRelativism,S.tag]},
+debrief:["Grant the true parts: people have misused power; no one speaks from nowhere.","Distinguish “no neutrality” from “no truth.”","Ask about the basis of her own moral protest.","Van Til’s rationalism/irrationalism pattern (The Defense of the Faith, 1955, ch. VII, p. 143) is a background lens, not a line to recite.","Read before you reject; she will notice."],
+scripture:["John 18:37–38","Micah 6:8","Isaiah 10:1–2"],study:"ism-relativism",sources:[S.dof,S.sepMoralRelativism,S.tag]},
 
 {id:"cv-rel-06",ism:"relativism",title:"“That’s just your interpretation”",persona:"Friend who attends church occasionally",level:2,
 opener:"A friend says the Bible can mean whatever you want. Everyone has their own interpretation, so nobody can say who’s right.",
@@ -228,6 +228,6 @@ turns:[
  fix:{t:"I’m sorry. Your approach is fair. Let’s look at the evidence together.",f:"A gracious return."}}
 ],
 ending:{strong:"He agreed that changing knowledge doesn’t mean changing truth, and he’ll look at the evidence.",repaired:"You recovered and he’s willing.",closed:"He felt dismissed."},
-debrief:["Grant that science revises itself, and that this is a strength.","Distinguish changing knowledge from changing truth.","To say “we were wrong” presupposes a truth we missed.","Don’t overclaim certainty, and don’t pretend science is the enemy.","Van Til (Apologetics syllabus, ch. 4) on the uniformity of nature is a useful companion."],
-scripture:["Proverbs 25:2","Psalm 111:2","Hebrews 11:3"],study:"ism-relativism",sources:[S.sepMoralRelativism,S.tag]}
+debrief:["Grant that science revises itself, and that this is a strength.","Distinguish changing knowledge from changing truth.","To say “we were wrong” presupposes a truth we missed.","Don’t overclaim certainty, and don’t pretend science is the enemy.","Van Til (The Defense of the Faith, 1955, ch. VI, p. 120) on the uniformity of nature is a useful companion."],
+scripture:["Proverbs 25:2","Psalm 111:2","Hebrews 11:3"],study:"ism-relativism",sources:[S.dof,S.sepMoralRelativism,S.tag]}
 ];

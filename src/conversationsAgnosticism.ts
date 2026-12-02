@@ -27,8 +27,8 @@ turns:[
  fix:{t:"I’m sorry, I got ahead of myself. Thanks for being open.",f:"A humble repair."}}
 ],
 ending:{strong:"He’s still agnostic, but he saw the difference between “I don’t know” and “no one can know,” and he agreed to read.",repaired:"You recovered and he agreed to look.",closed:"He felt judged and closed the subject."},
-debrief:["Separate “I don’t know” (humble) from “no one can know” (a large claim).","Ask how he knows the limits of knowledge, but don’t spring it as a trap.","Van Til (Apologetics syllabus, ch. 5) says popular agnostics demand to be shown by reason alone, while depending on authorities (experts) in everyday life.","Offer a small, concrete step."],
-scripture:["Romans 1:19–20","John 7:17","Acts 17:27"],study:"ism-agnosticism",sources:[S.sepAtheism]},
+debrief:["Separate “I don’t know” (humble) from “no one can know” (a large claim).","Ask how he knows the limits of knowledge, but don’t spring it as a trap.","Van Til (The Defense of the Faith, 1955, ch. VII, pp. 140–141) says popular atheists and agnostics claim they must be shown by “reason” alone, while the great non-Christian thinkers admit they depend on experts and others who know more.","Offer a small, concrete step."],
+scripture:["Romans 1:19–20","John 7:17","Acts 17:27"],study:"ism-agnosticism",sources:[S.dof,S.sepAtheism]},
 
 {id:"cv-agn-02",ism:"agnosticism",title:"“Not enough evidence either way”",persona:"Physician",level:2,
 opener:"A physician says she weighs evidence for a living, and for God the evidence is balanced, so she withholds judgment.",
@@ -55,8 +55,8 @@ turns:[
  fix:{t:"I was wrong. Read critical sources too. That’s fair.",f:"A good repair."}}
 ],
 ending:{strong:"She agreed to examine the evidence critically, and you showed respect for her standards.",repaired:"You recovered, and she’s still willing.",closed:"She felt dismissed and ended the conversation."},
-debrief:["Respect her method, then ask who sets the standards of evidence.","Use examples she already accepts (history, persons).","Frame the resurrection as a historical case to examine.","Encourage reading critical sources.","Van Til: evidence is not interpreted from neutral ground (Apologetics syllabus, ch. 4), but speak plainly, not technically."],
-scripture:["Luke 1:1–4","1 Corinthians 15:3–8","Acts 17:11"],study:"ism-agnosticism",sources:[S.sepAtheism,S.tag]},
+debrief:["Respect her method, then ask who sets the standards of evidence.","Use examples she already accepts (history, persons).","Frame the resurrection as a historical case to examine.","Encourage reading critical sources.","Van Til: evidence is not interpreted from neutral ground (The Defense of the Faith, 1955, ch. VI, p. 117), but speak plainly, not technically."],
+scripture:["Luke 1:1–4","1 Corinthians 15:3–8","Acts 17:11"],study:"ism-agnosticism",sources:[S.dof,S.sepAtheism,S.tag]},
 
 {id:"cv-agn-03",ism:"agnosticism",title:"“God is unknowable”",persona:"Philosophy minor",level:2,
 opener:"A philosophy minor says that even if God exists, our minds can’t reach Him, so He is unknowable.",
