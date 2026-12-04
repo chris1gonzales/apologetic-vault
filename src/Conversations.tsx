@@ -13,12 +13,15 @@ const save=(p:Prog)=>{try{localStorage.setItem(KEY,JSON.stringify(p))}catch{}};
 function order(seed:string):number[]{let h=0;for(const ch of seed)h=(h*31+ch.charCodeAt(0))>>>0;const a=[0,1,2];for(let i=2;i>0;i--){h=(h*1103515245+12345)>>>0;const j=h%(i+1);[a[i],a[j]]=[a[j],a[i]]}return a}
 type Kind='a'|'b'|'c';
 type Step={turn:number;stage:'ask'|'fb'|'push'|'fixfb'|'done';kind?:Kind;log:('strong'|'repaired'|'weak')[];closed:boolean};
+const pend=():{title:string;sc:boolean}|null=>{try{const v=sessionStorage.getItem('vr-sim');if(v)sessionStorage.removeItem('vr-sim');return v?JSON.parse(v):null}catch{return null}};
 const lvl=['','Gentle','Moderate','Demanding'];
 
 export default function Conversations({children,onStudy}:{children:React.ReactNode;onStudy:(id:string)=>void}){
-  const[tab,setTab]=useState<'conv'|'quick'>('conv');
+  const[pd]=useState(pend);
+  const found=pd&&!pd.sc?conversations.find(c=>(c as unknown as{title?:string}).title===pd.title):undefined;
+  const[tab,setTab]=useState<'conv'|'quick'>(pd&&pd.sc?'quick':'conv');
   const[filter,setFilter]=useState<Ism|'all'>('all');
-  const[cur,setCur]=useState<Conv|null>(null);
+  const[cur,setCur]=useState<Conv|null>(found||null);
   const[step,setStep]=useState<Step>({turn:0,stage:'ask',log:[],closed:false});
   const[prog,setProg]=useState<Prog>(load);
   const isms=useMemo(()=>Array.from(new Set(conversations.map(c=>c.ism))),[]);
