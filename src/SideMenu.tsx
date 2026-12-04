@@ -2,7 +2,7 @@ import {useEffect,useState} from 'react';
 import {ChevronDown,ChevronRight} from 'lucide-react';
 export type MenuGroup={id:string;label:string;items:[string,string][];note?:string};
 export const menuGroups:MenuGroup[]=[
-{id:'start',label:'Start',items:[['home','Overview'],['topics','Browse by topic'],['search','Search'],['curriculum','Study course']]},
+{id:'start',label:'Start',items:[['home','Overview'],['search','Search'],['curriculum','Study course']]},
 {id:'scripture',label:'Scripture',items:[['bibleReader','Bible Reader'],['passageFinder','Find a passage'],['phraseSearch','Phrase search'],['scripture','Scripture research'],['workspace','Scripture workspace'],['exegesis','Biblical Exegesis'],['confession1689','1689 Confession'],['sources','Sources']]},
 {id:'theology',label:'Theology and history',items:[['theology','Systematic Theology'],['history','Historical Theology'],['churchHistory','Councils & the Fathers'],['baptistLine','The Baptist line'],['confessions','Creeds & Confessions'],['rapture','Timing of the rapture']]},
 {id:'apologetics',label:'Apologetics and method',items:[['apologetics','Christian Apologetics'],['simulator','Apologetics Simulator'],['logicArgumentation','Logic & TAG'],['apologeticsFramework','Standards & method']]},
