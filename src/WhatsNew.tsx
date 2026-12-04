@@ -3,6 +3,7 @@ type Go={page:string;title:string;tab?:string;key?:string;hd?:string};
 type Item={title:string;where:string;since:string;go:Go};
 const CARD='torahQuran';
 export const whatsNew:Item[]=[
+{title:'Q and the Synoptic Problem: key sources now read (Farrer, Kloppenborg 1978 and 2008, Singsa)',where:'Synoptic Problem & Q › Q 11:49 and Farrer hypothesis',since:'3.72',go:{page:'synopticQ',title:'Who is speaking: Wisdom or Jesus?'}},
 {title:'“Rameses” in Genesis 47:11 and Exodus 1:11: a later name?',where:'Torah & Qur’anic accounts › Joseph in Egypt › contradiction card',since:'3.65',go:{page:CARD,title:'“Rameses” in Genesis 47:11 and Exodus 1:11: a later name?',tab:'accounts',key:'joseph',hd:'“Rameses” in Genesis 47:11 and Exodus 1:11: a later name?'}},
 {title:'“The king”, not Pharaoh; and the price of Joseph',where:'Torah & Qur’anic accounts › Joseph in Egypt › contradiction card',since:'3.65',go:{page:CARD,title:'“The king”, not Pharaoh; and the price of Joseph',tab:'accounts',key:'joseph',hd:'“The king”, not Pharaoh; and the price of Joseph'}},
 {title:'Egyptology and Exodus sources (Hoffmeier, Shaw & Nicholson, Bierbrier, Schipper)',where:'Sources › Primary sources',since:'3.65',go:{page:'sources',title:'Hoffmeier',tab:'primary'}}];
