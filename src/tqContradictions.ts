@@ -539,7 +539,7 @@ export const contradictions:Contra[]=[
 "tref": "Genesis 37:27–28; 41:14–16; 47:5–6",
 "qref": "Q 12:19–20, 43, 50",
 "t": "Genesis calls Joseph’s ruler “Pharaoh” throughout (41:14; 47:5). Joseph is drawn from the pit by Midianite traders and sold to Ishmaelites for “twenty pieces of silver” (37:28).",
-"q": "In sūrat Yūsuf the ruler is always “the king” (12:43, 50), and the word “Pharaoh” does not occur in the surah (checked in the stored text). A caravan’s waterdrawer finds him and “they sold him for a low price, a number of silver coins” (12:19–20). The Arabic is “darāhima maʿdūda”, a few dirhams.",
+"q": "In sūrat Yūsuf the ruler is always “the king” (12:43, 50, 54, 72, 76), and the word “Pharaoh” does not occur in the surah (checked in the stored text). For Moses’ ruler the Qur’an says “Pharaoh” (for example 28:38; 40:36). A caravan’s waterdrawer finds him and “they sold him for a low price, a number of silver coins” (12:19–20). The Arabic is “darāhima maʿdūda”, a few dirhams.",
 "bible": [
 [
 "Genesis 37:27–28",
@@ -563,12 +563,17 @@ export const contradictions:Contra[]=[
 "muslim": [
 {
 "w": "Observation from the stored text",
-"t": "The word “Pharaoh” does not appear in Pickthall’s sūrat Yūsuf; the ruler is called “the king” (12:43, 50, and others).",
+"t": "The word “Pharaoh” does not appear in Pickthall’s sūrat Yūsuf. The ruler is called “the king” at 12:43, 50, 54, 72 and 76. In the surahs about Moses the ruler is “Pharaoh” (for example 28:38; 40:36).",
 "s": "checked"
 },
 {
-"w": "Why “king”",
-"t": "Some writers say the ruler in Joseph’s time was not a native Egyptian king and so not styled “Pharaoh”. I have not traced who argues it or how well.",
+"w": "The Muslim argument",
+"t": "Islamic Awareness (an advocacy site) argues that the Qur’an’s “king” for Joseph and “Pharaoh” for Moses is accurate, because Joseph lived in the Hyksos period, before “Pharaoh” was used of the king, while Genesis uses “Pharaoh” throughout. It cites Wilkinson, Gardiner, Kitchen, Hoffmeier, Vergote and Redford. I read the page through a summary, and I have not checked those works.",
+"s": "secondary"
+},
+{
+"w": "The Wilkinson quotation",
+"t": "Islamic Awareness quotes Wilkinson as calling “pharaoh” for pre-New Kingdom rulers “strictly anachronistic”. I have not seen Wilkinson’s page (Thames & Hudson Dictionary of Ancient Egypt, p. 186).",
 "s": "verify"
 },
 {
@@ -577,11 +582,66 @@ export const contradictions:Contra[]=[
 "s": "checked"
 }
 ],
-"assess": "The title is a real difference of naming, and the price is not a conflict because the Qur’an gives no number. Genesis 37:27–28 is itself hard to read as to who sold Joseph, the brothers or the Midianites, and the Qur’an’s “they sold him” does not settle it. Scripture is the earlier account.",
+"assess": "The sum is not a conflict, because the Qur’an gives no number. The title is a real difference of naming. The Egyptology is agreed by both sides: per-aa, “great house”, first named the palace and came to be used of the king in the New Kingdom (Shaw and Nicholson, p. 222; Bierbrier, entry “Pharaoh”; Hoffmeier, Israel in Egypt, pp. 87–88, all read at the source). Hoffmeier adds that the bare title with no personal name is the Egyptian usage from about the fifteenth to the tenth century, which is how Genesis and Exodus use it, and that in the Joseph story it “could reflect the New Kingdom setting of the story” (pp. 87–88). If the story is earlier, he says its use in Genesis fits the time of writing. Bierbrier says the first known use as a title with the king’s name is under Sheshonq I. So the Muslim argument needs two things: that Joseph lived in the Hyksos period (Bierbrier says only that the background “may” refer to it) and that a later title in a narrator’s account is an error and not the narrator’s own word for the king. The first is disputed and the second is an assumption. A Christian reply that the Qur’an has the same problem at 50:12–14 does not hold on the text: the list there runs Noah, Ar-Rass, Thamūd, ʿĀd, Pharaoh, Lot’s people, names no Joseph, and is not in time order (checked in the stored text; the reply itself was read through a summary). Genesis 37:27–28 is itself hard to read as to who sold Joseph, the brothers or the Midianites. Scripture is the earlier account. See the next card for Rameses.",
 "mss": "The Hebrew of Genesis 37:28 reads twenty pieces of silver. Some versions differ on the unit or the number (verify in the apparatus).",
 "src": [
 "ik12100",
-"tabari"
+"tabari",
+"hoffie97",
+"shaw",
+"bierbrier",
+"iajoseph",
+"torahpharaoh"
+]
+},
+{
+"id": "rameses",
+"acct": "joseph",
+"title": "“Rameses” in Genesis 47:11 and Exodus 1:11: a later name?",
+"type": "Name or identity",
+"strength": "Depends on reading",
+"tref": "Genesis 47:11; Exodus 1:11; 12:37; Numbers 33:3, 5",
+"qref": "Not in the Qur’an (no Rameses; see note)",
+"t": "Genesis says Joseph settled his family “in the land of Rameses” (47:11). Exodus says the Israelites built “Pithom and Raamses” (1:11). The Egyptian city Pi-Ramesses was built under Ramesses II in the Nineteenth Dynasty, so the name is later than Joseph on any dating.",
+"q": "The Qur’an names no Egyptian city or land of Rameses. The point is raised because it shows how scholars on every side treat a later place-name inside an earlier story, and it sits beside the “Pharaoh” point on the previous card.",
+"bible": [
+[
+"Genesis 47:11",
+"And Joseph placed his father and his brethren, and gave them a possession in the land of Egypt, in the best of the land, in the land of Rameses, as Pharaoh had commanded."
+],
+[
+"Exodus 1:11",
+"Therefore they did set over them taskmasters to afflict them with their burdens. And they built for Pharaoh treasure cities, Pithom and Raamses."
+]
+],
+"quran": [
+[
+"Note on the text",
+"No verse of Pickthall’s translation contains Rameses, Pithom, Zoan or Tanis (searched in the stored text). The Qur’an cannot be set against Genesis here."
+]
+],
+"muslim": [
+{
+"w": "Observation from the stored text",
+"t": "Searching the stored Pickthall text finds no Rameses, Pithom, Zoan or Tanis.",
+"s": "checked"
+},
+{
+"w": "Use in the Muslim argument",
+"t": "Writers who press the later-name point may cite “Rameses” in Genesis 47:11 as a sign that Genesis was written long after Joseph. I have not traced who argues this or how, so treat the use as unconfirmed.",
+"s": "verify"
+}
+],
+"assess": "Scholars who hold the Bible true disagree about the name, and the disagreement is about a name, not about whether the events happened. Hoffmeier (1997) says the name could be “only the later modernization of the text” and points to Nineteenth–Twentieth Dynasty writing or editing (pp. 121–122). In 2007 he calls Genesis 47:11 “technically … anachronistic”, reflecting the period of authorship, and says it would be natural if Moses lived in Ramesside Egypt (JETS 50/2, p. 234 n. 53). He rejects the idea of an editor’s update because known updates usually keep both names, as in Genesis 14:2 (“Bela, (that is Zoar)”) and Judges 18:29, and because Psalm 78 uses Zoan, not Rameses (pp. 233–34). Wood argues the opposite, that editors usually replace the old name and that “Rameses” is a later name in both verses (read through a summary, so verify). Hoffmeier and Rendsburg (2022) say Pi-Ramesses was occupied only from about 1270 to 1135 BC, so the name is “an authentic and datable memory” from that era, and quote Bietak that it came from a tradition older than the Third Intermediate Period (Part I, pp. 3–4). Their linguistic reply to Schipper’s late-seventh-century view says the spelling could be early, and they say this does not prove it (Part II, pp. 38–39). Both papers are advocacy by two scholars answering a critic. They do not discuss the title “Pharaoh”. Scripture’s account does not depend on whether Moses or a later hand wrote this name, and Scripture itself has glosses that set an older place-name beside a newer one (Genesis 14:2; Judges 18:29).",
+"mss": "The Hebrew has Raʿamses at Exodus 1:11 and a different vowelling in the other four places (Hoffmeier and Rendsburg 2022, Part I, n. 3). They report that the Septuagint adds “On, which is Heliopolis” after Rameses at Exodus 1:11 (p. 5). I have not checked the Septuagint itself (verify).",
+"src": [
+"hoffie97",
+"hoffjets",
+"hrp1",
+"hrp2",
+"wood07",
+"schipper15",
+"arm767"
 ]
 },
 {

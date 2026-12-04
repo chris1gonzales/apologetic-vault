@@ -28,6 +28,12 @@ export const S:Record<string,Src>={
   sepQualia:{t:"Stanford Encyclopedia: Qualia: The Knowledge Argument",u:"https://plato.stanford.edu/entries/qualia-knowledge/",b:"secondary"},
   iepScientism:{t:"IEP: Scientism (definitions, defenses, critiques)",u:"https://iep.utm.edu/scientism/",b:"secondary"},
   karistoScientism:{t:"Hietanen and others, How Not to Criticise Scientism (Metaphilosophy 51/4, 2020; abstract read; advocate-leaning)",u:"https://philarchive.org/archive/HIEHNT",b:"secondary"},
+  sepMonism:{t:"Stanford Encyclopedia: Monism (kinds of monism; arguments for and against)",u:"https://plato.stanford.edu/entries/monism/",b:"secondary"},
+  sepSkepticism:{t:"Stanford Encyclopedia: Skepticism (2006 archive version)",u:"https://plato.stanford.edu/archives/sum2006/entries/skepticism",b:"secondary"},
+  sepSkepticismAncient:{t:"Stanford Encyclopedia: Ancient Skepticism (search excerpt only)",u:"https://plato.stanford.edu/entries/skepticism-ancient/",b:"verify"},
+  iepDiversity:{t:"Internet Encyclopedia of Philosophy: Theories of Religious Diversity",u:"https://iep.utm.edu/reli-div/",b:"secondary"},
+  sepReligiousDiversity:{t:"Stanford Encyclopedia: Religious Diversity (Pluralism), archive (search excerpt only)",u:"https://plato.stanford.edu/archives/sum2004/entries/religious-pluralism/",b:"verify"},
+  sepDeterminism:{t:"Stanford Encyclopedia: Causal Determinism",u:"https://plato.stanford.edu/entries/determinism-causal/",b:"secondary"},
   sepDualism:{t:"Stanford Encyclopedia: Dualism (mind and body; also the theological sense)",u:"https://plato.stanford.edu/entries/dualism/",b:"secondary"},
   tag:{t:"Stanford Encyclopedia: Transcendental Arguments (general; not specific to the theistic version)",u:"https://plato.stanford.edu/entries/transcendental-arguments/",b:"secondary"}
 };

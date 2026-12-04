@@ -1,3 +1,4 @@
+import {useEffect,useState} from 'react';
 import {useUrlTab} from './urlState';
 import {bibleHubUrl} from './bibleLink';
 import './ntMethod.css';
@@ -35,6 +36,7 @@ export const solutionItems:Item[]=[
 'Main objections: the minor agreements, the Mark–Q overlaps, and the need for a document that no one in antiquity names.']},
 {id:'s-farrer',t:'Farrer hypothesis (also Farrer–Goulder, Mark without Q)',b:'secondary',body:[
 'Mark was written first. Matthew used Mark. Luke used both Mark and Matthew. No Q is needed. The double tradition is what Luke took from Matthew. It was proposed by Austin Farrer in 1955 (“On Dispensing with Q”) and was developed by Michael Goulder and Mark Goodacre.',
+'Its main appeal, as its defenders put it, is simplicity: it explains the evidence using only documents we have. Verify: that wording is from a pasted summary, and the app has not checked a source for the claim. Farrer’s essay is usually listed in Nineham, ed., Studies in the Gospels (1955); that publication detail is also unchecked.',
 'Main objections: Fitzmyer’s question of why Luke would break up Matthew’s sermons and rarely keep a saying in Matthew’s setting, and why Luke would pass over Matthew’s additions to Mark. Goodacre has answered each of these. Watson says the matter is open until both procedures are reconstructed in full.'],
 note:'Described in Goodacre, The Synoptic Problem: A Way Through the Maze (2001, open at archive.org), whose preface favours the Farrer theory.'},
 {id:'s-matthean-post',t:'Matthean posteriority (Mark → Luke → Matthew)',b:'verify',body:[
@@ -127,6 +129,53 @@ note:'Ehrman is not a Christian apologist. He is cited as a critical scholar ans
 'Some writers say the discovery of the Gospel of Thomas removed an old objection to Q, since a sayings collection was then known to have existed. Goodacre rejects that move: a Q reconstruction has narrative properties, whereas Thomas is a pure sayings collection with no geography or timeline (Christian Century review of his book, excerpt). The Reformed answer does not depend on either side of that point. A source that Matthew or Luke used is not a rival gospel. The Gospels we have are the Scripture God gave.']}
 ];
 
+
+// ---------- Q 11:49 STUDY (v3.63) ----------
+export const q1149Items:Item[]=[
+{id:'q-texts',t:'The two texts',b:'secondary',body:[
+'Luke 11:49 (ESV): “Therefore also the Wisdom of God said, ‘I will send them prophets and apostles, some of whom they will kill and persecute.’” Matthew 23:34 (ESV): “Therefore I send you prophets and wise men and scribes, some of whom you will kill and crucify, and some you will flog in your synagogues and persecute from town to town.”',
+'The differences: in Luke, Wisdom speaks, the verb is future (“I will send”), the targets are “them,” and the messengers are “prophets and apostles.” In Matthew, Jesus speaks, the verb is present (“I send”), the targets are “you,” and the messengers are “prophets and wise men and scribes.” Luke has “kill and persecute”; Matthew adds “crucify” and “flog in your synagogues.”'],
+note:'Read as printed on the ESV passage page and the Bible Hub Luke 11:49 page. The Greek was not compared in this entry. The BSB in the app reads “teachers” where the ESV reads “scribes” in Matthew 23:34.',
+refs:['Luke 11:49','Luke 11:50','Luke 11:51','Matthew 23:34','Matthew 23:35','Matthew 23:36']},
+{id:'q-why',t:'Why scholars call it a Q saying',b:'secondary',body:[
+'Both Gospels carry this saying inside the woes against the scribes and Pharisees (Luke 11:39–52; Matthew 23), material that is not in Mark. That is the pattern the Two-Source Hypothesis assigns to Q, and the saying is usually cited as Q 11:49 by Luke’s numbering. Smith (Bible and Interpretation) says Matthew and Luke vary widely from each other in some of this speech, so the wording of Q here is less secure than in other passages.'],
+note:'The Pharisee-woes location is shown in the Jesus Seminar parallel layout page (seen in a search excerpt). Smith’s remark was read at his article. Neither source discusses 11:49 by itself.'},
+{id:'q-who',t:'Who is speaking: Wisdom or Jesus?',b:'verify',body:[
+'This is the main question of the study. Under the Two-Source Hypothesis one of the evangelists changed Q. A 1978 article in Laval théologique et philosophique (seen only in a search excerpt) argues that it is easier to explain Matthew’s direct “I send” as an alteration of Q (which would read as Luke does) than to suppose Luke moved the saying from Jesus to Wisdom. Under the Farrer hypothesis there is no Q, so the question becomes why Luke would have turned Jesus’ direct speech in Matthew into a saying of Wisdom.',
+'Either way, the app’s own summary is this: the Luke form puts the words in the mouth of “the Wisdom of God,” and the Matthew form puts them in the mouth of Jesus. Which came first depends on which source theory you hold.'],
+note:'Verify. The article could not be opened (the site blocked the request), so its author, title and argument are known only from the search excerpt. Needs the PDF.'},
+{id:'q-whowisdom',t:'What “the Wisdom of God” might refer to',b:'secondary',body:[
+'Commentators have proposed more than one reading. Gill’s commentary (seen on a Bible study site) says he takes it to be Christ, who is the wisdom of God, and notes that some have thought a book called “The Wisdom of God” is being cited. Others take it as God’s own wisdom speaking, in the manner of personified Wisdom in Proverbs 8. The Bible Hub commentary page also lists these options.',
+'Scripture itself calls Christ “the wisdom of God” (1 Corinthians 1:24, 1:30) and says all the treasures of wisdom are hidden in him (Colossians 2:3).'],
+note:'Secondary: commentary excerpts only.',
+refs:['Proverbs 8:1','1 Corinthians 1:24','1 Corinthians 1:30','Colossians 2:3']},
+{id:'q-wisdomchrist',t:'The “Wisdom Christology” debate',b:'verify',body:[
+'Some scholars argue that Q presents Jesus as Wisdom’s envoy or as Wisdom herself, and that Matthew then makes Jesus identify with Wisdom. Singsa’s 2011 thesis on Matthew’s Wisdom Christology treats Q 11:49 (Luke 11:49 // Matthew 23:34a) as one of its test passages, together with Q 7:35, 10:21–22, 11:31–32 and 13:34–35. The thesis itself was seen only in a search excerpt.',
+'Whether Q presents Jesus as Wisdom is a separate question from whether Q existed. The Q Gospel tab looks at the larger claims.'],
+note:'Verify. Only the thesis contents list was seen. No page of the argument was read.'},
+{id:'q-reformed',t:'The Reformed point',b:'secondary',body:[
+'The doctrine does not depend on how this is settled. If the words are Luke’s “the Wisdom of God said,” they are God’s word through Wisdom, whom Scripture identifies with Christ. If they are Matthew’s “I send,” they are Christ’s own words. Both Gospels are Scripture (2 Timothy 3:16), and the Confession says Scripture is interpreted by Scripture (1689 1.9). Do not build a doctrine on a reconstructed Q wording, and do not use Luke’s wording to say Christ is a mere created wisdom figure.',
+'This entry does not decide the source question. It lays out the readings and leaves the matter open.'],
+refs:['2 Timothy 3:16','Luke 24:44']}
+];
+
+// ---------- Q PASSAGE INDEX (v3.63) ----------
+export type QRow={id:string;t:string;luke:string;matt:string;b:B;note:string};
+export const qPassages:QRow[]=[
+{id:'qp-beat',t:'The Beatitudes',luke:'Luke 6:20–23',matt:'Matthew 5:3–12',b:'secondary',note:'Smith (Bible and Interpretation) says the Beatitudes come from Q. Matthew has more beatitudes and “poor in spirit”; Luke has “Blessed are you poor.”'},
+{id:'qp-prayer',t:'The Lord’s Prayer',luke:'Luke 11:2–4',matt:'Matthew 6:9–13',b:'secondary',note:'Smith says it comes from Q. The wording differs; Matthew’s form is longer.'},
+{id:'qp-cent',t:'The centurion’s servant',luke:'Luke 7:1–10',matt:'Matthew 8:5–13',b:'secondary',note:'Smith lists it as narrative in Q. It is one of the few stories in the double tradition.'},
+{id:'qp-wisdom735',t:'Wisdom vindicated by her children',luke:'Luke 7:31–35',matt:'Matthew 11:16–19',b:'secondary',note:'The saying ends “by all her children” in Luke and “by her deeds” in Matthew. Seen in Smith, the SCU Q handout and a Brepols abstract.'},
+{id:'qp-thanks',t:'Thanksgiving to the Father, “no one knows the Son”',luke:'Luke 10:21–22',matt:'Matthew 11:25–27',b:'secondary',note:'Often compared with John’s language. Seen in the SCU Q handout and a Patheos post.'},
+{id:'qp-woes',t:'Woes against the Pharisees and scribes',luke:'Luke 11:39–52',matt:'Matthew 23:1–36',b:'secondary',note:'Smith says the wording and structure are only basically similar and the two sometimes vary widely. See the 11:49 tab for one saying inside it.'},
+{id:'qp-1149',t:'“The Wisdom of God said” (Q 11:49–51)',luke:'Luke 11:49–51',matt:'Matthew 23:34–36',b:'secondary',note:'See the Q 11:49 tab.'},
+{id:'qp-jonah',t:'The sign of Jonah and the queen of the South',luke:'Luke 11:29–32',matt:'Matthew 12:38–42',b:'verify',note:'Singsa lists Q 11:31–32 as Luke 11:31–32 // Matthew 12:41–42. The whole block was not checked against a source.'},
+{id:'qp-lament',t:'Lament over Jerusalem',luke:'Luke 13:34–35',matt:'Matthew 23:37–39',b:'secondary',note:'Listed as Q 13:34–35 in Singsa’s contents list (seen in a search excerpt).'},
+{id:'qp-seed',t:'The mustard seed and the leaven',luke:'Luke 13:18–21',matt:'Matthew 13:31–33',b:'secondary',note:'Listed in the SCU Q handout (seen in a search excerpt). Mark also has a mustard-seed parable, so this is partly triple tradition.'},
+{id:'qp-sheep',t:'The lost sheep',luke:'Luke 15:4–7',matt:'Matthew 18:12–14',b:'verify',note:'A common double-tradition example. No source on this list was read for it.'},
+{id:'qp-masters',t:'Two masters',luke:'Luke 16:13',matt:'Matthew 6:24',b:'verify',note:'A common double-tradition example. No source on this list was read for it.'}
+];
+
 // ---------- REFORMED ----------
 export const reformedItems:Item[]=[
 {id:'r-authority',t:'Scripture’s authority does not wait on a source theory',b:'secondary',body:[
@@ -145,6 +194,13 @@ refs:['Luke 1:1–4','2 Timothy 3:16','2 Peter 1:21']},
 
 // ---------- SOURCES ----------
 export const sources:{t:string;u?:string;b:B;r:string}[]=[
+{t:'ESV: Luke 11:49–51 and Matthew 23:34–36 (esv.org)',u:'https://www.esv.org/Lk11.49-51%3BMt23.34-36',b:'secondary',r:'Read the passage text in a search excerpt. Used for the wording of both texts in the 11:49 tab.'},
+{t:'Bible Hub: Luke 11:49 and its commentary page',u:'https://biblehub.com/luke/11-49.htm',b:'secondary',r:'Read in a search excerpt: translations of Luke 11:49 and commentary notes on who “the wisdom of God” is. Not read in full.'},
+{t:'Gill, Exposition on Luke 11:49 (via Bible Study Tools)',u:'https://www.biblestudytools.com/nirv/luke/11-49.html',b:'secondary',r:'Excerpt read. Gill takes the Wisdom of God to be Christ and notes a view that a book of that name is cited.'},
+{t:'Laval théologique et philosophique 34/2 (1978), article on Q 11:49 (author and title not seen)',u:'https://www.erudit.org/en/revue/ltp/1978/v34/n2/705665ar.pdf',b:'verify',r:'Seen only in a search excerpt. The site blocked the request when opened. It argues it is easier to explain Matthew’s “I send” as a change of Q than Luke moving the saying from Jesus to Wisdom. Needs the PDF.'},
+{t:'Singsa, “Matthew’s Wisdom Christology in its Jewish context” (ACU thesis, 2011)',u:'https://acuresearchbank.acu.edu.au/download/4a38ca8a7db3927618a540b2b191534eb5266ccd9eca3ef1976046c6f58da869/1345031/Singsa_2011_Matthews_wisdom_christology_in_its_jewish.pdf',b:'verify',r:'Seen only in a search excerpt (contents list naming Q 7:18–35, 11:49, 13:34–35, 10:21–22, 11:31–32). The argument was not read.'},
+{t:'Santa Clara University handout of Q passages (Murphy, SCTR 026)',u:'https://webpages.scu.edu/ftp/cmurphy/courses/sctr026/texts/q_passages.pdf',b:'secondary',r:'Seen in a search excerpt. Lists Q 13:18–21, 10:21–22 and 7:35 parallels, with a note that Luke is usually thought closer to Q. Not read in full.'},
+{t:'Jesus Seminar parallel layout of the Pharisee woes (virtualreligion.net)',u:'https://virtualreligion.net/forum/RLQ/q_pharisees.html',b:'advocate',r:'Seen in a search excerpt. A Q-theory site. It shows Luke 11:49 and Matthew 23:34 side by side inside the woes and says both authors rearranged a shared list.'},
 {t:'Strickland, “When (and How) English-speaking Evangelicals Embraced Q,” Themelios 43/1',u:'https://www.thegospelcoalition.org/themelios/article/when-and-how-english-speaking-evangelicals-embraced-q/',b:'checked',r:'Read in full. Early evangelical acceptance of the 2SH; no single orthodox solution; he prefers Farrer.'},
 {t:'Blomberg, Themelios 12/2 (mid-1980s)',b:'checked',r:'Read in full. Q preferable to its competitors on the whole; Luke’s reordering of Matthew’s discourses not well explained; Griesbach has not explained Mark omitting Q material. No link kept.'},
 {t:'Bigg, “The Q Debate since 1955,” Themelios 6/2 (c. 1980; date not shown)',u:'https://www.thegospelcoalition.org/themelios/article/the-q-debate-since-1955/',b:'checked',r:'Read through a summary of the page. Arguments for (Kümmel, Taylor, Fitzmyer) and against (Farrer, Downing, Sanders, Farmer); Bigg’s own assessment.'},
@@ -170,10 +226,27 @@ export const sources:{t:string;u?:string;b:B;r:string}[]=[
 {t:'Goodacre, The Synoptic Problem: A Way Through the Maze (2001)',u:'https://archive.org/stream/synopticproblemw00good/synopticproblemw00good_djvu.txt',b:'secondary',r:'Public-domain full text, opened in part: double tradition about 200–250 verses (ch. 2); describes the Farrer theory (Markan priority, Luke knew Matthew, no Q). Advocate for Farrer.'}
 ];
 
-const TABS=['data','solutions','for','against','gospel','reformed','sources'] as const;
+const TABS=['data','solutions','for','against','gospel','passages','q1149','reformed','sources'] as const;
 type Tab=typeof TABS[number];
-const NAMES:Record<Tab,string>={data:'The data',solutions:'Solutions',for:'For Q',against:'Against Q',gospel:'“Q Gospel” claims',reformed:'Reformed view',sources:'Sources'};
-export const synopticSearch={dataItems,solutionItems,forItems,againstItems,gospelItems,reformedItems,sources};
+const NAMES:Record<Tab,string>={data:'The data',solutions:'Solutions',for:'For Q',against:'Against Q',gospel:'“Q Gospel” claims',passages:'Q passages',q1149:'Q 11:49',reformed:'Reformed view',sources:'Sources'};
+export const synopticSearch={q1149Items,qPassages,dataItems,solutionItems,forItems,againstItems,gospelItems,reformedItems,sources};
+
+type Corp=Record<string,string[][]>;
+let bsbCache:Corp|null=null;
+async function loadBsb(){if(bsbCache)return bsbCache;const r=await fetch('/corpus/bsb.json');if(!r.ok)throw Error('HTTP '+r.status);return bsbCache=await r.json()}
+function bsbRange(c:Corp|null,ref:string):{v:string;t:string}[]{
+if(!c)return[];const m=ref.match(/^(\d?\s?[A-Za-z]+) (\d+):(\d+)(?:–(?:(\d+):)?(\d+))?$/);if(!m)return[];
+const book=m[1],ch=+m[2],a=+m[3];const ch2=m[4]?+m[4]:ch;const b=m[5]?+m[5]:a;const bk=c[book];if(!bk)return[];
+const out:{v:string;t:string}[]=[];for(let cc=ch;cc<=ch2;cc++){const cv=bk[cc-1]||[];const s=cc===ch?a:1;const e=cc===ch2?b:cv.length;for(let v=s;v<=e;v++)if(cv[v-1])out.push({v:(ch2!==ch?cc+':':'')+v,t:cv[v-1]})}
+return out}
+const Col=({title,ref_,c}:{title:string;ref_:string;c:Corp|null})=>{const rows=bsbRange(c,ref_);const u=bibleHubUrl(ref_);return <div className="q-col"><h4>{title}: {ref_}{u&&<> <a href={u} target="_blank" rel="noopener noreferrer">NASB ↗</a></>}</h4>{!c?<p>Loading the BSB text…</p>:rows.length?rows.map(r=><p key={r.v}><sup>{r.v}</sup> {r.t}</p>):<p>Text not found for this reference in the stored BSB.</p>}</div>};
+function QPassages(){
+const [c,setC]=useState<Corp|null>(bsbCache),[err,setErr]=useState('');
+useEffect(()=>{if(bsbCache)return;let on=true;loadBsb().then(d=>on&&setC(d)).catch(e=>on&&setErr(String(e)));return()=>{on=false}},[]);
+return <div className="panel"><p>Passages usually assigned to Q, meaning material in both Matthew and Luke but not in Mark. Each opens Luke and Matthew side by side in the Berean Standard Bible stored in the app, with NASB links on Bible Hub for when you are online. Q is the scholars’ reconstruction, not a document anyone holds. This list is not the Q text. It is a set of well-known double-tradition parallels. The page does not link to the International Q Project text, because that site was not opened for this list.</p>
+<p><b>What “Q” means here.</b> It is the label for a hypothetical source of sayings behind Matthew and Luke (from the German <i>Quelle</i>, “source”). It is not the Qur’an, and it is not the “Q” in Qumran cave numbers such as 4Q or 11Q.</p>
+{err&&<p>Could not load the text: {err}. Open the app once online so the text can be stored.</p>}
+{qPassages.map(r=><details key={r.id}><summary>{r.t} ({r.luke} // {r.matt}) <Badge b={r.b}/></summary><p>{r.note}</p><div className="q-grid"><Col title="Luke" ref_={r.luke} c={c}/><Col title="Matthew" ref_={r.matt} c={c}/></div></details>)}</div>}
 const Refs=({refs}:{refs:string[]})=><div className="ntm-refs">{refs.map(r=>{const u=bibleHubUrl(r);return u?<a key={r} href={u} target="_blank" rel="noopener noreferrer">{r} ↗</a>:<span key={r}>{r}</span>})}</div>;
 const List=({items,intro}:{items:(Item&{refs?:string[]})[];intro:string})=><div className="panel"><p>{intro}</p>{items.map(it=><details key={it.id}><summary>{it.t} <Badge b={it.b}/></summary>{it.body.map((p,i)=><p key={i}>{p}</p>)}{it.note&&<p className="ntm-note">{it.note}</p>}{it.refs&&<Refs refs={it.refs}/>}</details>)}</div>;
 export default function SynopticQ(){
@@ -185,6 +258,8 @@ return <div className="ntm"><div className="page-head"><span className="eyebrow"
 {tab==='for'&&<List intro="The arguments for Q, with the main reply to each. Most are stated by defenders and answered by Goodacre or Watson." items={forItems}/>}
 {tab==='against'&&<List intro="The case against Q and for alternatives. Goodacre and Watson hold Markan priority. Derickson holds Matthean priority and is an advocate." items={againstItems}/>}
 {tab==='gospel'&&<List intro="Q as a sayings gospel with layers, a community and a competing view of salvation. This is a separate claim from the existence of Q, and critics of the claim include scholars who accept Q." items={gospelItems}/>}
+{tab==='passages'&&<QPassages/>}
+{tab==='q1149'&&<List intro="One saying in Q, Luke 11:49 // Matthew 23:34, where the two Gospels differ on who is speaking. This tab states the texts, the open question and the Reformed point. It does not settle the source question." items={q1149Items}/>}
 {tab==='reformed'&&<List intro="What the Reformed and Baptist commitments here require, and do not require." items={reformedItems}/>}
 {tab==='sources'&&<div className="panel"><h2>Sources</h2><p>Links open externally and need an internet connection. Each entry says what was actually read. Badges: Checked means read at source, Secondary means read through a summary or review, Advocate means a source that argues one side, Verify means abstract, excerpt or preview only, or not read.</p><div className="ntm-sources">{sources.map(s=><div key={s.t} className="ntm-src">{s.u?<a href={s.u} target="_blank" rel="noopener noreferrer">{s.t} ↗</a>:<strong>{s.t}</strong>} <Badge b={s.b}/><small>{s.r}</small></div>)}</div></div>}
 </div>}
