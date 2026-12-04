@@ -1,7 +1,7 @@
 // Torah–Qur’an contradiction cards. English: KJV and Pickthall (1930), public domain. Muslim explanations carry a status: checked (excerpt seen at source), secondary, or verify.
 export type Strength='Direct conflict'|'Different detail'|'Addition only'|'Depends on reading';
 export type Mus={w:string,t:string,s:'checked'|'secondary'|'verify'};
-export type Contra={id:string,acct:string,title:string,type:string,strength:Strength,tref:string,qref:string,t:string,q:string,bible:string[][],quran:string[][],muslim:Mus[],assess:string,mss:string,src:string[]};
+export type Contra={id:string,acct:string,title:string,type:string,strength:Strength,tref:string,qref:string,t:string,q:string,bible:string[][],quran:string[][],muslim:Mus[],assess:string,mss:string,src:string[],kw?:string};
 export const contradictions:Contra[]=[
 {
 "id": "signs",
@@ -532,6 +532,7 @@ export const contradictions:Contra[]=[
 },
 {
 "id": "kingprice",
+"kw": "Pharaoh title anachronism Egyptian king ruler malik Sheshonq Hyksos Egyptology",
 "acct": "joseph",
 "title": "“The king”, not Pharaoh; and the price of Joseph",
 "type": "Name or identity",
@@ -573,7 +574,7 @@ export const contradictions:Contra[]=[
 },
 {
 "w": "The Wilkinson quotation",
-"t": "Islamic Awareness quotes Wilkinson as calling “pharaoh” for pre-New Kingdom rulers “strictly anachronistic”. I have not seen Wilkinson’s page (Thames & Hudson Dictionary of Ancient Egypt, p. 186).",
+"t": "Islamic Awareness quotes Wilkinson as calling “pharaoh” for pre-New Kingdom rulers “strictly anachronistic”. I have not seen the page: Toby Wilkinson, The Thames & Hudson Dictionary of Ancient Egypt (2005), p. 186. The page number is Islamic Awareness’s and may differ between editions. No digital copy was found.",
 "s": "verify"
 },
 {
@@ -592,7 +593,7 @@ export const contradictions:Contra[]=[
 "bierbrier",
 "iajoseph",
 "torahpharaoh"
-]
+, "wilkinson05"]
 },
 {
 "id": "rameses",

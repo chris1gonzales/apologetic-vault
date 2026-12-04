@@ -33,3 +33,12 @@
 .crumbs span{padding:3px 4px;color:#e7e9ef}
 .crumbs .crumb-back{border:1px solid #c9a96a;color:#c9a96a;padding:5px 10px;border-radius:8px;font-weight:600}
 @media print{.crumbs{display:none!important}}
+
+.menu-note{display:block;margin:6px 8px 4px 12px;padding:6px 8px;border-left:2px solid var(--gold,#bfa66c);font-size:.78rem;line-height:1.35;opacity:.85}
+.whatsnew{margin:0 0 24px}
+.whatsnew .wn-list{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.whatsnew button.wn-item{text-align:left;cursor:pointer;padding:12px 14px;border-radius:10px;border:1px solid rgba(191,166,108,.35);background:rgba(255,255,255,.03);color:inherit;font:inherit}
+.whatsnew button.wn-item:hover{border-color:var(--gold,#bfa66c)}
+.whatsnew .wn-where{display:block;font-size:.75rem;opacity:.7;margin-top:4px}
+.citedby{display:block;margin-top:4px;font-size:.8rem}
+.citedby button{background:none;border:0;padding:0;margin-right:10px;color:var(--gold,#bfa66c);cursor:pointer;font:inherit;text-decoration:underline}
