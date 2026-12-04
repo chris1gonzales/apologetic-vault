@@ -42,3 +42,16 @@
 .whatsnew .wn-where{display:block;font-size:.75rem;opacity:.7;margin-top:4px}
 .citedby{display:block;margin-top:4px;font-size:.8rem}
 .citedby button{background:none;border:0;padding:0;margin-right:10px;color:var(--gold,#bfa66c);cursor:pointer;font:inherit;text-decoration:underline}
+
+.bt-list,.bt-rows{display:flex;flex-direction:column;gap:10px;margin:14px 0 24px}
+.bt-card,.bt-row{display:flex;flex-direction:column;gap:4px;text-align:left;width:100%;box-sizing:border-box;min-height:44px;padding:14px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);color:inherit;font:inherit;cursor:pointer;text-decoration:none}
+.bt-card:hover,.bt-row:hover{border-color:var(--gold,#d2b072)}
+.bt-card strong{font-family:'Libre Baskerville',Georgia,serif;font-size:1.02rem;line-height:1.35}
+.bt-desc{font-size:.9rem;line-height:1.45;opacity:.8}
+.bt-area{font-size:.75rem;letter-spacing:.04em;color:var(--gold,#d2b072)}
+.bt-back{background:none;border:0;color:var(--gold,#d2b072);font:inherit;min-height:44px;padding:0;cursor:pointer}
+.bt-counts{display:flex;gap:8px;flex-wrap:wrap}
+.bt-static{cursor:default}
+.bt-badge{align-self:flex-start;font-size:.75rem;font-weight:700;padding:3px 8px;border-radius:6px;border:1px solid currentColor;margin-top:4px}
+.bt-checked{color:#7bd88f}.bt-secondary{color:#e6c35c}.bt-verify{color:#f0a07a}
+@media(max-width:700px){.quran-tool .qtabs{flex-wrap:wrap !important;overflow-x:visible !important}}
