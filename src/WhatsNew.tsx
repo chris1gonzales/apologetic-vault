@@ -3,6 +3,7 @@ type Go={page:string;title:string;tab?:string;key?:string;hd?:string};
 type Item={title:string;where:string;since:string;go:Go};
 const CARD='torahQuran';
 export const whatsNew:Item[]=[
+{title:'Jehovah’s Witnesses, five more (blood, hell and the soul, “Jesus is Michael”, the torture stake and holidays, the 144,000 and other sheep)',where:'Apologetics Simulator › Conversations › Jehovah’s Witnesses',since:'3.80',go:{page:'simulator',title:'“God forbids blood. Acts 15:29”'}},
 {title:'Latter-day Saints: Mosiah 15 conversation rebuilt on the Church’s official 1916 statement “The Father and the Son” (read in full); becoming-gods conversations now cite it',where:'Apologetics Simulator › Conversations › Latter-day Saints',since:'3.79',go:{page:'simulator',title:'“Mosiah 15 says the Son is the Father”'}},
 {title:'Latter-day Saints, five more from their own Book of Mormon (lost plain and precious parts, “only one God” in Alma 11, God unchanging in Mormon 9, grace in Mosiah, Mosiah 15)',where:'Apologetics Simulator › Conversations › Latter-day Saints',since:'3.78',go:{page:'simulator',title:'“Your Bible lost plain and precious parts”'}},
 {title:'Latter-day Saints at the door: five new practice conversations (the Great Apostasy, the Godhead, grace “after all we can do”, “pray about it”, becoming like God)',where:'Apologetics Simulator › Conversations › Latter-day Saints',since:'3.77',go:{page:'simulator',title:'“The true church was lost, and Joseph Smith restored it”'}},

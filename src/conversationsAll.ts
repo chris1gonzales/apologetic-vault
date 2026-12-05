@@ -15,6 +15,7 @@ import{determinismConvs}from './conversationsDeterminism';
 import{islamConvs}from './conversationsIslam';
 import{islamConvs2}from './conversationsIslam2';
 import{jwConvs}from './conversationsJW';
+import{jwConvs2}from './conversationsJW2';
 import{ldsConvs}from './conversationsLDS';
 import{ldsConvs2}from './conversationsLDS2';
-export const conversations:Conv[]=[...atheismConvs,...naturalismConvs,...agnosticismConvs,...relativismConvs,...nihilismConvs,...humanismConvs,...materialismConvs,...scientismConvs,...dualismConvs,...monismConvs,...skepticismConvs,...pluralismConvs,...determinismConvs,...islamConvs,...islamConvs2,...jwConvs,...ldsConvs,...ldsConvs2];
+export const conversations:Conv[]=[...atheismConvs,...naturalismConvs,...agnosticismConvs,...relativismConvs,...nihilismConvs,...humanismConvs,...materialismConvs,...scientismConvs,...dualismConvs,...monismConvs,...skepticismConvs,...pluralismConvs,...determinismConvs,...islamConvs,...islamConvs2,...jwConvs,...jwConvs2,...ldsConvs,...ldsConvs2];
