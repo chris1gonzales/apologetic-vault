@@ -3,6 +3,9 @@ type Go={page:string;title:string;tab?:string;key?:string;hd?:string};
 type Item={title:string;where:string;since:string;go:Go};
 const CARD='torahQuran';
 export const whatsNew:Item[]=[
+{title:'Roman Catholics, five more from the Catechism of the Catholic Church (indulgences, papal infallibility, the deuterocanon, Mary’s dogmas, the seven sacraments)',where:'Apologetics Simulator › Conversations › Roman Catholics',since:'3.85',go:{page:'simulator',title:'“Indulgences are just like helping the dead”'}},
+{title:'Roman Catholics, five more from their own Catechism of the Council of Trent (purgatory, confession, one visible head, baptism, John 6 and the Eucharist); the Mass and saints conversations now cite it',where:'Apologetics Simulator › Conversations › Roman Catholics',since:'3.84',go:{page:'simulator',title:'“What about purgatory?”'}},
+{title:'Roman Catholics: five new conversations with family and friends (authority, Peter the rock, faith and works, the Mass, Mary and the saints)',where:'Apologetics Simulator › Conversations › Roman Catholics',since:'3.83',go:{page:'simulator',title:'“The Church gave you the Bible”'}},
 {title:'Google Drive Research Catalog removed until a new location is chosen (your notes are kept)',where:'Privacy & Deployment',since:'3.82',go:{page:'privacy',title:'Privacy & Deployment'}},
 {title:'Islam in depth: five more street conversations (the Qur’an’s challenge, Seal of the Prophets, peace and violence, scales and assurance, “the same God”)',where:'Apologetics Simulator › Conversations › Islam',since:'3.81',go:{page:'simulator',title:'“The Qur’an is a miracle no one can imitate”'}},
 {title:'Jehovah’s Witnesses, five more (blood, hell and the soul, “Jesus is Michael”, the torture stake and holidays, the 144,000 and other sheep)',where:'Apologetics Simulator › Conversations › Jehovah’s Witnesses',since:'3.80',go:{page:'simulator',title:'“God forbids blood. Acts 15:29”'}},
