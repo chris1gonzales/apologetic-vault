@@ -5,12 +5,16 @@ const cache:{[k:string]:any}={};
 async function getJson(k:string,url:string){if(cache[k])return cache[k];const r=await fetch(url);if(!r.ok)throw Error('HTTP '+r.status);return cache[k]=await r.json()}
 async function getText(k:string,url:string){if(cache[k])return cache[k];const r=await fetch(url);if(!r.ok)throw Error('HTTP '+r.status);return cache[k]=await r.text()}
 const NTSTART=39;
-function Box({n,start}:{n:number,start:string}){
+function Box({n,start,kind,onOpen}:{n:number,start:string,kind:'bible'|'quran',onOpen?:(p:string)=>void}){
 const [q,setQ]=useState(start),[tr,setTr]=useState<'bsb'|'kjv'>('bsb'),[orig,setOrig]=useState(true),[res,setRes]=useState<Found|null>(null),[busy,setBusy]=useState(false),[err,setErr]=useState(''),[copied,setCopied]=useState(false);
-const run=useRef(0);
-async function find(text=q){const id=++run.current;setErr('');setCopied(false);const s=text.trim();if(!s){setRes(null);return}setBusy(true);
+const run=useRef(0);const [wrong,setWrong]=useState<''|'quran'|'bible'>('');
+async function find(text=q){const id=++run.current;setErr('');setWrong('');setCopied(false);const s=text.trim();if(!s){setRes(null);return}setBusy(true);
 try{
- if(isQuran(s)){const [en,raw]=await Promise.all([getJson('pick','/corpus/pickthall.json'),orig?getText('qar','/corpus/quran-simple-v1.1.txt').catch(()=>''):Promise.resolve('')]);
+ if(kind==='bible'&&isQuran(s)){if(id===run.current){setRes(null);setWrong('quran')}return}
+ if(kind==='quran'&&!isQuran(s)&&/^[A-Za-z]/.test(s)&&!/^(q|qur|quran|qur.an|surah|sura)\b/i.test(s)){if(id===run.current){setRes(null);setWrong('bible')}return}
+ if(kind==='quran'){const s2=isQuran(s)?s:'Q '+s;const [en,raw]=await Promise.all([getJson('pick','/corpus/pickthall.json'),orig?getText('qar','/corpus/quran-simple-v1.1.txt').catch(()=>''):Promise.resolve('')]);
+  if(id!==run.current)return;if(!cache.qmap&&raw)cache.qmap=parseArabic(raw);setRes(lookupQuran(s2,en,orig?cache.qmap||null:null))}
+ else if(isQuran(s)){const [en,raw]=await Promise.all([getJson('pick','/corpus/pickthall.json'),orig?getText('qar','/corpus/quran-simple-v1.1.txt').catch(()=>''):Promise.resolve('')]);
   if(id!==run.current)return;if(!cache.qmap&&raw)cache.qmap=parseArabic(raw);setRes(lookupQuran(s,en,orig?cache.qmap||null:null))}
  else{const en:Corp=await getJson(tr,tr==='bsb'?'/corpus/bsb.json':'/corpus/kjv.json');
   const first=s.match(/^(?:[123]|i{1,3})?\s*[A-Za-z][A-Za-z.' ]*/)?.[0]||'';
@@ -26,13 +30,15 @@ const isQ=res?.kind==='quran';
 function copy(){if(!res||!res.items.length)return;const head=`${res.title} (${isQ?'Pickthall':tr.toUpperCase()})`;const body=res.items.map(i=>`${i.ref.split(':').pop()} ${i.en}`).join('\n');
  const t=head+'\n'+body;(navigator.clipboard?.writeText(t)||Promise.reject()).then(()=>setCopied(true)).catch(()=>{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');setCopied(true)}catch(_){}a.remove()})}
 const label=res?.kind==='quran'?'Arabic':(res&&res.items[0]?.orig?'Original language':'Original');
-return <div className="pf-box"><h2 style={{marginTop:0}}>Passage {n}</h2>
+return <div className="pf-box"><h2 style={{marginTop:0}}>{kind==='quran'?'Qur’an passage ':'Passage '}{n}</h2>
 <form className="pf-row" onSubmit={e=>{e.preventDefault();find()}}>
-<input type="search" name={'passage-'+n} aria-label={'Passage '+n+' reference'} autoComplete="off" placeholder="e.g. John 3:16-21 or Q 2:255-260" value={q} onChange={e=>setQ(e.target.value)}/>
+<input type="search" name={'passage-'+n} aria-label={'Passage '+n+' reference'} autoComplete="off" placeholder={kind==='quran'?"e.g. 2:255-260 or Surah 18:9–26":"e.g. John 3:16-21 or Romans 8"} value={q} onChange={e=>setQ(e.target.value)}/>
 <button type="submit">Find</button></form>
-<div className="pf-row"><select name={'translation-'+n} aria-label="English text" value={tr} onChange={e=>setTr(e.target.value as any)}><option value="bsb">BSB (English)</option><option value="kjv">KJV (English)</option></select>
-<label style={{display:'flex',alignItems:'center',gap:4}}><input type="checkbox" name={'original-'+n} checked={orig} onChange={e=>setOrig(e.target.checked)}/>Hebrew, Greek or Arabic</label></div>
-<p className="pf-note">Qur’an English is Pickthall. Start Qur’an references with Q or Surah.</p>
+<div className="pf-row">{kind==='bible'&&<select name={'translation-'+n} aria-label="English text" value={tr} onChange={e=>setTr(e.target.value as any)}><option value="bsb">BSB (English)</option><option value="kjv">KJV (English)</option></select>}
+<label style={{display:'flex',alignItems:'center',gap:4}}><input type="checkbox" name={'original-'+n} checked={orig} onChange={e=>setOrig(e.target.checked)}/>{kind==='quran'?'Arabic':'Hebrew or Greek'}</label></div>
+<p className="pf-note">{kind==='quran'?'Qur’an English is Pickthall. Type the surah and verse, for example 2:255 or Q 112.':'This page finds Bible passages only.'}</p>
+{wrong==='quran'&&<p className="pf-err">That looks like a Qur’an reference. This page is for the Bible. {onOpen&&<button type="button" className="text-btn" onClick={()=>onOpen('passageQuran')}>Open Find a Qur’an passage</button>}</p>}
+{wrong==='bible'&&<p className="pf-err">That looks like a Bible reference. This page is for the Qur’an. {onOpen&&<button type="button" className="text-btn" onClick={()=>onOpen('passageFinder')}>Open Find a Bible passage</button>}</p>}
 {busy&&<p>Looking…</p>}{err&&<p className="pf-err">{err}</p>}
 {res?.error&&<p className="pf-err">{res.error}</p>}
 {res&&!res.error&&<><div className="pf-row"><h3 style={{margin:0,flex:'1 1 auto'}}>{res.title} <small>({res.items.length} verse{res.items.length===1?'':'s'}; {isQ?'Pickthall':tr.toUpperCase()})</small></h3><button type="button" onClick={copy}>{copied?'Copied ✓':'Copy'}</button><button type="button" onClick={()=>{setRes(null);setQ('')}}>Clear</button></div>
@@ -42,9 +48,9 @@ return <div className="pf-box"><h2 style={{marginTop:0}}>Passage {n}</h2>
 {orig&&i.orig&&<p className="pf-o" lang={isQ?'ar':/[Ͱ-Ͽἀ-῿]/.test(i.orig)?'grc':'he'} dir={isQ||!/[Ͱ-Ͽἀ-῿]/.test(i.orig)?'rtl':'ltr'}>{i.orig}</p>}</div>)}
 <span className="pf-note">{label} text is stored on this device; links open the NASB or Quran.com when you are online.</span></>}
 </div>}
-export default function PassageFinder(){
-const [two,setTwo]=useState(false);
-return <><div className="page-head"><span className="eyebrow">OFFLINE SCRIPTURE · VERSION 3.94</span><h1>Find a passage</h1><p>Type a Bible or Qur’an reference or range and read it straight away, with the original language beside it. Bible: <b>Gen 1:1–2:3</b>, <b>John 3:16-21</b>, <b>Psalm 22–24</b>, <b>Romans 8</b>. Qur’an: <b>Q 2:255-260</b>, <b>Surah 18:9–26</b>, <b>Q 112</b>. Everything is stored on this device, so it works offline. Scripture is the highest standard; the Qur’an text is shown so it can be tested by Scripture (Isaiah 8:20; Galatians 1:8).</p></div>
-<div className="pf-grid"><Box n={1} start=""/>{two&&<Box n={2} start=""/>}</div>
+export default function PassageFinder({kind='bible',onOpen}:{kind?:'bible'|'quran',onOpen?:(p:string)=>void}){
+const [two,setTwo]=useState(false);const Q=kind==='quran';
+return <><div className="page-head"><span className="eyebrow">OFFLINE {Q?'QUR’AN':'SCRIPTURE'} · VERSION 3.96</span><h1>{Q?'Find a Qur’an passage':'Find a Bible passage'}</h1>{Q?<p>Type a surah and verse or range and read it straight away, with the Arabic beside it. Examples: <b>2:255-260</b>, <b>Surah 18:9–26</b>, <b>Q 112</b>. Everything is stored on this device, so it works offline. The Qur’an text is shown so it can be tested by Scripture (Isaiah 8:20; Galatians 1:8).</p>:<p>Type a Bible reference or range and read it straight away, with the Hebrew or Greek beside it. Examples: <b>Gen 1:1–2:3</b>, <b>John 3:16-21</b>, <b>Psalm 22–24</b>, <b>Romans 8</b>. Everything is stored on this device, so it works offline. Scripture is the highest standard (Isaiah 8:20; Galatians 1:8).</p>}</div>
+<div className="pf-grid"><Box n={1} start="" kind={kind} onOpen={onOpen}/>{two&&<Box n={2} start="" kind={kind} onOpen={onOpen}/>}</div>
 <div className="pf-row">{!two?<button type="button" onClick={()=>setTwo(true)}>＋ Compare with a second passage</button>:<button type="button" onClick={()=>setTwo(false)}>Remove the second passage</button>}</div>
-<div className="panel"><h2>Texts and licensing</h2><p>BSB and KJV are public domain. Hebrew: Open Scriptures Hebrew Bible (WLC), CC BY 4.0. Greek: SBL Greek New Testament, CC BY 4.0. Qur’an English: Pickthall. The NASB is linked to Bible Hub, not stored.</p></div></>}
+<div className="panel"><h2>Texts and licensing</h2><p>{Q?'Qur’an English: Pickthall. Arabic: Tanzil simple text. Reference links open Quran.com when you are online.':'BSB and KJV are public domain. Hebrew: Open Scriptures Hebrew Bible (WLC), CC BY 4.0. Greek: SBL Greek New Testament, CC BY 4.0. The NASB is linked to Bible Hub, not stored.'}</p></div></>}

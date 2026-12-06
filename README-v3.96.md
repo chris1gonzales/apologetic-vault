@@ -1,0 +1,60 @@
+# Veritas Reformata 3.96
+Adds a new Roman Catholics group (five conversations): authority and Tradition, Peter the rock, faith and works, the Mass as sacrifice, Mary and the saints.
+Bible text checked in the app corpus; 1689 chapters read in your supplied text (Checked). Catholic positions come from the Catechism and Trent as search excerpts (Secondary). No claims about the canon's history, Marian dogmas, purgatory, indulgences or the Fathers.
+Deploy: unzip, copy into your clone, commit and push in GitHub Desktop, then tap "Apply update".
+
+## 3.96 changes
+- Catholic conversations 6–10: purgatory; confession and penance; one visible head (the pope); baptism and infants; the Eucharist and John 6.
+- Conversations 2 (Peter), 4 (Mass) and 5 (Mary and saints) now cite the Catechism of the Council of Trent (Chris's scan, read in OCR text).
+- Deuterocanon, indulgences and infallibility are not built: no source read yet.
+
+## 3.96 changes
+- Catholic conversations 11–15 from the Catechism of the Catholic Church (USCCB PDF, Checked): indulgences, papal infallibility, the deuterocanon, Mary's dogmas, the seven sacraments.
+- Not built: canon history, Trent decrees in full, the Fathers (no source read).
+
+## 3.96 changes
+- New group: Eastern Orthodox (family and friends), five conversations: Tradition and Scripture, the whole Church as guardian, theosis, icons and saints, Mary the Theotokos.
+- Sources: Ware, The Orthodox Church (Checked, chapters read); John of Damascus, On Holy Images (Checked, part read); Percival, The Seven Ecumenical Councils (Checked, excerpts); Athanasius student summary (Secondary).
+
+## 3.96 changes
+- New group: Skeptical neighbours (Bible and church objections), five conversations: contradictions, hell, the Old Testament God, hypocrites, the resurrection.
+- Sources: KJV text and the 1689 (chapters 1, 15, 26, 29, 31, 32 read). No claims about scholarship, archaeology or history.
+
+## 3.96 changes
+- New group: Presuppositional practice (TAG drills), six conversations: neutrality, circular reasoning, "which god?", "atheists can be moral", "you haven't proved it", "I trust what works".
+- Sources: Van Til, A Survey of Christian Epistemology and Defending the Faith (Checked, passages read); KJV; 1689 ch. 1. The phrase "borrowed capital" was not found in the Van Til texts read and is not attributed to him.
+
+## 3.96 changes
+- Four new TAG drills (cv-tag-07..10): Hume on induction, Hume on miracles, Kant on knowing God, Plantinga on belief without proof.
+- The induction drill (cv-tag-06) now credits Hume accurately (Enquiry IV).
+- New source rows: Hume Enquiry, Kant Prolegomena, Kant Critique (OCR-read), Plantinga WPF; WCB row widened.
+
+## 3.96 changes
+- cv-det-02: replaced the "verify the wording" hedge with the checked 1689 3.1 wording; added the Confession as a source.
+- Checked cv-ath-04 (pastoral, makes no free-will-defense claim) and cv-det-01 (uses compatibilism, flags "God gave us free will" as a slogan): no change needed.
+
+## 3.96 changes
+- New cv-ath-09: Reformed answer to the Free Will Defence (Plantinga credited; Edwards and Frame; 1689 3.1, 5.4). New source rows natNec, edwardsFW, frameDoG.
+
+## 3.96 changes
+- Six new TAG drills (cv-tag-11..16) from the Bahnsen-Stein debate, Frame review, Butler and Bekefi. These four sources were read only through a page-summary tool, so they are Secondary and nothing is quoted.
+
+## 3.96 changes
+- New source rows: Van Til Intro to Systematic Theology (ch. 1-8) and A Christian Theory of Knowledge (both Checked for passages read).
+- cv-tag-09 and cv-tag-11 now credit Van Til on "transcendental" and "all knowledge needs God".
+- New cv-tag-17 on neutral vs common ground, with the Reformed disagreement about method.
+- Header note on "borrowed capital" corrected.
+
+## 3.96 changes
+- Three new TAG drills (cv-tag-18..20) from Van Til Christian Apologetics: unbelievers discover truth, uniformity of nature, "science not Scripture".
+- cv-tag-13, 16, 17 updated with Bahnsen (Presuppositional Apologetics), Van Til (Christian Apologetics, Common Grace).
+- New Checked source rows: vtCA, vtCG, bahnPA (passages read only).
+
+## 3.96 changes
+- "Find a passage" is split: Find a Bible passage (page id passageFinder, Scripture menu) and Find a Qur'an passage (new page id passageQuran, Islam menu). Each rejects the other kind with a link to the right page. Qur'an page accepts bare refs like 2:255.
+- Main Search unchanged.
+
+## 3.96 changes
+- Six new Islam drills (cv-isl-16 to 21): Jesus in the Qur’an (3:45, 5:110, 5:116), “he ate food” (5:75), Jesus’s return (4:159), reading the tafsir (4:157), the corrupted-Bible claim (2:79, 5:47, 5:68), abrogation (2:106). Islam now has 21 drills.
+- Five older drills (02, 04, 05, 06, 15) gained a debrief line stating what Ibn Kathir actually says on the verses they use.
+- New Checked source row: Tafsir Ibn Kathir (unofficial compiled abridged edition), only for the comments read; paraphrased, not copied or hosted.

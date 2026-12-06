@@ -53,7 +53,7 @@ qs:[
 {q:'Which two verses give both moves of answering a fool?',a:'Proverbs 26:4 and 26:5.'}]},
 
 {id:'tools',n:3,title:'Searching and reading Scripture in the app',group:'Scripture and tools',
-pages:[['bibleReader','Bible Reader'],['passageFinder','Find a passage'],['phraseSearch','Phrase search'],['confession1689','1689 Confession']],
+pages:[['bibleReader','Bible Reader'],['passageFinder','Find a Bible passage'],['phraseSearch','Phrase search'],['confession1689','1689 Confession']],
 passage:{ref:'Acts 17:11',line:'The Bereans examined the Scriptures daily to see whether these things were so.'},
 facts:[
 {x:'Phrase search (Bible and Qur’an tabs) tries an exact phrase first, then all words in any order, then at least half the words, ranked.'},
@@ -105,7 +105,7 @@ qs:[
 {q:'Which two earlier confessions did the editors follow?',a:'Westminster, and Savoy wherever Savoy differed from Westminster.',b:'checked'}]},
 
 {id:'quran-text',n:6,title:'The Qur’an’s text: manuscripts and readings',group:'Islam and the Qur’an',
-pages:[['manuscriptCriticism','OT & Qur’an manuscripts'],['quran','Qur’anic research'],['phraseQuran','Phrase search']],
+pages:[['manuscriptCriticism','OT & Qur’an manuscripts'],['quran','Qur’anic research'],['passageQuran','Find a Qur’an passage'],['phraseQuran','Phrase search']],
 passage:{ref:'2 Timothy 3:16',line:'Early dates for a text do not make it revelation; Scripture is inspired by God by its own testimony.'},
 facts:[
 {x:'The Sana’a palimpsest has two layers: an erased lower text and a later upper text. The upper text is close to the standard text; the lower text has variants, and its chapter order differs in places.',b:'secondary'},
