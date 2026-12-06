@@ -6,7 +6,7 @@ export type Ism='atheism'|'naturalism'|'agnosticism'|'relativism'|'nihilism'|'hu
 export type Badge='checked'|'secondary'|'verify';
 export type Opt={t:string;f:string};
 export type Weak={t:string;f:string;push:string};
-export type Turn={say:string;a:Opt;b:Weak;c:Weak;fix:Opt};
+export type Turn={say:string;a:Opt;b:Weak;c:Weak;fix:Opt;who?:string[]};
 export type Conv={
   id:string;ism:Ism;title:string;persona:string;level:1|2|3;
   opener:string;

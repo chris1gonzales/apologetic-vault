@@ -2,6 +2,7 @@ import React,{useMemo,useState} from 'react';
 import{conversations}from './conversationsAll';
 import{ismLabels,type Conv,type Ism}from './conversationTypes';
 import{Ref}from './bibleLink';
+import{ScholarChips}from './Scholars';
 import './conversations.css';
 import './understandingText.css';
 
@@ -64,6 +65,7 @@ export default function Conversations({children,onStudy}:{children:React.ReactNo
       {step.stage==='ask'&&<><h3>Choose your reply</h3>{ord.map((idx,n)=>{const x=opts[idx];return <button key={x.k} className="option" onClick={()=>pick(x.k)}><span>{String.fromCharCode(65+n)}</span>{x.o.t}</button>})}</>}
       {step.stage==='fb'&&chosen&&<><div className="cv-bubble you"><span className="eyebrow">YOU</span><p>{chosen.t}</p></div>
         <div className={'cv-fb '+(step.kind==='a'?'good':'bad')}><strong>{step.kind==='a'?'Strong reply':step.kind==='b'?'Weak but common':'Harmful reply'}</strong><p>{chosen.f}</p></div>
+        {step.kind==='a'&&t.who&&<ScholarChips key={cur.id+step.turn} ids={t.who}/>}
         <button className="primary" onClick={next}>{step.kind==='a'?(step.turn+1>=cur.turns.length?'Finish':'Continue'):'See their response'}</button></>}
       {step.stage==='push'&&chosen&&'push' in chosen&&<><div className="cv-bubble you"><span className="eyebrow">YOU</span><p>{chosen.t}</p></div>
         <div className="cv-bubble them"><span className="eyebrow">THEM</span><p>{(chosen as {push:string}).push}</p></div>
@@ -72,13 +74,15 @@ export default function Conversations({children,onStudy}:{children:React.ReactNo
         <button className="option" onClick={harder}><span>2</span>Press the same point harder.</button></>}
       {step.stage==='fixfb'&&<><div className="cv-bubble you"><span className="eyebrow">YOU</span><p>{t.fix.t}</p></div>
         <div className="cv-fb good"><strong>Good recovery</strong><p>{t.fix.f}</p></div>
+        {t.who&&<ScholarChips key={cur.id+step.turn+'f'} ids={t.who}/>}
         <button className="primary" onClick={next}>{step.turn+1>=cur.turns.length?'Finish':'Continue'}</button></>}
       {step.stage==='done'&&<>
         <div className={'cv-fb '+(step.closed?'bad':'good')}><strong>{step.closed?'The conversation ended early':step.log.every(x=>x==='strong')?'Strong from start to finish':'You recovered and finished'}</strong><p>{step.closed?cur.ending.closed:step.log.every(x=>x==='strong')?cur.ending.strong:cur.ending.repaired}</p></div>
         <p className="cv-score">Score: {step.log.reduce((n,x)=>n+(x==='strong'?2:x==='repaired'?1:0),0)} of {cur.turns.length*2} · {step.log.map((x,i)=>'Turn '+(i+1)+': '+(x==='strong'?'strong':x==='repaired'?'repaired':'ended')).join(' · ')}</p>
         <h3>Debrief</h3><ul>{cur.debrief.map((d,i)=><li key={i}>{d}</li>)}</ul>
         <p className="hint">Scripture: {cur.scripture.map((r,i)=><span key={r}>{i>0&&'; '}<Ref r={r}/></span>)}</p>
-        <h3>Sources</h3><ul className="ut-refs">{cur.sources.map(l=><li key={l.u}><span className={'ut-badge ut-'+l.b}>{l.b==='checked'?'Checked at source':l.b==='secondary'?'Secondary only':'Verify'}</span> <a href={l.u} target="_blank" rel="noopener noreferrer">{l.t} ↗</a></li>)}</ul>
+        {(()=>{const ids=Array.from(new Set(cur.turns.flatMap(x=>x.who||[])));return ids.length?<><h3>Who’s who</h3><ScholarChips key={cur.id+'all'} ids={ids}/><p className="hint"><a href="#scholars">Open the full Who’s who page</a></p></>:null})()}
+        <details className="cv-src"><summary>Sources and what was read ({cur.sources.length})</summary><ul className="ut-refs">{cur.sources.map(l=><li key={l.u}><span className={'ut-badge ut-'+l.b}>{l.b==='checked'?'Checked at source':l.b==='secondary'?'Secondary only':'Verify'}</span> <a href={l.u} target="_blank" rel="noopener noreferrer">{l.t} ↗</a></li>)}</ul></details>
         <div className="actions"><button className="primary" onClick={()=>start(cur)}>Try again</button><button className="secondary" onClick={()=>onStudy(cur.study)}>Read the study</button><button className="secondary" onClick={()=>setCur(null)}>All conversations</button></div></>}
     </div></>;
 }

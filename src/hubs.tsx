@@ -5,7 +5,7 @@ export const hubs:HubDef[]=[
 {id:'christ',label:'Gospels & Christ',pages:[['sonOfMan','Son of Man'],['iAm','Jesus’ “I am” sayings']]},
 {id:'islam',label:'Islam & the Qur’an',pages:[['quran','Qur’anic research'],['passageQuran','Find a Qur’an passage'],['phraseQuran','Phrase search'],['shiaSunni','Sunni & Shia'],['hadith','Hadith'],['muhammadQuran','Muhammad & origins'],['christologyIslam','Deity of Christ'],['trinity4171','Qur’an 4:171'],['torahQuran','Torah & Qur’anic accounts']]},
 {id:'manuscripts',label:'Manuscripts & textual criticism',pages:[['textualCriticism','Inerrancy & the Bible’s text'],['understandingText','Understanding the text'],['ntMethod','NT method'],['synopticQ','Synoptic Problem & Q'],['manuscriptCriticism','OT & Qur’an manuscripts']]},
-{id:'method',label:'Apologetics method',pages:[['logicArgumentation','Logic & TAG'],['apologeticsFramework','Standards & method']]},
+{id:'method',label:'Apologetics method',pages:[['scholars','Who’s who: scholars cited'],['logicArgumentation','Logic & TAG'],['apologeticsFramework','Standards & method']]},
 {id:'other',label:'Other teachings',pages:[['wordFaith','Word of Faith & NAR'],['catholic','Roman Catholicism'],['lds','Latter-day Saints'],['jw','Jehovah’s Witnesses'],['worldviews','Comparative worldviews'],['hinduTexts','Hinduism']],also:['hinduSchools','hinduBhakti','hinduPractice','hinduResponse']},
 {id:'libraries',label:'Libraries',pages:[['publiclibrary','Public domain'],['rts','RTS']]}];
 export const hubOf=(page:string)=>hubs.find(h=>h.pages.some(p=>p[0]===page)||(h.also||[]).includes(page));

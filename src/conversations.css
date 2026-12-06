@@ -22,3 +22,11 @@
 .cv-fb.bad{background:#3b2a2a;border:1px solid #7a4a4a}
 .cv-score{font-size:.85rem;color:#c7d0df}
 @media(max-width:740px){.cv-bubble.you{margin-left:6px}}
+.sch-chips{margin:10px 0}
+.sch-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.sch-chip{background:#1b2638;border:1px solid #3b4a63;color:#e5c97a;border-radius:999px;padding:6px 12px;font-size:.85rem;min-height:36px}
+.sch-chip.active{background:#2a3a55}
+.sch-card{background:#18233a;border:1px solid #33425c;border-radius:10px;padding:10px 12px;margin:8px 0}
+.sch-card p{margin:6px 0;font-size:.9rem}
+.sch-card small{color:#aab6cc}
+.cv-src summary{cursor:pointer;color:#e5c97a;margin:10px 0}
