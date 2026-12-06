@@ -34,7 +34,7 @@ turns:[
  c:{t:"You don’t understand theology.",f:"A put-down.",push:"I understand fine."},
  fix:{t:"I should explain, not dismiss. I think there’s a difference between fate and God’s plan, and I’d like to show you from Scripture.",f:"A kinder reply."}},
 {say:"Show me. How is it different?",
- a:{t:"In Genesis 50:20 Joseph says his brothers meant evil but God meant it for good: both are real. In Acts 2:23 Jesus was delivered up by God’s plan and killed by lawless men, and the men are held responsible. In Philippians 2:12–13 we are told to work out our salvation because God works in us. The Confession says God’s decree does not do violence to the will of creatures (verify the wording). It’s not a chain of natural causes; it’s the plan of a wise and good God who works through our choices.",f:"Scripture first, accurate, and the Confession in its subordinate place with a verify note."},
+ a:{t:"In Genesis 50:20 Joseph says his brothers meant evil but God meant it for good: both are real. In Acts 2:23 Jesus was delivered up by God’s plan and killed by lawless men, and the men are held responsible. In Philippians 2:12–13 we are told to work out our salvation because God works in us. The Baptist Confession (3.1) says God ordained all things so that no violence is offered to the will of the creature, nor is the liberty or contingency of second causes taken away. It’s not a chain of natural causes; it’s the plan of a wise and good God who works through our choices.",f:"Scripture first, accurate, and the Confession (3.1, read) in its subordinate place."},
  b:{t:"It’s a mystery.",f:"Too quick.",push:"That’s a cop-out."},
  c:{t:"The Confession says so.",f:"Wrong order: Scripture first.",push:"I don’t follow the Confession."},
  fix:{t:"Scripture puts God’s plan and our responsibility together, as in Genesis 50:20 and Acts 2:23. I should have started there.",f:"The right order."}},
@@ -46,5 +46,5 @@ turns:[
 ],
 ending:{strong:"He saw that God’s plan and human responsibility sit together in Scripture and asked to read Acts 2 with you.",repaired:"You recovered and he kept asking.",closed:"He felt dismissed."},
 debrief:["Separate fate (destined whatever we do) from God’s purposeful plan that works through our choices.","Scripture first: Genesis 50:20, Acts 2:23, Philippians 2:12–13; the Confession second, and verify its wording.","Be honest that you can’t fully explain how the two fit, and that Christians explain it in different ways.","Don’t put the question down as unsophisticated."],
-scripture:["Genesis 50:20","Acts 2:23","Philippians 2:12–13"],study:"ism-determinism",sources:[S.sepDeterminism]}
+scripture:["Genesis 50:20","Acts 2:23","Philippians 2:12–13"],study:"ism-determinism",sources:[S.sepDeterminism,S.lbc1689]}
 ];
