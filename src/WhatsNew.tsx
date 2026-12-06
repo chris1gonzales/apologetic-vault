@@ -3,6 +3,8 @@ type Go={page:string;title:string;tab?:string;key?:string;hd?:string};
 type Item={title:string;where:string;since:string;go:Go};
 const CARD='torahQuran';
 export const whatsNew:Item[]=[
+{title:'TAG drills now use Van Til’s own books: Kant and logic drills updated with his wording on “transcendental”, plus a new drill on “start with common ground, then add the Bible”',where:'Apologetics Simulator › Conversations › Presuppositional practice',since:'3.93',go:{page:'simulator',title:'“Start with common ground, then add the Bible”'}},
+{title:'TAG drills, third set: six deeper conversations from the Bahnsen–Stein debate, Butler, Békefi and Frame’s review (logic, burden of proof, circularity, other gods, Stroud, morality)',where:'Apologetics Simulator › Conversations › Presuppositional practice',since:'3.92',go:{page:'simulator',title:'“Logic is just a human convention”'}},
 {title:'Evil and free will: a Reformed answer that credits Plantinga’s Free Will Defence, with Edwards and Frame',where:'Apologetics Simulator › Conversations › Atheism',since:'3.91',go:{page:'simulator',title:'“God gave us free will, so evil is our fault”'}},
 {title:'Predestination and fate: the Confession quotation is now checked against the text (1689 3.1)',where:'Apologetics Simulator › Conversations › Determinism',since:'3.90',go:{page:'simulator',title:'“Isn’t predestination just fate?”'}},
 {title:'TAG drills, second set: Hume on induction and miracles, Kant on knowing God, Plantinga on belief without proof; the induction drill now credits Hume',where:'Apologetics Simulator › Conversations › Presuppositional practice',since:'3.89',go:{page:'simulator',title:'“Hume showed induction can’t be justified”'}},

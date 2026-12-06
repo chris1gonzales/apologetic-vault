@@ -1,7 +1,7 @@
 import type{Conv}from './conversationTypes';
 import{S}from './conversationSources';
 // Presuppositional practice (v3.88). Original scripts. Van Til’s method as stated in A Survey of Christian Epistemology and Defending the Faith (Checked, passages read);
-// Bible = KJV; 1689 ch. 1 read. No claims about other philosophers or about what Van Til said beyond the passages read (the phrase “borrowed capital” was NOT found in them and is not attributed to him).
+// Bible = KJV; 1689 ch. 1 read. No claims about other philosophers or about what Van Til said beyond the passages read (“borrowed/stolen capital” is NOT in these passages; it is in Van Til’s Introduction to Systematic Theology ch. 7, read later, about non-Christian science and Calvin, and is not used here as an opener).
 // Each drill gives one move and flags technique faults (mockery, jargon, talking past the person).
 export const tagConvs:Conv[]=[
 {id:"cv-tag-01",ism:"tag",title:"“Let’s keep it neutral”",persona:"College roommate who wants to ‘just look at the evidence’",level:3,
