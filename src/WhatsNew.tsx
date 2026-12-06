@@ -3,6 +3,7 @@ type Go={page:string;title:string;tab?:string;key?:string;hd?:string};
 type Item={title:string;where:string;since:string;go:Go};
 const CARD='torahQuran';
 export const whatsNew:Item[]=[
+{title:'TAG drills, fourth set: Van Til’s own images (iron mask, water ladder, floor and beams, sun and cave) in three new drills; the circularity, morality and common-ground drills now cite Bahnsen and Van Til directly',where:'Apologetics Simulator › Conversations › Presuppositional practice',since:'3.94',go:{page:'simulator',title:'“Non-Christians discover truth, so your argument is false”'}},
 {title:'TAG drills now use Van Til’s own books: Kant and logic drills updated with his wording on “transcendental”, plus a new drill on “start with common ground, then add the Bible”',where:'Apologetics Simulator › Conversations › Presuppositional practice',since:'3.93',go:{page:'simulator',title:'“Start with common ground, then add the Bible”'}},
 {title:'TAG drills, third set: six deeper conversations from the Bahnsen–Stein debate, Butler, Békefi and Frame’s review (logic, burden of proof, circularity, other gods, Stroud, morality)',where:'Apologetics Simulator › Conversations › Presuppositional practice',since:'3.92',go:{page:'simulator',title:'“Logic is just a human convention”'}},
 {title:'Evil and free will: a Reformed answer that credits Plantinga’s Free Will Defence, with Edwards and Frame',where:'Apologetics Simulator › Conversations › Atheism',since:'3.91',go:{page:'simulator',title:'“God gave us free will, so evil is our fault”'}},
