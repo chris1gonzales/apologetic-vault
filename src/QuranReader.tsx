@@ -18,7 +18,7 @@ useEffect(()=>{if(hv&&verses.length){const el=document.getElementById('qv-'+hv);
 const hits=useMemo(()=>{const t=q.trim().toLowerCase();if(t.length<3||!en)return[];const out:{c:number,v:number,t:string}[]=[];en.forEach((sv,ci)=>sv.forEach((x,vi)=>{if(out.length<60&&x.toLowerCase().includes(t))out.push({c:ci+1,v:vi+1,t:x})}));return out},[q,en]);
 const go=(n:number,a=0)=>{setS(n);setHv(a);setQ('')};
 const link=(c:number,v:number)=>`https://quran.com/${c}:${v}`;
-return <><div className="page-head"><span className="eyebrow">OFFLINE QUR’AN · VERSION 3.115</span><h1>Qur’an Reader</h1><p>All 114 surahs stored on this device: Pickthall’s 1930 English with the Arabic beside it. The Qur’an is shown so it can be tested by Scripture (Isaiah 8:20; Galatians 1:8). Each verse number links to Quran.com when you are online.</p></div>
+return <><div className="page-head"><span className="eyebrow">OFFLINE QUR’AN · VERSION 3.117</span><h1>Qur’an Reader</h1><p>All 114 surahs stored on this device: Pickthall’s 1930 English with the Arabic beside it. The Qur’an is shown so it can be tested by Scripture (Isaiah 8:20; Galatians 1:8). Each verse number links to Quran.com when you are online.</p></div>
 <div className="panel"><div style={{display:'flex',gap:8,flexWrap:'wrap'}}>
 <select name="surah-1" aria-label="Surah" value={s} onChange={e=>go(+e.target.value)}>{SURAHS.map((n,i)=><option key={n} value={i+1}>{i+1}. {n}</option>)}</select>
 <label style={{display:'flex',alignItems:'center',gap:4}}><input name="arabic-2" type="checkbox" checked={orig} onChange={e=>setOrig(e.target.checked)}/>Arabic</label></div>

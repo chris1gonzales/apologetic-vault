@@ -41,7 +41,12 @@ s4:[
 {q:'The Mass as a repeated sacrifice is answered by…',o:['Hebrews 10:12: one sacrifice for sins for ever','Matthew 28:19','Romans 3:28','James 2:19'],why:'Hebrews 10:12 (KJV). Christ offered one sacrifice and sat down.'},
 {q:'Which verse does the app use for “no God was formed before or after” in the LDS lessons?',o:['Isaiah 43:10','John 1:1','Romans 3:28','Acts 15:29'],why:'Isaiah 43:10 (KJV). Used against the LDS teaching that men may become gods.'},
 {q:'Which verse answers reincarnation in the Hinduism lessons?',o:['Hebrews 9:27: once to die, then judgment','Genesis 8:22','Proverbs 1:7','Galatians 1:8'],why:'Hebrews 9:27 (KJV). The Reformed response page develops it.'},
-{q:'What does the transcendental argument become in the worldviews stage?',o:['An internal critique: what grounds each system’s reasoning, morality and knowledge?','A list of facts','A reading list','A debate rule'],why:'The course thread. Ask what the system’s own sources can account for.'}
+{q:'What does the transcendental argument become in the worldviews stage?',o:['An internal critique: what grounds each system’s reasoning, morality and knowledge?','A list of facts','A reading list','A debate rule'],why:'The course thread. Ask what the system’s own sources can account for.'},
+{q:"What does Qur’an 4:157 itself say about who was made to look like Jesus?",o:["It does not say; the substitution story is in the commentary", "Judas", "Simon of Cyrene", "Barabbas"],why:"Pickthall 4:157 gives no name; Ibn Kathir supplies the volunteer story."},
+{q:"How does Ibn Kathir read 4:171 and 5:72–73?",o:["As applying to Christians, whom he counts as disbelievers", "As agreeing with the Trinity", "As not about Christians", "He does not comment"],why:"Ibn Kathir on 4:171 and 5:72–73, read."},
+{q:"What does Ibn Kathir say Allah did with Jesus, on 4:157–158?",o:["Raised him up alive", "Let him die on the cross", "Hid him in a tomb", "Nothing"],why:"Ibn Kathir on 4:157–158, read."},
+{q:"Which Catechism paragraph cites 2 Maccabees in support of purgatory?",o:["¶1032", "¶120", "¶881", "¶969"],why:"CCC ¶1032, read."},
+{q:"How does the Catechism of Trent describe the visible head of the Church?",o:["Peter’s successor, beside the one invisible head, Christ", "Only Christ, with no visible head", "The council alone", "Each bishop alone"],why:"Catechism of Trent, the section on the Church, read."}
 ],
 s5:[
 {q:'What do Orthodox and Reformed largely share, per the Orthodoxy lessons?',o:['The Trinity and Christ’s two natures, as in the Nicene Creed and Chalcedon','The papacy','Purgatory','Indulgences'],why:'cv-or-01: say so first. The agreement is large.'},
