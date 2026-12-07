@@ -92,7 +92,7 @@ export const stages:PStage[]=[
  ]},
 {id:'s6',n:6,title:'Specialist topics',
  intro:'The deeper material: the Gospel Q and the synoptic problem, Qur’an manuscript history, and the harder objections to the transcendental argument.',
- thread:'The argument must not become a slogan. Each lesson pairs it with the actual text, the history and the other person’s own claims, and the app labels what was read and what was not. The tests are logic, uniformity and science, morality and the paired contradictions; Frame’s disagreement and “which God?” stay open.',
+ thread:'The argument must not become a slogan. Each lesson pairs it with the actual text, the history and the other person’s own claims, and the app labels what was read and what was not. The tests are logic, uniformity and science, morality and the paired contradictions; “Which God?” stays open.',
  lessons:[
  {id:'s6-1',title:'The synoptic problem and Q',why:'The hypothesis, the evidence and the Reformed response.',pages:[['synopticQ','Synoptic Problem & Q'],['sonOfMan','Son of Man']],drills:[],who:[],src:['kjvText']},
  {id:'s6-2',title:'Qur’an origins and old codices',why:'Muhammad and Qur’an origins, including the old codices such as Ibn Mas‘ūd’s.',pages:[['muhammadQuran','Muhammad & origins'],['manuscriptCriticism','OT & Qur’an manuscripts']],drills:['cv-isl-08','cv-isl-11'],who:[],src:['pickthallQ']},

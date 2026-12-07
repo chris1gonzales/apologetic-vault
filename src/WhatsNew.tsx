@@ -3,6 +3,7 @@ type Go={page:string;title:string;tab?:string;key?:string;hd?:string};
 type Item={title:string;where:string;since:string;go:Go};
 const CARD='torahQuran';
 export const whatsNew:Item[]=[
+{title:'The one and the many: Van Til and the 1689 side by side',where:'Logic & TAG page, new section; Frame’s disagreement removed from the course',since:'3.112',go:{page:'logicArgumentation',title:'Logic & TAG'}},
 {title:'Machen on Paul and the mystery religions: new drill and lesson addition',where:'Learning path, stage 3, “The resurrection and hard questions”; Simulator drill “Paul borrowed it from the mystery religions”',since:'3.111',go:{page:'curriculum',title:'Study Course'}},
 {title:'Machen on the “copied from pagan gods” objection: lesson addition and a new drill',where:'Learning path, stage 3, “The resurrection and hard questions”; Simulator drill “The resurrection was copied from pagan gods”',since:'3.110',go:{page:'curriculum',title:'Study Course'}},
 {title:'Machen on the resurrection: new source, lesson addition and a new drill',where:'Learning path, stage 3, “The resurrection and hard questions”; Simulator drills “The disciples just saw visions” and “Paul invented the resurrection”',since:'3.109',go:{page:'curriculum',title:'Study Course'}},

@@ -30,13 +30,13 @@ turns:[
  c:{t:"Circles aren’t fallacies.",f:"A flat claim that ignores a real philosophical dispute.",push:"Of course they are."},
  fix:{t:"I’d rather give the real answer: the argument is that other starting points can’t make sense of what they use.",f:"A fair correction."}},
 {say:"Fine, but you can’t show that without already assuming your view.",
- a:{t:"I do assume it in the sense that I reason as a Christian, and I don’t pretend otherwise. But you can test any view from the inside, including mine. If yours can’t explain why logic holds everywhere or why the future is like the past, then it fails by your own standard. And if mine can’t, say so and show me where. Some Reformed thinkers, including John Frame, have pressed hard on how Van Til’s approach handles this, and I think it’s still a live discussion.",f:"You offered an internal critique that works in both directions, and you named Frame’s disagreement as open rather than hiding it."},
+ a:{t:"I do assume it in the sense that I reason as a Christian, and I don’t pretend otherwise. But you can test any view from the inside, including mine. If yours can’t explain why logic holds everywhere or why the future is like the past, then it fails by your own standard. And if mine can’t, say so and show me where.",f:"You offered an internal critique that works in both directions and invited him to test yours."},
  b:{t:"You’re just not open to reason.",f:"An insult that dodges the point.",push:"I’m the one being reasonable."},
  c:{t:"God makes it plain, so you know.",f:"True of Romans 1, but it reads as a way to end the argument.",push:"So I can’t disagree?"},
  fix:{t:"I’m sorry. Let’s test both views from the inside.",f:"A good return."}}
 ],
 ending:{strong:"He still thought the point was disputed, but said he had not heard a Christian grant that before.",repaired:"You recovered and he stayed willing.",closed:"He felt dismissed and left."},
-debrief:["Grant the point: any ultimate standard is defended by appeal to itself in some way (Always Ready, ch. 17, Checked).","Ask how the rival defends his own final standard without the same move.","The real argument is the worldview comparison, not the circle: logic, uniformity, morals.","Say that Frame and others dispute parts of Van Til’s approach; it is an open question in the app."],
+debrief:["Grant the point: any ultimate standard is defended by appeal to itself in some way (Always Ready, ch. 17, Checked).","Ask how the rival defends his own final standard without the same move.","The real argument is the worldview comparison, not the circle: logic, uniformity, morals.","Say plainly that the circle is shared and move to the worldview comparison."],
 scripture:["Hebrews 6:13","Proverbs 26:4–5","Colossians 2:3"],study:"westminster",sources:[S.kjvText,S.bahnAR,S.bahnStein]},
 
 {id:"cv-tag-23",ism:"tag",title:"“Everything is chance” or “everything is fixed”",persona:"Friend who swings between fatalism and ‘it’s all random’",level:3,
@@ -54,7 +54,7 @@ turns:[
  fix:{t:"I’m sorry. What I mean is that each view leaves out something we both use.",f:"A fair return."}}
 ],
 ending:{strong:"He did not change his view, but said he had not noticed the swing and wanted to think about it.",repaired:"You recovered and he stayed willing.",closed:"He felt mocked and ended the talk."},
-debrief:["Take each pole seriously and ask one question (Presuppositional Apologetics, ch. 3, Checked).","Show what each pole loses and the other pole it quietly uses.","Give the Christian account and admit the mystery of how God’s plan and human choice fit; don’t claim to solve it.","‘One and many’ is Van Til’s pattern; the app’s doctrine of God stays with 1689 ch. 2."],
+debrief:["Take each pole seriously and ask one question (Presuppositional Apologetics, ch. 3, Checked).","Show what each pole loses and the other pole it quietly uses.","Give the Christian account and admit the mystery of how God’s plan and human choice fit; don’t claim to solve it.","‘One and many’ is Van Til’s pattern; see the side-by-side section on the Logic and TAG page. The app’s doctrine of God stays with 1689 ch. 2."],
 scripture:["Ephesians 1:11","Proverbs 16:9","Acts 2:23","Isaiah 55:8–9"],study:"westminster",sources:[S.kjvText,S.bahnPA,S.demarPA]},
 
 {id:"cv-tag-24",ism:"tag",title:"“We already agree on the facts, so where is the difference?”",persona:"Colleague who thinks facts settle everything",level:3,
