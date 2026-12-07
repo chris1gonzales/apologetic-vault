@@ -6,6 +6,7 @@ const biblio:Record<string,Row[]>={
 'Biblical text & canon':[
 {t:'The Text of the New Testament',w:'Bruce Metzger & Bart Ehrman (4th ed., Oxford, 2005)',n:'Standard survey of NT manuscripts and criticism; read critically, since Ehrman’s conclusions are not ours.'},
 {t:'Scribes and Scrolls / The Text of the Old Testament',w:'Emanuel Tov, Textual Criticism of the Hebrew Bible (3rd ed., Fortress, 2012); Ernst Würthwein (Eerdmans)',n:'OT text history including the Dead Sea Scrolls.'},
+{t:'Inspiration',w:'A. A. Hodge and B. B. Warfield (Presbyterian Board of Publication, tract no. 206; first printed in the Presbyterian Review, 1881); read in the app'},
 {t:'The Canon of Scripture',w:'F. F. Bruce (IVP, 1988); Michael Kruger, Canon Revisited (Crossway, 2012)'},
 {t:'The King James Only Controversy / Reliability of the NT',w:'James White (Bethany); Peter Williams, Can We Trust the Gospels? (Crossway, 2018)'}],
 'Reformed theology & the 1689':[
@@ -15,7 +16,8 @@ const biblio:Record<string,Row[]>={
 {t:'The Doctrine of God / Scripture',w:'John Frame, The Doctrine of God and The Doctrine of the Word of God (P&R)'}],
 'Presuppositional apologetics':[
 {t:'The Defense of the Faith',w:'Cornelius Van Til (P&R, 4th ed. 2008)'},
-{t:'Always Ready',w:'Greg Bahnsen (Covenant Media, 1996)'},
+{t:'Always Ready',w:'Greg Bahnsen, ed. Robert Booth (Covenant Media, 1996); chapters 13 to 18 read in the app'},
+{t:'Pushing the Antithesis',w:'Gary DeMar, ed. (American Vision, 2007): a study guide on Bahnsen’s 1991 lectures; DeMar’s text, not Bahnsen’s'},
 {t:'Van Til’s Apologetic: Readings & Analysis',w:'Greg Bahnsen (P&R, 1998)'},
 {t:'Apologetics to the Glory of God',w:'John Frame (P&R, 1994)'}],
 'Islam: primary sources':[

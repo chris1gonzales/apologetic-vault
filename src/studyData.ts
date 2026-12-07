@@ -38,7 +38,7 @@ qs:[
 pages:[['logicArgumentation','Logic & TAG']],
 passage:{ref:'Proverbs 26:4–5',line:'Do not answer a fool on his terms, and answer a fool on his terms, to show where it leads.'},
 facts:[
-{x:'The transcendental argument has three steps: pick what everyone relies on (logic, uniform nature, moral obligation); ask what it requires; show that only the Christian worldview supplies that foundation.',b:'secondary',n:'The page notes the argument must be defended, not just announced.'},
+{x:'The transcendental argument asks what must be true for logic, uniform nature, science and moral obligation to make sense, and compares worldviews on whether they can supply it. It begins under Christ’s lordship, with no pretended neutrality, and has two parts: the Christian account and an internal critique of the rival (Bahnsen, Always Ready chs. 14–18, read).',b:'checked',n:'The necessity claim must be argued, not announced; the Logic page sets out the objections.'},
 {x:'Straw man: replacing an opponent’s claim with a weaker one. Example: “Christians believe in three gods.” The doctrine is one essence in three persons.',b:'secondary'},
 {x:'Equivocation: switching meanings of a key word. “One” as one being versus one person.',b:'secondary'},
 {x:'Begging the question uses a premise that assumes the conclusion. The page cautions that every worldview has basic commitments; the question is whether the argument gives substantive justification.',b:'secondary'}],
