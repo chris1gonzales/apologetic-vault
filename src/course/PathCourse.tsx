@@ -1,4 +1,4 @@
-// Learning path (v3.106): a self-contained section of the Study course. Reads Veritas content by id only.
+// Learning path (v3.111): a self-contained section of the Study course. Reads Veritas content by id only.
 import{useMemo,useState}from'react';
 import{stages,type PStage,type QQ}from'./stages';
 import{checks}from'./checks';

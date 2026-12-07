@@ -1,0 +1,5 @@
+.sc-clear{position:fixed;z-index:55;width:30px;height:30px;padding:0;border:0;border-radius:50%;background:#bfa66c33;color:#e8d48a;font-size:16px;line-height:30px;cursor:pointer}
+.sc-clear:hover,.sc-clear:focus-visible{background:#bfa66c66}
+.searchbar input,input[type="search"],input.pn-input[aria-label^="Search"]{padding-right:40px}
+input[type="search"]::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
+@media print{.sc-clear{display:none}}
