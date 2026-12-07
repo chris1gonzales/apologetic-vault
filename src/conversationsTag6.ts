@@ -1,6 +1,6 @@
 import type{Conv}from './conversationTypes';
 import{S}from './conversationSources';
-// v3.102. Original scripts built on Bahnsen, Always Ready chs. 14–18 (read in full), the Stein debate (parts read) and DeMar, Pushing the Antithesis (read in part; DeMar’s text, not Bahnsen’s).
+// v3.104 (cv-tag-25 and 26 added). Original scripts built on Bahnsen, Always Ready chs. 14–18 (read in full), the Stein debate (read in full) and DeMar, Pushing the Antithesis (read in part; DeMar’s text, not Bahnsen’s).
 // Paraphrased only. The speaker never claims ignorance of the sources; where something was not read, the line says what the scholars hold and offers to look further. Atheists are never said to be unable to reason.
 export const tagConvs6:Conv[]=[
 {id:"cv-tag-21",ism:"tag",title:"“Why do you call me a fool?”",persona:"Friend who read that presuppositionalists call unbelievers fools",level:3,
@@ -73,5 +73,40 @@ turns:[
 ],
 ending:{strong:"He granted that he had not asked what grounds his trust in evidence and wanted to talk about it.",repaired:"You recovered and he stayed willing.",closed:"He felt accused and changed the subject."},
 debrief:["Welcome the facts and the aim of following them.","Say that facts need interpreting by a framework and name yours (Always Ready, chs. 17–18, Checked).","Grant that he can reason; ask what accounts for it.","Common ground and neutral ground differ: the same world and God’s revelation to both, but no neutral reading of it (DeMar on Bahnsen, Checked for what DeMar says)."],
-scripture:["Genesis 8:22","Genesis 1:27","Romans 1:19–21","Colossians 2:3"],study:"westminster",sources:[S.kjvText,S.bahnAR,S.demarPA]}
+scripture:["Genesis 8:22","Genesis 1:27","Romans 1:19–21","Colossians 2:3"],study:"westminster",sources:[S.kjvText,S.bahnAR,S.demarPA]},
+{id:"cv-tag-25",ism:"tag",title:"“Logic reflects God’s thinking? That says nothing.”",persona:"Philosophy student who says the claim is empty and asks whether God can make a square circle",level:3,
+opener:"A philosophy student says that calling logic ‘the thinking of God’ is a non-statement. He asks what God’s thinking is, whether God can be irrational, and whether God can make a square circle.",
+turns:[
+{say:"Saying logic reflects God’s thinking is empty. You don’t know what God thinks. And can God make a square circle?",
+ a:{t:"Those are fair questions and I’d like to answer them one at a time. First, what I mean: I’m not claiming to read God’s mind. I’m saying the Bible tells us what God is like, and one thing it says is that he cannot lie (Titus 1:2) and cannot deny himself (2 Timothy 2:13). So he is never self-contradictory, and the laws of logic fit that. Is that the sort of thing you wanted me to say, or is the objection deeper?",f:"You took the objection seriously, answered from Scripture (Titus 1:2; 2 Timothy 2:13, KJV) and asked what he meant. Stein pressed this in the 1985 rebuttal (Checked); you did not claim to read God’s mind."},
+ b:{t:"God can do anything, so yes.",f:"It falls into his trap, since it makes God self-contradictory.",push:"Then your God is irrational."},
+ c:{t:"That’s a silly question.",f:"He raised it in a serious debate; dismissing it ends the talk.",push:"You can’t answer it."},
+ fix:{t:"Let me answer properly: Scripture says God cannot deny himself, so a contradiction is not something he does.",f:"A fair return."}},
+{say:"But you don’t know what God’s thinking is like. You can’t understand him.",
+ a:{t:"There’s a distinction I find helpful. Bahnsen says in Presuppositional Apologetics, chapter 2, that God is incomprehensible but not inapprehensible: we cannot know him exhaustively, but we can know him truly, because he has told us (Romans 11:33–34; Ephesians 3:8). The 1689 Confession says the same, that his essence is beyond our grasp and yet he reveals himself (ch. 2). So I don’t say I know everything about his mind. I say I know what he has said, and that his truthfulness is why reasoning holds. What account do you give of why logic is universal and unchanging?",f:"You separated knowing truly from knowing exhaustively (Presuppositional Apologetics, ch. 2, Checked; 1689 ch. 2, in the app’s copy) and turned the question back. In the debate Stein said no philosopher has an agreed account of logic (Checked)."},
+ b:{t:"It’s a mystery, so don’t ask.",f:"It shuts down the question he is entitled to ask.",push:"So it’s a dodge."},
+ c:{t:"You just can’t understand.",f:"An insult, and it ignores that his question has a reasonable answer.",push:"That’s condescending."},
+ fix:{t:"I’m sorry. I do know something true about God: he doesn’t lie. Can I show you how that bears on logic?",f:"A fair correction."}}
+],
+ending:{strong:"He still thought the point was disputed but said it was a more careful answer than he expected.",repaired:"You recovered and he stayed willing.",closed:"He felt brushed off and left."},
+debrief:["Take the questions seriously: what God’s thinking is, whether he can be irrational, and the square circle. Stein asked them in the 1985 rebuttal (Checked).","Answer from what Scripture says about God’s nature: he cannot lie and cannot deny himself (Titus 1:2; 2 Timothy 2:13). A contradiction is not something God does, so it does not limit his power.","Distinguish knowing truly from knowing exhaustively: incomprehensible, not inapprehensible (Bahnsen, Presuppositional Apologetics, ch. 2, Checked; 1689 ch. 2).","Ask him for his own account of the laws of logic. Stein said philosophers don’t agree on one; Bahnsen’s question was what accounts for them.","Don’t say he can’t reason, and don’t say ‘mystery’ to end the talk."],
+scripture:["Titus 1:2","2 Timothy 2:13","Romans 11:33–34","Ephesians 3:8","Isaiah 55:8–9"],study:"westminster",sources:[S.kjvText,S.bahnPA,S.bahnStein,S.lbc1689]},
+
+{id:"cv-tag-26",ism:"tag",title:"“‘God did it’ isn’t an explanation. How did he create?”",persona:"Science teacher who says ‘God created it’ explains nothing",level:3,
+opener:"A science teacher says that ‘God created it’ is not an explanation, because it does not say how. He wants to know how God did it and why.",
+turns:[
+{say:"‘God made it’ explains nothing. How did he make it? Show me the mechanism.",
+ a:{t:"I understand why it sounds that way, and I like that you want a real answer. Scripture does say how in one sense: God spoke and it was (Genesis 1:3; Psalm 33:6, 9; Hebrews 11:3). It doesn’t give a physics. So I’d put it this way: when we explain a painting by a painter, we are giving a real explanation even before we know the brushwork. Do you accept that, or do you think an explanation must always be mechanical?",f:"You granted the question, gave Scripture’s answer (Genesis 1:3; Psalm 33:6, 9; Hebrews 11:3, KJV), admitted what it does not say, and asked what he counts as explanation. Stein made this objection in the 1985 debate (Checked)."},
+ b:{t:"God’s ways are beyond us.",f:"True in its place (Isaiah 55:8–9), but here it sounds like an evasion.",push:"That’s a concession that you have no explanation."},
+ c:{t:"Science can’t explain everything.",f:"It dodges his point.",push:"I didn’t say it could."},
+ fix:{t:"Let me say it better: Scripture says he made it by his word and does not describe the mechanism.",f:"A fair correction."}},
+{say:"Then why did he do it? Without how and why it’s just words.",
+ a:{t:"Scripture does answer why, and I can tell you what it says: God made all things for the glory of his power, wisdom and goodness (Revelation 4:11; Psalm 19:1; 1689 ch. 4 para. 1). That’s a personal explanation, the kind we give for any act of a person. I don’t think it competes with science. Science asks how in the natural order, and I’m glad to have it. What I would ask is what makes that order dependable at all (Genesis 8:22), and what account you give for why there is anything. Would you tell me yours?",f:"You gave Scripture’s answer on why (Revelation 4:11, KJV; 1689 ch. 4, in the app’s copy), kept science and creation from competing, and asked for his own account. You did not claim to know the mechanism."},
+ b:{t:"Because he’s God and he can.",f:"Thin, and it ends the talk.",push:"So there’s no reason."},
+ c:{t:"Science is just a theory.",f:"A slogan that will cost you his respect.",push:"You don’t know what a theory is."},
+ fix:{t:"Let me answer properly: Scripture gives God’s glory as the reason, and I take science to describe how he orders the world.",f:"A good return."}}
+],
+ending:{strong:"He still wanted a mechanism but granted that a personal explanation is a real kind of explanation.",repaired:"You recovered and he stayed willing.",closed:"He felt you were dodging and ended the talk."},
+debrief:["Welcome the demand for an explanation and say what Scripture does and does not give: by his word (Genesis 1:3; Psalm 33:6, 9; Hebrews 11:3), no mechanism.","Distinguish personal explanation (a painter) from mechanical explanation (the brushwork); both are real.","Answer why from Scripture: his glory (Revelation 4:11; 1689 ch. 4).","Don’t set creation against science. Ask what makes nature’s order dependable (Genesis 8:22) and what his own account of existence is.","Stein’s car-and-General-Motors example (Checked) assumes only one kind of explanation counts."],
+scripture:["Genesis 1:3","Psalm 33:6","Psalm 33:9","Hebrews 11:3","Revelation 4:11","Genesis 8:22"],study:"westminster",sources:[S.kjvText,S.bahnStein,S.lbc1689]}
 ];
