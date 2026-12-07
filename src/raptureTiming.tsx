@@ -1,7 +1,7 @@
 import {useState} from 'react';
 import {useUrlTab} from './urlState';
 import {takeKey} from './searchHint';
-import {bibleHubUrl} from './bibleLink';
+import {RefLink} from './bibleLink';
 import './raptureTiming.css';
 type B='checked'|'secondary'|'verify';
 const lab=(b:B)=>b==='checked'?'Checked':b==='secondary'?'Secondary only':'Verify';
@@ -47,7 +47,7 @@ const sources:[string,string,string][]=[
 ['Greek text of 1 Thessalonians 4 (SBLGNT, Bible.com)','https://www.bible.com/bible-verses/156/1TH.4.SBLG','Read for the Greek line of 4:17.'],
 ['Greek text of Revelation 3:10 (Nestle 1904, Bible Hub)','https://biblehub.com/text/revelation/3-10.htm','Read for the Greek line.']];
 export const raptureSearch={views,passages,history,puritans};
-const Refs=({refs}:{refs:string[]})=><div className="rpt-refs">{refs.map(r=>{const u=bibleHubUrl(r);return u?<a key={r} href={u} target="_blank" rel="noopener noreferrer">{r} ↗</a>:<span key={r}>{r}</span>})}</div>;
+const Refs=({refs}:{refs:string[]})=><div className="rpt-refs">{refs.map(r=>{return <span key={r}><RefLink r={r}/></span>})}</div>;
 export default function RaptureTiming(){
 const [tab,setTab]=useUrlTab<'views'|'passages'|'history'|'puritans'|'sources'>('views',['views','passages','history','puritans','sources']);
 const [open,setOpen]=useState(()=>takeKey('rapture')||'pre');const v=views.find(x=>x.id===open)||views[0];
@@ -55,7 +55,7 @@ return <div className="rpt"><div className="page-head"><span className="eyebrow"
 <div className="rpt-tabs" role="tablist" aria-label="Rapture timing views">{([['views','Views'],['passages','Passages'],['history','History'],['puritans','Puritans & Confession'],['sources','Sources']] as const).map(([id,l])=><button key={id} role="tab" aria-selected={tab===id} className={tab===id?'active':''} onClick={()=>setTab(id)}>{l}</button>)}</div>
 {tab==='views'&&<div className="rpt-layout"><aside className="rpt-index panel">{views.map(x=><button key={x.id} className={open===x.id?'active':''} onClick={()=>setOpen(x.id)}>{x.name}</button>)}</aside>
 <article className="rpt-read panel"><h2>{v.name} <Badge b={v.badge}/></h2><p className="rpt-sub">{v.line}</p><p><strong>Authors.</strong> {v.authors}</p><p><strong>The case, as its defenders make it.</strong> {v.case_}</p><Refs refs={v.texts}/><div className="rpt-differ"><strong>Main difficulty or reply.</strong> {v.hard}</div>{v.note&&<p className="rpt-note">{v.note}</p>}<p className="rpt-note">Study-guide summary from excerpts. Check the cited works before quoting in print.</p></article></div>}
-{tab==='passages'&&<div className="panel"><h2>Key passages</h2>{passages.map(p=><div className="rpt-pass" key={p.ref}><strong>{p.ref}</strong> <Badge b={p.badge}/> <a href={bibleHubUrl(p.ref)||'#'} target="_blank" rel="noopener noreferrer">NASB ↗</a>{p.gr&&<p className="rpt-gr" lang="grc">{p.gr}</p>}<p>{p.note}</p></div>)}</div>}
+{tab==='passages'&&<div className="panel"><h2>Key passages</h2>{passages.map(p=><div className="rpt-pass" key={p.ref}><strong>{p.ref}</strong> <Badge b={p.badge}/> <RefLink r={p.ref} label="Read in app"/>{p.gr&&<p className="rpt-gr" lang="grc">{p.gr}</p>}<p>{p.note}</p></div>)}</div>}
 {tab==='history'&&<div className="panel"><h2>History, both sides <Badge b="secondary"/></h2>{history.map((t,i)=><p key={i}>{t}</p>)}</div>}
 {tab==='puritans'&&<div className="panel"><h2>The Puritans <Badge b="secondary"/></h2>{puritans.map((t,i)=><p key={i}>{t}</p>)}<h2>The 1689 Confession <Badge b="secondary"/></h2>{confession.map((t,i)=><p key={i}>{t}</p>)}</div>}
 {tab==='sources'&&<div className="panel"><h2>Sources</h2><p>Links open externally. Under each is what was actually read. Books are unread and cited by catalog entry.</p><div className="rpt-sources">{sources.map(([l,u,r])=><div key={u} className="rpt-src"><a href={u} target="_blank" rel="noopener noreferrer">{l} ↗</a><small>{r}</small></div>)}</div></div>}</div>}

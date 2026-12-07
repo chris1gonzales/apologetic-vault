@@ -1,6 +1,7 @@
 import {useEffect,useMemo,useState,type FormEvent} from 'react';
 import {takeHint} from './searchHint';
 import {bibleHubUrl} from './bibleLink';
+import {bibleHash,quranHash,openHash} from './inApp';
 import './phrase.css';
 
 type Corp=Record<string,string[][]>;
@@ -111,7 +112,7 @@ function Engine({kind,active}:{kind:'bible'|'quran',active:boolean}){
    {visible.length>0&&<div className="ph-row"><button type="button" className="text-btn" onClick={()=>{const o:Record<string,boolean>={};if(!allOpen)visible.forEach(r=>{o[key(r)]=true});setOpen(o)}}>{allOpen?'Hide surrounding verses':'Show '+ctx+' verses either side of every match'}</button></div>}
    <div className="ph-list">
     {visible.map(r=>{const o=!!open[key(r)];const u=url(r);return <article className="ph-card" key={key(r)}>
-     <header><strong>{ref(r)}</strong>{u&&<a href={u} target="_blank" rel="noopener noreferrer" title={isQ?'Open on Quran.com (internet required)':'Open in the NASB on Bible Hub (internet required)'}>{isQ?'Quran.com ↗':'NASB ↗'}</a>}</header>
+     <header><strong><a href={isQ?quranHash(r.c,r.v):bibleHash(r.b,r.c,r.v)} title={isQ?'Open in the Qur’an Reader':'Open in the Bible Reader'} onClick={e=>{e.preventDefault();openHash(isQ?quranHash(r.c,r.v):bibleHash(r.b,r.c,r.v))}} style={{color:'inherit'}}>{ref(r)}</a></strong>{u&&<a href={u} target="_blank" rel="noopener noreferrer" title={isQ?'Open on Quran.com (internet required)':'Open in the NASB on Bible Hub (internet required)'}>{isQ?'Quran.com ↗':'NASB ↗'}</a>}</header>
      {!o&&<p className="ph-main"><Hl text={r.t} qt={res.qt} mode={res.mode} syn={isQ&&syn}/></p>}
      {o&&around(r).map(x=><p key={x.v} className={x.main?'ph-main':'ph-ctx'}><sup>{x.v}</sup> {x.main?<Hl text={x.t} qt={res.qt} mode={res.mode} syn={isQ&&syn}/>:x.t}</p>)}
      <button type="button" className="text-btn" onClick={()=>setOpen(s=>({...s,[key(r)]:!o}))}>{o?'Hide surrounding verses':'Show '+ctx+' verses either side'}</button>

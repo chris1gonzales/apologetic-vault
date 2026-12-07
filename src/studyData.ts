@@ -58,7 +58,7 @@ passage:{ref:'Acts 17:11',line:'The Bereans examined the Scriptures daily to see
 facts:[
 {x:'Phrase search (Bible and Qur’an tabs) tries an exact phrase first, then all words in any order, then at least half the words, ranked.'},
 {x:'Results show a few verses on each side of a hit within the same chapter or surah. The Bible side uses the BSB or KJV with Old and New Testament and book filters.'},
-{x:'The Qur’an side searches Pickthall, with an Allah/God search aid. Verse links go to Bible Hub (NASB) for the Bible and quran.com for the Qur’an.'},
+{x:'The Qur’an side searches Pickthall, with an Allah/God search aid. Verse links open the in-app Bible reader (BSB) and Qur’an reader (Pickthall); a small NASB or Quran.com link beside each is the external option and needs internet.'},
 {x:'The 1689 Confession page lists scripture proofs for each paragraph and links them to Bible Hub.'}],
 refs:[
 {r:'Acts 17:11',what:'The Bereans tested Paul’s message by the Scriptures.',side:'bible'},

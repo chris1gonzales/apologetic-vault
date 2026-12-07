@@ -1,7 +1,7 @@
 import {useMemo,useState} from 'react';
 import {useUrlTab} from './urlState';
 import {takeKey} from './searchHint';
-import {bibleHubUrl} from './bibleLink';
+import {RefLink} from './bibleLink';
 import './ntMethod.css';
 type B='checked'|'secondary'|'verify';
 const lab=(b:B)=>b==='checked'?'Checked':b==='secondary'?'Secondary only':'Verify';
@@ -62,7 +62,7 @@ const sources:[string,string,string][]=[
 ['Timothy Decker, Does our confession require a printed text? (Covenant Baptist Theological Seminary)','https://cbtseminary.org/?p=35110','Seen in a search excerpt only. It quotes a definition of the Confessional Text position and argues against it. Not read in full. Critic source.'],
 ['Bible Hub NASB reader (used for verse links)','https://biblehub.com/nasb/john/8.htm','Verse links only.']];
 export const ntMethodSearch={parts,views,variants};
-const Refs=({refs}:{refs:string[]})=><div className="ntm-refs">{refs.map(r=>{const u=bibleHubUrl(r);return u?<a key={r} href={u} target="_blank" rel="noopener noreferrer">{r} ↗</a>:<span key={r}>{r}</span>})}</div>;
+const Refs=({refs}:{refs:string[]})=><div className="ntm-refs">{refs.map(r=>{return <span key={r}><RefLink r={r}/></span>})}</div>;
 export default function NTMethod({onOpen}:{onOpen?:(p:string)=>void}={}){
 const [tab,setTab]=useUrlTab<'study'|'views'|'variants'|'sources'>('study',['study','views','variants','sources']);
 const [active,setActive]=useState(()=>takeKey('ntMethod')||'what');const [q,setQ]=useState('');
@@ -73,5 +73,5 @@ return <div className="ntm"><div className="page-head"><span className="eyebrow"
 {tab==='study'&&<div className="ntm-layout"><aside className="ntm-index panel"><label htmlFor="ntm-q">Search this page</label><input id="ntm-q" autoComplete="off" type="search" value={q} onChange={e=>setQ(e.target.value)} placeholder="Byzantine, lectio, Mark…"/><div className="ntm-links">{matches.map(p=><button key={p.id} className={active===p.id?'active':''} onClick={()=>setActive(p.id)}>{p.title}</button>)}</div>{!matches.length&&<p>No matching sections.</p>}</aside>
 <article className="ntm-read panel"><h2>{part.title}</h2><p className="ntm-sub">{part.sub} <Badge b={part.badge}/></p>{part.body.map((t,i)=><p key={i}>{t}</p>)}<div className="ntm-differ"><strong>Where scholars differ.</strong> {part.differ}</div>{part.refs&&<Refs refs={part.refs}/>}<p className="ntm-note">Study-guide summary. Textbook claims are Secondary: confirm in the cited works and a critical apparatus before citing in print.</p></article></div>}
 {tab==='views'&&<div className="panel"><h2>Three viewpoints</h2><p>Each is stated as its defenders state it, with the main reply. The Confession’s wording on preservation is quoted in the Reformed section of the Method tab. This page does not decide between the views.</p>{views.map(v=><details key={v.id}><summary>{v.name} <Badge b={v.badge}/></summary><p>{v.text}</p><p><strong>Case made for it:</strong> {v.for_}</p><p><strong>Main reply:</strong> {v.against}</p></details>)}</div>}
-{tab==='variants'&&<div className="panel"><h2>Variants to study</h2><p>Passages where manuscripts differ in ways readers often ask about. Each needs checking against a critical apparatus. Use the method above on each.</p>{variants.map(([ref,say,b])=><div className="ntm-var" key={ref}><strong>{ref}</strong> <Badge b={b==='Secondary'?'secondary':'verify'}/> <a href={bibleHubUrl(ref.split('–')[0])||'#'} target="_blank" rel="noopener noreferrer">NASB ↗</a><p>{say}</p></div>)}</div>}
+{tab==='variants'&&<div className="panel"><h2>Variants to study</h2><p>Passages where manuscripts differ in ways readers often ask about. Each needs checking against a critical apparatus. Use the method above on each.</p>{variants.map(([ref,say,b])=><div className="ntm-var" key={ref}><strong>{ref}</strong> <Badge b={b==='Secondary'?'secondary':'verify'}/> <RefLink r={ref.split('–')[0]} label="Read in app"/><p>{say}</p></div>)}</div>}
 {tab==='sources'&&<div className="panel"><h2>Sources</h2>{onOpen&&<p><button className="secondary" onClick={()=>onOpen('synopticQ')}>Next: the Synoptic Problem, Q and the “Q Gospel”</button></p>}<p>Links open externally and need an internet connection. Books are Secondary: I could not open them, so each entry says what was actually read.</p><div className="ntm-sources">{sources.map(([l,u,r])=><div key={u} className="ntm-src"><a href={u} target="_blank" rel="noopener noreferrer">{l} ↗</a><small>{r}</small></div>)}</div></div>}</div>}

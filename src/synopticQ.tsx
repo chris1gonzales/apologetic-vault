@@ -1,6 +1,6 @@
 import {useEffect,useState} from 'react';
 import {useUrlTab} from './urlState';
-import {bibleHubUrl} from './bibleLink';
+import {bibleHubUrl,RefLink} from './bibleLink';
 import './ntMethod.css';
 import './synopticq.css';
 type B='checked'|'secondary'|'verify'|'advocate';
@@ -250,7 +250,7 @@ if(!c)return[];const m=ref.match(/^(\d?\s?[A-Za-z]+) (\d+):(\d+)(?:–(?:(\d+):)
 const book=m[1],ch=+m[2],a=+m[3];const ch2=m[4]?+m[4]:ch;const b=m[5]?+m[5]:a;const bk=c[book];if(!bk)return[];
 const out:{v:string;t:string}[]=[];for(let cc=ch;cc<=ch2;cc++){const cv=bk[cc-1]||[];const s=cc===ch?a:1;const e=cc===ch2?b:cv.length;for(let v=s;v<=e;v++)if(cv[v-1])out.push({v:(ch2!==ch?cc+':':'')+v,t:cv[v-1]})}
 return out}
-const Col=({title,ref_,c}:{title:string;ref_:string;c:Corp|null})=>{const rows=bsbRange(c,ref_);const u=bibleHubUrl(ref_);return <div className="q-col"><h4>{title}: {ref_}{u&&<> <a href={u} target="_blank" rel="noopener noreferrer">NASB ↗</a></>}</h4>{!c?<p>Loading the BSB text…</p>:rows.length?rows.map(r=><p key={r.v}><sup>{r.v}</sup> {r.t}</p>):<p>Text not found for this reference in the stored BSB.</p>}</div>};
+const Col=({title,ref_,c}:{title:string;ref_:string;c:Corp|null})=>{const rows=bsbRange(c,ref_);const u=bibleHubUrl(ref_);return <div className="q-col"><h4>{title}: {ref_}{u&&<> <RefLink r={ref_} label="Read in app"/></>}</h4>{!c?<p>Loading the BSB text…</p>:rows.length?rows.map(r=><p key={r.v}><sup>{r.v}</sup> {r.t}</p>):<p>Text not found for this reference in the stored BSB.</p>}</div>};
 function QPassages(){
 const [c,setC]=useState<Corp|null>(bsbCache),[err,setErr]=useState('');
 useEffect(()=>{if(bsbCache)return;let on=true;loadBsb().then(d=>on&&setC(d)).catch(e=>on&&setErr(String(e)));return()=>{on=false}},[]);
@@ -258,7 +258,7 @@ return <div className="panel"><p>Passages usually assigned to Q, meaning materia
 <p><b>What “Q” means here.</b> It is the label for a hypothetical source of sayings behind Matthew and Luke (from the German <i>Quelle</i>, “source”). It is not the Qur’an, and it is not the “Q” in Qumran cave numbers such as 4Q or 11Q.</p>
 {err&&<p>Could not load the text: {err}. Open the app once online so the text can be stored.</p>}
 {qPassages.map(r=><details key={r.id}><summary>{r.t} ({r.luke} // {r.matt}) <Badge b={r.b}/></summary><p>{r.note}</p><div className="q-grid"><Col title="Luke" ref_={r.luke} c={c}/><Col title="Matthew" ref_={r.matt} c={c}/></div></details>)}</div>}
-const Refs=({refs}:{refs:string[]})=><div className="ntm-refs">{refs.map(r=>{const u=bibleHubUrl(r);return u?<a key={r} href={u} target="_blank" rel="noopener noreferrer">{r} ↗</a>:<span key={r}>{r}</span>})}</div>;
+const Refs=({refs}:{refs:string[]})=><div className="ntm-refs">{refs.map(r=>{return <span key={r}><RefLink r={r}/></span>})}</div>;
 const List=({items,intro}:{items:(Item&{refs?:string[]})[];intro:string})=><div className="panel"><p>{intro}</p>{items.map(it=><details key={it.id}><summary>{it.t} <Badge b={it.b}/></summary>{it.body.map((p,i)=><p key={i}>{p}</p>)}{it.note&&<p className="ntm-note">{it.note}</p>}{it.refs&&<Refs refs={it.refs}/>}</details>)}</div>;
 export default function SynopticQ(){
 const [tab,setTab]=useUrlTab<Tab>('data',TABS);

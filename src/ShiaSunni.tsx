@@ -1,3 +1,4 @@
+import {quranHash,openHash} from './inApp';
 import {Ref} from './bibleLink';
 import {StandardBanner} from './TorahQuran';
 import {outline,imamate,ghadir,verses,sources,reply,notCovered,reading,type SrcB,type Src,type Point,type Card} from './shiaSunniData';
@@ -25,7 +26,7 @@ return <>
 <div className="section-heading"><h2>The disputed verses</h2></div>
 <p className="hint">Each verse is shown with the Shiʿi reading and the Sunni reading side by side. Open the Qurʾan link for the verse, or use the <button className="ut-link" onClick={()=>onOpen('phraseQuran')}>Phrase search</button> to read Pickthall’s wording.</p>
 {verses.map(v=><details className="ut-card ch-card" key={v.id}><summary><h2>{v.ref}</h2></summary>
-<p>{v.text} <a href={v.url} target="_blank" rel="noopener noreferrer">Read on Quran.com ↗</a></p>
+<p>{v.text} {(()=>{const m=String(v.url).match(/quran\.com\/(\d+):(\d+)/);const h=m?quranHash(+m[1],+m[2]):null;return h?<><a href={h} onClick={e=>{e.preventDefault();openHash(h)}}>Read in the Qur’an Reader</a> · </>:null})()}<a href={v.url} target="_blank" rel="noopener noreferrer">Quran.com ↗</a></p>
 <p><Badge b={v.shiaB}/> <strong>Shiʿi reading:</strong> {v.shia}</p>
 <p><Badge b={v.sunniB}/> <strong>Sunni reading:</strong> {v.sunni}</p>
 {v.note&&<p className="hint">{v.note}</p>}<Sources items={v.src}/></details>)}

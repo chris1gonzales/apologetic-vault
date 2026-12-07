@@ -1,7 +1,7 @@
 import {useMemo,useState} from 'react';
 import {useUrlTab} from './urlState';
 import {takeKey} from './searchHint';
-import {bibleHubUrl} from './bibleLink';
+import {RefLink} from './bibleLink';
 import './iAm.css';
 type B='checked'|'secondary'|'verify';
 const lab=(b:B)=>b==='checked'?'Checked (online edition)':b==='secondary'?'Secondary only':'Verify';
@@ -62,7 +62,7 @@ const sources:[string,string,string][]=[
 ['Vasileiadis, no-connection paper (Zenodo)','https://zenodo.org/record/4265320','Title and opening pages seen in search only. Not read in full; not shown to be peer reviewed.'],
 ['Seleznev on Exodus 3:14 (article, in Russian)','https://www.hse.ru/data/2023/04/21/2029961737/8.pdf','Read as a summary of the article (Russian original, 2017).']];
 export const iAmSearch={parts,lxx,objections};
-const Refs=({refs}:{refs:string[]})=><div className="iam-refs">{refs.map(r=>{const u=bibleHubUrl(r);return u?<a key={r} href={u} target="_blank" rel="noopener noreferrer">{r} ↗</a>:<span key={r}>{r}</span>})}</div>;
+const Refs=({refs}:{refs:string[]})=><div className="iam-refs">{refs.map(r=>{return <span key={r}><RefLink r={r}/></span>})}</div>;
 export default function IAmStatements(){
 const [tab,setTab]=useUrlTab<'study'|'lxx'|'objections'|'sources'>('study',['study','lxx','objections','sources']);
 const [active,setActive]=useState(()=>takeKey('iAm')||'start');const [q,setQ]=useState('');
@@ -72,7 +72,7 @@ return <div className="iam"><div className="page-head"><span className="eyebrow"
 <div className="iam-tabs" role="tablist" aria-label="I am study views">{([['study','Study'],['lxx','Septuagint comparison'],['objections','Objections & responses'],['sources','Sources']] as const).map(([id,l])=><button key={id} role="tab" aria-selected={tab===id} className={tab===id?'active':''} onClick={()=>setTab(id)}>{l}</button>)}</div>
 {tab==='study'&&<div className="iam-layout"><aside className="iam-index panel"><label htmlFor="iam-q">Search this study</label><input id="iam-q" autoComplete="off" type="search" value={q} onChange={e=>setQ(e.target.value)} placeholder="Isaiah, 8:58, shepherd…"/><div className="iam-links">{matches.map(p=><button key={p.id} className={active===p.id?'active':''} onClick={()=>setActive(p.id)}>{p.title}</button>)}</div>{!matches.length&&<p>No matching sections.</p>}</aside>
 <article className="iam-read panel"><h2>{part.title}</h2><p className="iam-sub">{part.sub} <Badge b={part.badge}/></p>{part.body.map((t,i)=><p key={i}>{t}</p>)}
-{part.rows&&<div className="iam-rows">{part.rows.map(r=><div key={r.ref}><strong>{r.say}</strong> <a href={bibleHubUrl(r.ref)||'#'} target="_blank" rel="noopener noreferrer">{r.ref} ↗</a><p>{r.ot}</p></div>)}</div>}
+{part.rows&&<div className="iam-rows">{part.rows.map(r=><div key={r.ref}><strong>{r.say}</strong> <RefLink r={r.ref}/><p>{r.ot}</p></div>)}</div>}
 {part.refs&&<Refs refs={part.refs}/>}
 <p className="iam-note">Study-guide analysis. Greek and Hebrew lines were checked against online editions; confirm against a printed critical edition before citing in print.</p></article></div>}
 {tab==='lxx'&&<div className="panel"><h2>Septuagint comparison</h2><p>Where the Hebrew pronoun phrase “I am he” (ani hu) appears in Isaiah and Deuteronomy, the Greek Old Testament renders it ἐγώ εἰμι, the same words Jesus uses in John. This is strong evidence for the divine-name reading of the clearest sayings. It does not prove that every “I am” in John is a divine name.</p>

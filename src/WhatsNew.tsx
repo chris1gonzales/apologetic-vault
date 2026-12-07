@@ -3,6 +3,9 @@ type Go={page:string;title:string;tab?:string;key?:string;hd?:string};
 type Item={title:string;where:string;since:string;go:Go};
 const CARD='torahQuran';
 export const whatsNew:Item[]=[
+{title:'Bible and Qur’an references open inside the app',where:'Scripture > Qur’an Reader; every verse reference',since:'3.115',go:{page:'quranReader',title:'Qur’an Reader'}},
+{title:'Verses before and after: choose how much context to see around a Bible search result or a found passage',where:'Bible reader (search results) and Find a Bible passage',since:'3.114',go:{page:'passageFinder',title:'Find a Bible passage'}},
+{title:'Learning path stage 2 deepened: each lesson now has what was read, a Say it paragraph, quick questions and what was not read',where:'Study course, Learning path, stage 2 “The Bible and its text”',since:'3.113',go:{page:'curriculum',title:'Study Course'}},
 {title:'The one and the many: Van Til and the 1689 side by side',where:'Logic & TAG page, new section; Frame’s disagreement removed from the course',since:'3.112',go:{page:'logicArgumentation',title:'Logic & TAG'}},
 {title:'Machen on Paul and the mystery religions: new drill and lesson addition',where:'Learning path, stage 3, “The resurrection and hard questions”; Simulator drill “Paul borrowed it from the mystery religions”',since:'3.111',go:{page:'curriculum',title:'Study Course'}},
 {title:'Machen on the “copied from pagan gods” objection: lesson addition and a new drill',where:'Learning path, stage 3, “The resurrection and hard questions”; Simulator drill “The resurrection was copied from pagan gods”',since:'3.110',go:{page:'curriculum',title:'Study Course'}},

@@ -32,9 +32,48 @@ export const stages:PStage[]=[
  intro:'Most objections from Islam, skeptics and other groups attack the reliability of the text, so this stage comes before them: how we have the text, what variants are, and how to answer a claimed error.',
  thread:'The method here is to examine the critic’s own standard. A critic who says the text is unreliable must ground the standard he uses to judge reliability.',
  lessons:[
- {id:'s2-1',title:'Manuscripts, variants and preservation',why:'What a manuscript and a variant are, and what the Confession means by a text kept pure.',pages:[['understandingText','Understanding the text'],['textualCriticism','Inerrancy & the Bible’s text']],drills:[],who:['hodgeWarfield'],src:['kjvText','lbc1689','hodgeWarfield']},
- {id:'s2-2',title:'New Testament method and the three viewpoints',why:'The method page and the viewpoint comparison across the critical text, Majority Text and Confessional Text.',pages:[['ntMethod','NT method']],drills:[],who:[],src:['lbc1689']},
- {id:'s2-3',title:'Old Testament and Qur’an manuscript questions',why:'How the app handles Old Testament and Qur’an manuscript evidence.',pages:[['manuscriptCriticism','OT & Qur’an manuscripts']],drills:['cv-isl-05','cv-isl-08'],who:[],src:['kjvText']}
+ {id:'s2-1',title:'Manuscripts, variants and preservation',why:'What a manuscript and a variant are, and what the Confession means by a text kept pure.',pages:[['understandingText','Understanding the text'],['textualCriticism','Inerrancy & the Bible’s text']],drills:[],who:['hodgeWarfield'],src:['kjvText','lbc1689','hodgeWarfield','p52','isaiahScroll','codices'],
+  read:[
+   {t:'Hodge and Warfield, Inspiration (1881): the claim of inerrancy is made for the original autographs, whose words are without error when they are ascertained and interpreted in their natural and intended sense; they add that advancing critical study tends to solve difficulties and lessen apparent discrepancies (read in full; check any quotation against the scan)',b:'checked'},
+   {t:'1689 chapter 1.8: the Hebrew Old Testament and Greek New Testament, immediately inspired by God, are by his singular care and providence kept pure in all ages and so are authentic; the church finally appeals to them (text supplied by Chris)',b:'checked'},
+   {t:'1689 chapter 1.10: Scripture delivered by the Spirit is the supreme judge of all controversies (text supplied by Chris)',b:'checked'},
+   {t:'The John Rylands page on P52 (a second-century fragment of John; the exact date range is debated) and a Times of Israel report on the Great Isaiah Scroll (about 2,200 years old): excerpts only',b:'secondary'},
+   {t:'Fourth-century Greek Bibles such as Codex Sinaiticus: the dating was not checked in this session',b:'verify'},
+   {t:'What a manuscript and a variant are, as the app’s own pages “Understanding the text” and “Inerrancy & the Bible’s text” explain them',b:'secondary'}
+  ],
+  say:'Variants are real and the app does not hide them: manuscripts differ in places, and a variant is simply a difference between manuscripts. The Confession’s claim in 1.8 is that God kept the text pure by his providence, not that every copy is identical. Hodge and Warfield aim their claim of no error at the original autographs read in their natural sense, so a critic who points to an apparent error has to show that the wording was in the original and truly contradicts another certain passage. I can show the evidence I have read and say what I have not.',
+  quick:[
+   {q:'What do Hodge and Warfield say is without error?',o:['The words of the original autographs, when ascertained and read in their natural sense','Every copy ever made','Every translation','Only the doctrinal statements'],why:'Hodge and Warfield, Inspiration (1881).'},
+   {q:'According to 1689 1.8, how was the text kept pure?',o:['By God’s singular care and providence','By the church’s councils alone','By the identical wording of every manuscript','By translators’ agreement'],why:'Second London Baptist Confession 1.8.'},
+   {q:'What does the app label the date of Codex Sinaiticus?',o:['Not checked here (Verify)','Checked','Secondary','Advocate'],why:'The source row says the dating was not checked.'}
+  ],
+  notRead:'No critical edition of the Greek New Testament (Nestle-Aland, UBS) and no work on textual criticism by Metzger, Ehrman or others; no manuscript counts checked; Codex Sinaiticus dating not checked; the app’s own pages here are summaries, not sources I checked against the manuscripts.'},
+ {id:'s2-2',title:'New Testament method and the three viewpoints',why:'The method page and the viewpoint comparison across the critical text, Majority Text and Confessional Text.',pages:[['ntMethod','NT method']],drills:[],who:[],src:['lbc1689'],
+  read:[
+   {t:'1689 chapter 1.8: the Greek New Testament is the text to which the church appeals (text supplied by Chris)',b:'checked'},
+   {t:'The app’s NT method page: the critical text, the Majority Text and the Confessional Text, and Q as a hypothetical sayings source behind Matthew and Luke (the app’s own summary)',b:'secondary'},
+   {t:'What each viewpoint’s own scholars say about the other two',b:'verify'}
+  ],
+  say:'There are three ways Reformed and evangelical readers handle the Greek text: the critical text, the Majority Text and the Confessional Text. The app sets them side by side and does not settle it for you. Q is a hypothesis: no manuscript of it exists. I can say what the app’s page says and what the Confession says, and I have not read each camp’s scholars for myself.',
+  quick:[
+   {q:'Is there a manuscript of Q?',o:['No, Q is hypothetical','Yes, in the Vatican','Yes, among the Dead Sea Scrolls','Yes, but only in Syriac'],why:'The NT method page says Q is hypothetical.'},
+   {q:'What does the NT method page do with the three viewpoints?',o:['Sets them side by side without settling the matter for you','Declares the critical text the only valid text','Declares the Majority Text the only valid text','Ignores them'],why:'The app presents the viewpoints; the 1689 text is the only one read.'}
+  ],
+  notRead:'No primary scholarship from the critical-text, Majority Text or Confessional Text camps; the three viewpoints were not compared against their own authors. The page summaries are the app’s own.'},
+ {id:'s2-3',title:'Old Testament and Qur’an manuscript questions',why:'How the app handles Old Testament and Qur’an manuscript evidence.',pages:[['manuscriptCriticism','OT & Qur’an manuscripts']],drills:['cv-isl-05','cv-isl-08'],who:[],src:['kjvText','pickthallQ','ibnKathir','lbc1689','isaiahScroll','p52'],
+  read:[
+   {t:'Qur’an verses the drills quote (5:47, 5:68, 6:115, 10:64, 15:9, 18:27), read in Pickthall’s 1930 translation in the app’s own copy: the Qur’an tells people to judge by the Gospel and to observe the Torah and the Gospel, and says none can change God’s words',b:'checked'},
+   {t:'Tafsir Ibn Kathir on 2:79 (quotes Ibn Abbas via al-Bukhari that the People of the Book altered the Book), 5:41 (altering meanings) and 5:47 (read in parts, paraphrased)',b:'checked'},
+   {t:'Isaiah 40:8, Matthew 24:35 and 1689 1.8 on the word kept (KJV and the Confession text supplied by Chris)',b:'checked'},
+   {t:'The Great Isaiah Scroll (about 2,200 years old) and P52, the oldest witnesses in the drills (excerpts only)',b:'secondary'},
+   {t:'Variant claims about Qur’an manuscripts and Uthman’s codex: not read, so the drill does not make them',b:'verify'}
+  ],
+  say:'Ask four things of a corruption claim: when, by whom, which part, and whether the words or the meaning were changed. The Qur’an itself tells people to judge by the Gospel and observe Torah and Gospel, which assumes Scripture existed in Muhammad’s time. Ibn Kathir reports both views, that the People of the Book altered the words and that they altered the meanings. I do not say the manuscripts are identical. I say what the earliest witnesses I have read are, and what I have not checked.',
+  quick:[
+   {q:'What does the Qur’an tell people to do with the Gospel in 5:47?',o:['Judge by what Allah revealed in it','Ignore it','Burn it','Replace it'],why:'Q 5:47, Pickthall 1930, as the drill uses it.'},
+   {q:'Which of these does Ibn Kathir comment on in the drill?',o:['Whether the People of the Book altered the words or the meanings','The date of Codex Sinaiticus','The wording of Isaiah 40:8','The Council of Nicaea'],why:'Ibn Kathir on 2:79 and 5:41.'}
+  ],
+  notRead:'No manuscript evidence for the Qur’an, no claims about Uthman’s codex or Qur’anic variants (the drill does not make them), and only parts of Ibn Kathir; no OT textual scholarship beyond the excerpts on the Isaiah Scroll.'}
  ]},
 {id:'s3',n:3,title:'Answering skeptics',
  intro:'Contradictions, genealogies, the resurrection, and the atheism, naturalism and agnosticism arguments. These use the method from stage 1 and the text from stage 2.',
