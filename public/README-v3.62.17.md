@@ -1,0 +1,2 @@
+# v3.62.17
+- Plantinga, Warranted Christian Belief (2000) read for the evolutionary argument against naturalism (pp. 227–232, 282–283). Naturalism conversation debrief now states the argument exactly (targets naturalism plus evolution; P(R/N&E) low or inscrutable; defeater for all beliefs), notes his correction of the earlier probability argument, and adds the Lehrer tu quoque and his reply. Atheism conversation note: his argument is about cognitive faculties generally, not logic. Source rows added (Checked).
