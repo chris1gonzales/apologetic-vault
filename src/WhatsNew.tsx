@@ -3,6 +3,8 @@ type Go={page:string;title:string;tab?:string;key?:string;hd?:string};
 type Item={title:string;where:string;since:string;go:Go};
 const CARD='torahQuran';
 export const whatsNew:Item[]=[
+{title:'Learning path, Roman Catholicism “Say it”: Scripture now leads each reply and the 1689 follows as the church’s summary',where:'Study course > Learning path > Stage 4',since:'3.120',go:{page:'curriculum',title:'Study course'}},
+{title:'Track A, “Covenant and the promise”: Genesis 12 and Jeremiah 31 now tied to the promise by Galatians 3 and Hebrews 8',where:'Study course > Track A > lesson 4',since:'3.119',go:{page:'curriculum',title:'Study course'}},
 {title:'Learning path remembers your place when you come back from a Bible or Qur’an link',where:'Study course > Learning path',since:'3.118',go:{page:'curriculum',title:'Study course'}},
 {title:'Learning path stage 4: the Roman Catholicism lesson now has readings, a model answer and questions; purgatory, confession and the visible head added',where:'Study course > Learning path > Stage 4 > Roman Catholicism',since:'3.117',go:{page:'curriculum',title:'Study course'}},
 {title:'Learning path stage 4: the Islam lesson now has readings, a model answer and questions',where:'Study course > Learning path > Stage 4 > Islam',since:'3.116',go:{page:'curriculum',title:'Study course'}},
