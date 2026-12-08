@@ -1,5 +1,5 @@
-// Learning path (v3.117): a self-contained section of the Study course. Reads Veritas content by id only.
-import{useMemo,useState}from'react';
+// Learning path (v3.118): a self-contained section of the Study course. Reads Veritas content by id only.
+import{useEffect,useMemo,useState}from'react';
 import{stages,type PStage,type QQ}from'./stages';
 import{checks}from'./checks';
 import{S}from'../conversationSources';
@@ -27,7 +27,10 @@ const[ans,setAns]=useState<(number|null)[]>(()=>qs.map(()=>null));const[shown,se
 return <div className="st-quick"><h4>Check yourself</h4>{items.map((it,i)=><div key={i}><p><strong>{it.q}</strong></p>{it.opts.map((o,k)=><label key={k} style={{display:'block',margin:'4px 0'}}><input type="radio" name={'qq-'+id+i} disabled={shown} checked={ans[i]===k} onChange={()=>setAns(ans.map((x,j)=>j===i?k:x))}/> {o}{shown&&k===it.a&&' ✓'}</label>)}{shown&&<p className="hint">{ans[i]===it.a?'Correct. ':'Not quite. '}{it.why}</p>}</div>)}
 {!shown?<button className="secondary" disabled={ans.some(a=>a===null)} onClick={()=>setShown(true)}>Check answers</button>:<button className="secondary" onClick={()=>{setAns(qs.map(()=>null));setShown(false)}}>Try again</button>}</div>}
 export default function PathCourse({onOpen,onTrack}:{onOpen:(p:string)=>void,onTrack?:(t:string)=>void}){
-const[prog,setProgState]=useState<Prog>(load);const[cur,setCur]=useState(stages[0].id);const[view,setView]=useState<'lessons'|'check'>('lessons');
+const[prog,setProgState]=useState<Prog>(load);const POS='vr-path-pos';const pos0=(()=>{try{return JSON.parse(localStorage.getItem(POS)||'{}')}catch{return {}}})();
+const[cur,setCur]=useState<string>(stages.some(x=>x.id===pos0.cur)?pos0.cur:stages[0].id);const[view,setView]=useState<'lessons'|'check'>(pos0.view==='check'?'check':'lessons');
+useEffect(()=>{try{const o=JSON.parse(localStorage.getItem(POS)||'{}');localStorage.setItem(POS,JSON.stringify({...o,cur,view}))}catch{}},[cur,view]);
+useEffect(()=>{const y=pos0.y;if(typeof y==='number'&&y>0)setTimeout(()=>window.scrollTo(0,y),60);let t:any;const f=()=>{clearTimeout(t);t=setTimeout(()=>{try{const o=JSON.parse(localStorage.getItem(POS)||'{}');localStorage.setItem(POS,JSON.stringify({...o,y:window.scrollY}))}catch{}},150)};window.addEventListener('scroll',f);return()=>{window.removeEventListener('scroll',f);clearTimeout(t)}},[]);
 const setProg=(p:Prog)=>{setProgState(p);try{localStorage.setItem(KEY,JSON.stringify(p))}catch{}};
 const open=(i:number)=>i===0||!!prog.gates[stages[i-1].id]?.passed;
 const idx=Math.max(0,stages.findIndex(s=>s.id===cur));const st=stages[idx];

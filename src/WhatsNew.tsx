@@ -3,6 +3,7 @@ type Go={page:string;title:string;tab?:string;key?:string;hd?:string};
 type Item={title:string;where:string;since:string;go:Go};
 const CARD='torahQuran';
 export const whatsNew:Item[]=[
+{title:'Learning path remembers your place when you come back from a Bible or Qur’an link',where:'Study course > Learning path',since:'3.118',go:{page:'curriculum',title:'Study course'}},
 {title:'Learning path stage 4: the Roman Catholicism lesson now has readings, a model answer and questions; purgatory, confession and the visible head added',where:'Study course > Learning path > Stage 4 > Roman Catholicism',since:'3.117',go:{page:'curriculum',title:'Study course'}},
 {title:'Learning path stage 4: the Islam lesson now has readings, a model answer and questions',where:'Study course > Learning path > Stage 4 > Islam',since:'3.116',go:{page:'curriculum',title:'Study course'}},
 {title:'Bible and Qur’an references open inside the app',where:'Scripture > Qur’an Reader; every verse reference',since:'3.115',go:{page:'quranReader',title:'Qur’an Reader'}},
