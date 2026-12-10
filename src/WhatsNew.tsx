@@ -3,6 +3,8 @@ type Go={page:string;title:string;tab?:string;key?:string;hd?:string};
 type Item={title:string;where:string;since:string;go:Go};
 const CARD='torahQuran';
 export const whatsNew:Item[]=[
+{title:'Scripture reference lines now link to the Bible reader (Word of Faith, Apologetics framework, Islam and Christology, Logic and TAG, Muhammad and the Qur’an, Textual criticism)',where:'Those pages’ reference lines',since:'3.122',go:{page:'wordFaith',title:'Word of Faith'}},
+{title:'Scripture first: Gate A, stage checks and the Catholic, LDS and JW replies now name the verse and give the 1689 as support',where:'Study course > Gate A; Other teachings',since:'3.121',go:{page:'curriculum',title:'Study course'}},
 {title:'Learning path, Roman Catholicism “Say it”: Scripture now leads each reply and the 1689 follows as the church’s summary',where:'Study course > Learning path > Stage 4',since:'3.120',go:{page:'curriculum',title:'Study course'}},
 {title:'Track A, “Covenant and the promise”: Genesis 12 and Jeremiah 31 now tied to the promise by Galatians 3 and Hebrews 8',where:'Study course > Track A > lesson 4',since:'3.119',go:{page:'curriculum',title:'Study course'}},
 {title:'Learning path remembers your place when you come back from a Bible or Qur’an link',where:'Study course > Learning path',since:'3.118',go:{page:'curriculum',title:'Study course'}},

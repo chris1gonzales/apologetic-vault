@@ -1,6 +1,6 @@
 {
   "name": "veritas-reformata",
-  "version": "3.120",
+  "version": "3.122",
   "private": true,
   "type": "module",
   "scripts": {
