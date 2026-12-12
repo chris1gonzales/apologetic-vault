@@ -3,6 +3,9 @@ type Go={page:string;title:string;tab?:string;key?:string;hd?:string};
 type Item={title:string;where:string;since:string;go:Go};
 const CARD='torahQuran';
 export const whatsNew:Item[]=[
+{title:'Twelve new Simulator drills for Skepticism, Pluralism, Monism and Determinism (three each), with a new Learning path lesson in Stage 3',where:'Apologetics Simulator; Study course > Learning path > Stage 3',since:'3.125',go:{page:'simulator',title:'Apologetics Simulator'}},
+{title:'Problem of evil: three new Simulator drills (logical problem, “pointless suffering”, “who says it is evil?”), also on the Learning path; glossary search message fixed',where:'Apologetics Simulator > Atheism; Logic and argumentation > Start > Glossary',since:'3.124',go:{page:'simulator',title:'Apologetics Simulator'}},
+{title:'DeMar source note: cited only for his Bahnsen study guide; no position taken on his wider teaching',where:'Sources register; Apologetics Simulator sources',since:'3.123',go:{page:'sources',title:'Sources register'}},
 {title:'Scripture reference lines now link to the Bible reader (Word of Faith, Apologetics framework, Islam and Christology, Logic and TAG, Muhammad and the Qur’an, Textual criticism)',where:'Those pages’ reference lines',since:'3.122',go:{page:'wordFaith',title:'Word of Faith'}},
 {title:'Scripture first: Gate A, stage checks and the Catholic, LDS and JW replies now name the verse and give the 1689 as support',where:'Study course > Gate A; Other teachings',since:'3.121',go:{page:'curriculum',title:'Study course'}},
 {title:'Learning path, Roman Catholicism “Say it”: Scripture now leads each reply and the 1689 follows as the church’s summary',where:'Study course > Learning path > Stage 4',since:'3.120',go:{page:'curriculum',title:'Study course'}},

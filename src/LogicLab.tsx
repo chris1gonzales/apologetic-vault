@@ -18,7 +18,7 @@ return <div className="vl-article vl-wide">
 <h2>Glossary</h2>
 <div className="searchbar"><input name="search-glossary-1" autoComplete="off" aria-label="Search glossary" value={q} onChange={e=>setQ(e.target.value)} placeholder="Search terms, meanings, examples…"/></div>
 <div className="vl-tabs" role="group" aria-label="Glossary group">{groups.map(g=><button key={g} className={g===group?'active':''} onClick={()=>setGroup(g)}>{g}</button>)}</div>
-<div className="vl-glossary">{list.map(g=><div key={g.term} className="vl-term"><strong>{g.term}</strong><span className="vl-pill">{g.group}</span><p>{g.meaning}</p><p className="vl-eg"><em>Example:</em> {g.example}</p></div>)}{!list.length&&<p className="empty">No matching terms.</p>}</div>
+<div className="vl-glossary">{list.map(g=><div key={g.term} className="vl-term"><strong>{g.term}</strong><span className="vl-pill">{g.group}</span><p>{g.meaning}</p><p className="vl-eg"><em>Example:</em> {g.example}</p></div>)}{!list.length&&<p className="empty">{q?<>No terms in “{group}” match “{q}”. <button type="button" className="text-btn" onClick={()=>setQ('')}>Clear search</button>{group!=='All'&&<> <button type="button" className="text-btn" onClick={()=>setGroup('All')}>Show all groups</button></>}</>:'No matching terms.'}</p>}</div>
 </div>}
 export function LogicInduction(){
 const[open,setOpen]=useState<string|null>(null);

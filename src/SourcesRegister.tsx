@@ -17,7 +17,7 @@ const biblio:Record<string,Row[]>={
 'Presuppositional apologetics':[
 {t:'The Defense of the Faith',w:'Cornelius Van Til (P&R, 4th ed. 2008)'},
 {t:'Always Ready',w:'Greg Bahnsen, ed. Robert Booth (Covenant Media, 1996); chapters 13 to 18 read in the app'},
-{t:'Pushing the Antithesis',w:'Gary DeMar, ed. (American Vision, 2007): a study guide on Bahnsen’s 1991 lectures; DeMar’s text, not Bahnsen’s'},
+{t:'Pushing the Antithesis',w:'Gary DeMar, ed. (American Vision, 2007): a study guide on Bahnsen’s 1991 lectures; DeMar’s text, not Bahnsen’s. Cited only for this study guide; the app takes no position on DeMar’s wider teaching, and his own statements on the future resurrection have not been read for the app'},
 {t:'Van Til’s Apologetic: Readings & Analysis',w:'Greg Bahnsen (P&R, 1998)'},
 {t:'Apologetics to the Glory of God',w:'John Frame (P&R, 1994)'}],
 'Islam: primary sources':[
