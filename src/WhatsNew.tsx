@@ -3,6 +3,8 @@ type Go={page:string;title:string;tab?:string;key?:string;hd?:string};
 type Item={title:string;where:string;since:string;go:Go};
 const CARD='torahQuran';
 export const whatsNew:Item[]=[
+{title:'Doctrine of God: twelve new Systematic Theology studies (knowability, attributes, names, the Trinity, the decrees, predestination, providence), Scripture first with the 1689 as support, plus a second God lesson in Stage 1',where:'Systematic Theology; Study course > Learning path > Stage 1',since:'3.127',go:{page:'theology',title:'Systematic Theology'}},
+{title:'Catholic dogma (Denzinger): sixteen entries on Scripture and Tradition, justification, the Mass, purgatory, the papacy and Mary, with Denzinger numbers, Latin checked for the key canons, Scripture-first responses',where:'Other teachings > Catholic dogma (Denzinger)',since:'3.126',go:{page:'denzinger',title:'Catholic dogma (Denzinger)'}},
 {title:'Twelve new Simulator drills for Skepticism, Pluralism, Monism and Determinism (three each), with a new Learning path lesson in Stage 3',where:'Apologetics Simulator; Study course > Learning path > Stage 3',since:'3.125',go:{page:'simulator',title:'Apologetics Simulator'}},
 {title:'Problem of evil: three new Simulator drills (logical problem, “pointless suffering”, “who says it is evil?”), also on the Learning path; glossary search message fixed',where:'Apologetics Simulator > Atheism; Logic and argumentation > Start > Glossary',since:'3.124',go:{page:'simulator',title:'Apologetics Simulator'}},
 {title:'DeMar source note: cited only for his Bahnsen study guide; no position taken on his wider teaching',where:'Sources register; Apologetics Simulator sources',since:'3.123',go:{page:'sources',title:'Sources register'}},
