@@ -12,8 +12,8 @@ const book=BOOKS.filter(b=>ref.startsWith(b+' ')).sort((a,b)=>b.length-a.length)
 const m=ref.slice(book.length+1).match(/^(\d+)(?::(\d+))?/);if(!m)return null;
 let ch=+m[1],v=m[2]?+m[2]:undefined;if(ONE.includes(book)&&v===undefined){v=ch;ch=1}
 return bibleHash(book,ch,v)}
-export function Ref({r}:{r:string}){const u=bibleHubUrl(r),h=bibleRefHash(r);if(!u||!h)return <>{r}</>;
-return <><a href={h} title="Open in the Bible reader (BSB, stored on this device)" onClick={e=>{e.preventDefault();e.stopPropagation();openHash(h)}} style={{color:'inherit',textDecoration:'underline dotted',textUnderlineOffset:3}}>{r}</a><a href={u} target="_blank" rel="noopener noreferrer" title="Open in the NASB on Bible Hub (internet required)" onClick={e=>e.stopPropagation()} style={{fontSize:'.75em',marginLeft:3,opacity:.75}}>NASB↗</a></>}
+export function Ref({r,ext=true}:{r:string;ext?:boolean}){const u=bibleHubUrl(r),h=bibleRefHash(r);if(!u||!h)return <>{r}</>;
+return <><a href={h} title="Open in the Bible reader (BSB, stored on this device)" onClick={e=>{e.preventDefault();e.stopPropagation();openHash(h)}} style={{color:'inherit',textDecoration:'underline dotted',textUnderlineOffset:3}}>{r}</a>{ext&&<a href={u} target="_blank" rel="noopener noreferrer" title="Open in the NASB on Bible Hub (internet required)" onClick={e=>e.stopPropagation()} style={{fontSize:'.75em',marginLeft:3,opacity:.75}}>NASB↗</a>}</>}
 
 export function RefLink({r,label}:{r:string;label?:string}){const u=bibleHubUrl(r),h=bibleRefHash(r);if(!u||!h)return <>{label||r}</>;
 return <span className="ref-link"><a href={h} title="Open in the Bible reader (BSB, stored on this device)" onClick={e=>{e.preventDefault();e.stopPropagation();openHash(h)}}>{label||r}</a> <a href={u} target="_blank" rel="noopener noreferrer" title="Open in the NASB on Bible Hub (internet required)" onClick={e=>e.stopPropagation()} style={{fontSize:'.75em',opacity:.75}}>NASB↗</a></span>}
