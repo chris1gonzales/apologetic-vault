@@ -3,6 +3,7 @@ type Go={page:string;title:string;tab?:string;key?:string;hd?:string};
 type Item={title:string;where:string;since:string;go:Go};
 const CARD='torahQuran';
 export const whatsNew:Item[]=[
+{title:'Source clean-up: Archer, Blomberg and Bock removed from the harmonisation drills and course; Africanus kept only as a labelled historical witness on the genealogies',where:'Who’s who; Learning path > Stage 3; Objections drills',since:'3.129',go:{page:'scholars',title:'Who’s who'}},
 {title:'Study pages: the Scripture references box now opens only the in-app BSB reader (no external NASB link)',where:'Any study page > Scripture references',since:'3.128',go:{page:'theology',title:'Systematic Theology'}},
 {title:'Doctrine of God: twelve new Systematic Theology studies (knowability, attributes, names, the Trinity, the decrees, predestination, providence), Scripture first with the 1689 as support, plus a second God lesson in Stage 1',where:'Systematic Theology; Study course > Learning path > Stage 1',since:'3.127',go:{page:'theology',title:'Systematic Theology'}},
 {title:'Catholic dogma (Denzinger): sixteen entries on Scripture and Tradition, justification, the Mass, purgatory, the papacy and Mary, with Denzinger numbers, Latin checked for the key canons, Scripture-first responses',where:'Other teachings > Catholic dogma (Denzinger)',since:'3.126',go:{page:'denzinger',title:'Catholic dogma (Denzinger)'}},
