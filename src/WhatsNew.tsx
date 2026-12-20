@@ -3,6 +3,7 @@ type Go={page:string;title:string;tab?:string;key?:string;hd?:string};
 type Item={title:string;where:string;since:string;go:Go};
 const CARD='torahQuran';
 export const whatsNew:Item[]=[
+{title:'Creeds & Confessions: each of the 32 chapters of the 1689 now opens that chapter in the app instead of one external home page',where:'Theology and history > Creeds & Confessions',since:'3.132',go:{page:'confessions',title:'Creeds & Confessions'}},
 {title:'Textual criticism studies: the “Confessional framing” paragraph is now written per passage, says “no essential doctrine”, and marks the app’s own argument as separate from the Confession’s words',where:'Study pages in Textual Criticism',since:'3.131',go:{page:'criticism',title:'Textual Criticism'}},
 {title:'New Heresies page: thirteen historical and current errors (Docetism, Ebionism, Marcionism, Montanism, Macedonianism, Monothelitism, Donatism, Servetus and the Socinians, Oneness, open theism, universalism, hyper-Calvinism, liberalism) with Scripture first, the 1689 as support, opponents, and links to the pages that already cover other errors',where:'Theology and history > Heresies',since:'3.130',go:{page:'heresies',title:'Heresies'}},
 {title:'Source clean-up: Archer, Blomberg and Bock removed from the harmonisation drills and course; Africanus kept only as a labelled historical witness on the genealogies',where:'Who’s who; Learning path > Stage 3; Objections drills',since:'3.129',go:{page:'scholars',title:'Who’s who'}},
