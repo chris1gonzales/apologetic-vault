@@ -1401,7 +1401,7 @@ export const confessionalOverrides:Record<string,Override>={
   "append": [
    {
     "heading": "Confessional framing",
-    "body": "God kept His Word \"pure in all ages\" (1.8). Variants show how copies were made, not that God's Word failed. No doctrine of the faith depends on a disputed reading; each is \"expressly set down or necessarily contained\" elsewhere in Scripture (1.6, 1.7)."
+    "body": "The Confession says God kept the Hebrew Old Testament and Greek New Testament pure in all ages by his singular care and providence (1.8), and that the whole counsel of God is expressly set down or necessarily contained in Scripture (1.6); what is necessary for salvation is clear somewhere in Scripture (1.7). The app’s own reading, not the Confession’s words: variants show how copies were made, not that God’s Word failed, and no essential doctrine of the faith depends on a disputed reading. Whichever reading is chosen, the Son’s deity does not rest on this verse alone: John 1:1, John 20:28 and Hebrews 1:8 state it. Reformed readers differ on which Greek text to use (critical text, Majority Text, Confessional Text); see NT textual criticism method."
    },
    {
     "heading": "Conclusion",
@@ -1415,7 +1415,7 @@ export const confessionalOverrides:Record<string,Override>={
   "append": [
    {
     "heading": "Confessional framing",
-    "body": "God kept His Word \"pure in all ages\" (1.8). Variants show how copies were made, not that God's Word failed. No doctrine of the faith depends on a disputed reading; each is \"expressly set down or necessarily contained\" elsewhere in Scripture (1.6, 1.7)."
+    "body": "The Confession says God kept the Hebrew Old Testament and Greek New Testament pure in all ages by his singular care and providence (1.8), and that the whole counsel of God is expressly set down or necessarily contained in Scripture (1.6); what is necessary for salvation is clear somewhere in Scripture (1.7). The app’s own reading, not the Confession’s words: variants show how copies were made, not that God’s Word failed, and no essential doctrine of the faith depends on a disputed reading. The resurrection of Christ is told in Mark 16:1–8 and in Matthew 28, Luke 24, John 20 and 1 Corinthians 15:3–8. The app builds no teaching or practice on the disputed verses alone. Reformed readers differ on which Greek text to use (critical text, Majority Text, Confessional Text); see NT textual criticism method."
    },
    {
     "heading": "Conclusion",
@@ -1429,7 +1429,7 @@ export const confessionalOverrides:Record<string,Override>={
   "append": [
    {
     "heading": "Confessional framing",
-    "body": "God kept His Word \"pure in all ages\" (1.8). Variants show how copies were made, not that God's Word failed. No doctrine of the faith depends on a disputed reading; each is \"expressly set down or necessarily contained\" elsewhere in Scripture (1.6, 1.7)."
+    "body": "The Confession says God kept the Hebrew Old Testament and Greek New Testament pure in all ages by his singular care and providence (1.8), and that the whole counsel of God is expressly set down or necessarily contained in Scripture (1.6); what is necessary for salvation is clear somewhere in Scripture (1.7). The app’s own reading, not the Confession’s words: variants show how copies were made, not that God’s Word failed, and no essential doctrine of the faith depends on a disputed reading. The Trinity is taught in Matthew 28:19 and 2 Corinthians 13:14 and does not need this verse; Berkhof (read) also calls the wording doubtful. Reformed readers differ on which Greek text to use (critical text, Majority Text, Confessional Text); see NT textual criticism method."
    },
    {
     "heading": "Conclusion",
@@ -1443,7 +1443,7 @@ export const confessionalOverrides:Record<string,Override>={
   "append": [
    {
     "heading": "Confessional framing",
-    "body": "God kept His Word \"pure in all ages\" (1.8). Variants show how copies were made, not that God's Word failed. No doctrine of the faith depends on a disputed reading; each is \"expressly set down or necessarily contained\" elsewhere in Scripture (1.6, 1.7)."
+    "body": "The Confession says God kept the Hebrew Old Testament and Greek New Testament pure in all ages by his singular care and providence (1.8), and that the whole counsel of God is expressly set down or necessarily contained in Scripture (1.6); what is necessary for salvation is clear somewhere in Scripture (1.7). The app’s own reading, not the Confession’s words: variants show how copies were made, not that God’s Word failed, and no essential doctrine of the faith depends on a disputed reading. The chapter’s teaching of the suffering one who bears iniquities (Isaiah 53:4–6, 11–12) is also carried by the New Testament’s use of it (Acts 8:32–35; 1 Peter 2:24). The app has not read a verse-by-verse comparison of the Great Isaiah Scroll with the Masoretic text here."
    },
    {
     "heading": "Conclusion",
@@ -1457,7 +1457,7 @@ export const confessionalOverrides:Record<string,Override>={
   "append": [
    {
     "heading": "Confessional framing",
-    "body": "God kept His Word \"pure in all ages\" (1.8). Variants show how copies were made, not that God's Word failed. No doctrine of the faith depends on a disputed reading; each is \"expressly set down or necessarily contained\" elsewhere in Scripture (1.6, 1.7)."
+    "body": "The Confession says God kept the Hebrew Old Testament and Greek New Testament pure in all ages by his singular care and providence (1.8), and that the whole counsel of God is expressly set down or necessarily contained in Scripture (1.6); what is necessary for salvation is clear somewhere in Scripture (1.7). The app’s own reading, not the Confession’s words: variants show how copies were made, not that God’s Word failed, and no essential doctrine of the faith depends on a disputed reading. Readers judge this passage differently, and the app does not settle it. Forgiveness for the repentant and Christ’s authority to judge are taught elsewhere (Luke 7:47–50; John 3:17–18; John 5:22). Reformed readers differ on which Greek text to use (critical text, Majority Text, Confessional Text); see NT textual criticism method."
    },
    {
     "heading": "Conclusion",
@@ -1471,7 +1471,7 @@ export const confessionalOverrides:Record<string,Override>={
   "append": [
    {
     "heading": "Confessional framing",
-    "body": "God kept His Word \"pure in all ages\" (1.8). Variants show how copies were made, not that God's Word failed. No doctrine of the faith depends on a disputed reading; each is \"expressly set down or necessarily contained\" elsewhere in Scripture (1.6, 1.7)."
+    "body": "The Confession says God kept the Hebrew Old Testament and Greek New Testament pure in all ages by his singular care and providence (1.8), and that the whole counsel of God is expressly set down or necessarily contained in Scripture (1.6); what is necessary for salvation is clear somewhere in Scripture (1.7). The app’s own reading, not the Confession’s words: variants show how copies were made, not that God’s Word failed, and no essential doctrine of the faith depends on a disputed reading. Faith before baptism does not rest on this verse alone (Acts 2:38; 8:12; 16:31–34; Matthew 28:19–20). The 1689 teaches believer’s baptism in chapter 29. Reformed readers differ on which Greek text to use (critical text, Majority Text, Confessional Text); see NT textual criticism method."
    },
    {
     "heading": "Conclusion",
@@ -1485,7 +1485,7 @@ export const confessionalOverrides:Record<string,Override>={
   "append": [
    {
     "heading": "Confessional framing",
-    "body": "God kept His Word \"pure in all ages\" (1.8). Variants show how copies were made, not that God's Word failed. No doctrine of the faith depends on a disputed reading; each is \"expressly set down or necessarily contained\" elsewhere in Scripture (1.6, 1.7)."
+    "body": "The Confession says God kept the Hebrew Old Testament and Greek New Testament pure in all ages by his singular care and providence (1.8), and that the whole counsel of God is expressly set down or necessarily contained in Scripture (1.6); what is necessary for salvation is clear somewhere in Scripture (1.7). The app’s own reading, not the Confession’s words: variants show how copies were made, not that God’s Word failed, and no essential doctrine of the faith depends on a disputed reading. Whichever reading is chosen, the incarnation and deity of Christ are taught in John 1:1, 14, Colossians 2:9 and Hebrews 1:3. Reformed readers differ on which Greek text to use (critical text, Majority Text, Confessional Text); see NT textual criticism method."
    },
    {
     "heading": "Conclusion",
@@ -1499,7 +1499,7 @@ export const confessionalOverrides:Record<string,Override>={
   "append": [
    {
     "heading": "Confessional framing",
-    "body": "God kept His Word \"pure in all ages\" (1.8). Variants show how copies were made, not that God's Word failed. No doctrine of the faith depends on a disputed reading; each is \"expressly set down or necessarily contained\" elsewhere in Scripture (1.6, 1.7)."
+    "body": "The Confession says God kept the Hebrew Old Testament and Greek New Testament pure in all ages by his singular care and providence (1.8), and that the whole counsel of God is expressly set down or necessarily contained in Scripture (1.6); what is necessary for salvation is clear somewhere in Scripture (1.7). The app’s own reading, not the Confession’s words: variants show how copies were made, not that God’s Word failed, and no essential doctrine of the faith depends on a disputed reading. Christ’s true humanity and his agony do not rest on these verses alone (Matthew 26:37–38; Mark 14:33–34; Hebrews 5:7–8). Reformed readers differ on which Greek text to use (critical text, Majority Text, Confessional Text); see NT textual criticism method."
    },
    {
     "heading": "Conclusion",
@@ -1513,7 +1513,7 @@ export const confessionalOverrides:Record<string,Override>={
   "append": [
    {
     "heading": "Confessional framing",
-    "body": "God kept His Word \"pure in all ages\" (1.8). Variants show how copies were made, not that God's Word failed. No doctrine of the faith depends on a disputed reading; each is \"expressly set down or necessarily contained\" elsewhere in Scripture (1.6, 1.7)."
+    "body": "The Confession says God kept the Hebrew Old Testament and Greek New Testament pure in all ages by his singular care and providence (1.8), and that the whole counsel of God is expressly set down or necessarily contained in Scripture (1.6); what is necessary for salvation is clear somewhere in Scripture (1.7). The app’s own reading, not the Confession’s words: variants show how copies were made, not that God’s Word failed, and no essential doctrine of the faith depends on a disputed reading. The praise of the kingdom, power and glory is found elsewhere in Scripture (1 Chronicles 29:11; Psalm 145:11–13; Revelation 5:13). The petitions of the prayer stand either way. Reformed readers differ on which Greek text to use (critical text, Majority Text, Confessional Text); see NT textual criticism method."
    },
    {
     "heading": "Conclusion",
@@ -1527,7 +1527,7 @@ export const confessionalOverrides:Record<string,Override>={
   "append": [
    {
     "heading": "Confessional framing",
-    "body": "God kept His Word \"pure in all ages\" (1.8). Variants show how copies were made, not that God's Word failed. No doctrine of the faith depends on a disputed reading; each is \"expressly set down or necessarily contained\" elsewhere in Scripture (1.6, 1.7)."
+    "body": "The Confession says God kept the Hebrew Old Testament and Greek New Testament pure in all ages by his singular care and providence (1.8), and that the whole counsel of God is expressly set down or necessarily contained in Scripture (1.6); what is necessary for salvation is clear somewhere in Scripture (1.7). The app’s own reading, not the Confession’s words: variants show how copies were made, not that God’s Word failed, and no essential doctrine of the faith depends on a disputed reading. Whichever reading is chosen, God’s sovereign ordering of the nations is taught in Acts 17:26 and Daniel 4:35."
    },
    {
     "heading": "Conclusion",
@@ -1541,7 +1541,7 @@ export const confessionalOverrides:Record<string,Override>={
   "append": [
    {
     "heading": "Confessional framing",
-    "body": "God kept His Word \"pure in all ages\" (1.8). Variants show how copies were made, not that God's Word failed. No doctrine of the faith depends on a disputed reading; each is \"expressly set down or necessarily contained\" elsewhere in Scripture (1.6, 1.7)."
+    "body": "The Confession says God kept the Hebrew Old Testament and Greek New Testament pure in all ages by his singular care and providence (1.8), and that the whole counsel of God is expressly set down or necessarily contained in Scripture (1.6); what is necessary for salvation is clear somewhere in Scripture (1.7). The app’s own reading, not the Confession’s words: variants show how copies were made, not that God’s Word failed, and no essential doctrine of the faith depends on a disputed reading. The piercing of the Messiah is also taught in Zechariah 12:10 and John 19:34–37; 20:25–27, so the doctrine does not rest on this one phrase."
    },
    {
     "heading": "Conclusion",
@@ -1555,7 +1555,7 @@ export const confessionalOverrides:Record<string,Override>={
   "append": [
    {
     "heading": "Confessional framing",
-    "body": "God kept His Word \"pure in all ages\" (1.8). Variants show how copies were made, not that God's Word failed. No doctrine of the faith depends on a disputed reading; each is \"expressly set down or necessarily contained\" elsewhere in Scripture (1.6, 1.7)."
+    "body": "The Confession says God kept the Hebrew Old Testament and Greek New Testament pure in all ages by his singular care and providence (1.8), and that the whole counsel of God is expressly set down or necessarily contained in Scripture (1.6); what is necessary for salvation is clear somewhere in Scripture (1.7). The app’s own reading, not the Confession’s words: variants show how copies were made, not that God’s Word failed, and no essential doctrine of the faith depends on a disputed reading. The differences are of length and arrangement. The book’s main teaching, such as God’s judgment and the new covenant (Jeremiah 31:31–34; Hebrews 8:8–12), is in both forms."
    },
    {
     "heading": "Conclusion",
