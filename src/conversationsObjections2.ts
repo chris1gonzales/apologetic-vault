@@ -132,4 +132,28 @@ turns:[
 ending:{strong:"He sees that Paul’s own texts and background answer the mystery-religion claim better than he thought and agrees to read Romans 6.",repaired:"He still wonders about the parallels but agrees to read 1 Corinthians 2 and Galatians 2.",closed:"He says it is all borrowed. You can offer to read the texts together another time."},
 debrief:["Say what you have not read: the mystery-cult sources were not read here.","The argument is Machen’s (1921), read in parts of chs. V and VII. Credit him by name and date.","Keep Machen’s sacramental reading apart from the 1689 chapter 29 wording.","Use Philippians 3:5, 1 Corinthians 1:17, 2, 15:1–7, Galatians 2:21, Romans 6 (KJV)."],
 scripture:["Philippians 3:5","1 Corinthians 1:17","1 Corinthians 2:6–16","Romans 6:3–11","Galatians 2:21"],study:"expanded-romans-3-21-26-justification-and-propitiation",sources:[S.kjvText,S.machenOPR,S.lbc1689]}
+,
+{id:"cv-ob-12",ism:"objections",title:"“Take a staff, or take no staff?”",persona:"Coworker who keeps a list of Gospel contradictions and starts with this one",level:2,
+opener:"Your coworker says Mark lets the disciples take a staff and Matthew and Luke forbid it, so the Gospels flatly disagree about what Jesus told the Twelve.",
+turns:[
+{say:"Mark 6:8 says take a staff. Matthew 10:10 and Luke 9:3 say take no staff. That is a straight contradiction.",who:["calvin","gill"],
+ a:{t:"Let me read the three. Mark 6:8 (KJV): take nothing for the journey, save a staff only. Matthew 10:10: nor yet staves. Luke 9:3: neither staves. Calvin treated it as an apparent contradiction over the word. In his reading, Matthew and Luke mean a staff that would burden the carrier, and Mark means a walking stick that supports a traveller. Gill takes the same line: a staff to lean on is allowed, but staves for defence are not. I have only read page excerpts of both, so check them in full.",f:"You read the three verses, named Calvin and Gill, and said you had only seen excerpts."},
+ b:{t:"The Gospels were written years apart, so details drift.",f:"It gives away the point and ignores the verses.",push:"So one of them is wrong."},
+ c:{t:"There are no contradictions in the Bible, end of story.",f:"True to the faith, but with no reading it sounds like a dodge.",push:"Then explain it."},
+ fix:{t:"Let me read all three and show you how the older Reformed commentators handled the staff.",f:"A better start."}},
+{say:"Calvin is just making up a meaning to rescue it. Why would one Greek word mean two things?",who:["calvin"],
+ a:{t:"Fair challenge. Calvin does not stop at the word. He says the command is about travelling light: the ban is on burdensome baggage, not on every piece of gear. He notes that travellers carried a staff, and he cites Jacob crossing the Jordan with his staff. He also says this was an instruction for that mission, not a rule for every journey. I am relying on a page summary of him. I would confirm all of that in the full text before I quote him.",f:"You answered the objection with Calvin’s reasoning, not just the word, and again said what you had not read."},
+ b:{t:"Greek words always mean one thing.",f:"Not true, and he can check a lexicon.",push:"Which lexicon says so?"},
+ c:{t:"You just have to trust the commentators.",f:"Pointing to authority instead of the text.",push:"That is not an argument."},
+ fix:{t:"You are right to press. The words are not the only support; the point of the command is the other half.",f:"A fair restart."}},
+{say:"Fine. But what does it matter whether he took a stick? Why does the Bible say it three ways?",
+ a:{t:"The matter is the point of the command, which all three share: the Twelve were to go out without gathering supplies and without paying for their work, because the labourer is worthy of his meat (Matthew 10:10). Luke 22:35 has Jesus asking afterwards whether they lacked anything, and they said nothing. The Confession says Scripture is not all alike plain, but what is necessary for salvation is clear (1689 1.7). The staff is a small detail and the command is clear.",f:"You went to the shared command, Luke 22:35, and Scripture’s own words, then used the 1689 as support."},
+ b:{t:"It doesn’t matter at all.",f:"True of salvation, but he asked a fair question.",push:"Then why include it?"},
+ c:{t:"The Gospel writers each wanted their own angle.",f:"A guess, and it sounds as if you doubt their agreement.",push:"So they disagreed."},
+ fix:{t:"Let me say what all three agree on: no gathering of supplies, trust the Lord to provide.",f:"A good return to the text."}}
+],
+ending:{strong:"He still thinks the wording is awkward, but he sees how the three verses can be read together and asks about the sandals next.",repaired:"He accepts that the verses can be read together and wants to see Calvin’s note.",closed:"He says the writers contradict each other and drops the subject."},
+debrief:["Read all three verses with him: Mark 6:8, Matthew 10:10, Luke 9:3 (KJV); Luke 10:4 and 22:35 for the context.","The usual Reformed explanation: a travelling staff already in hand (Mark) against staves procured or carried for defence or burden (Matthew, Luke). Calvin and Gill are Secondary here; Poole is named, not read.","Say what you have not read: Calvin and Gill were seen as excerpts only, and the sandals difference was not checked.","Scripture first; the 1689 (1.7) is support only, and it does not rule on this detail."],
+scripture:["Mark 6:8–9","Matthew 10:9–10","Luke 9:3","Luke 10:4","Luke 22:35"],study:"expanded-scripture-preservation-in-christianity-and-islam",sources:[S.kjvText,S.calvinStaff,S.gillStaff,S.pooleStaff,S.lbc1689]}
+
 ];
