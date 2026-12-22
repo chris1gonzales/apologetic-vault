@@ -29,3 +29,7 @@
 
 .vl-tblwrap{overflow-x:auto;margin:8px 0}.vl-tbl{border-collapse:collapse;width:100%;font-size:.88rem}.vl-tbl th,.vl-tbl td{border:1px solid #bfa66c55;padding:6px 8px;text-align:left;vertical-align:top}.vl-tbl thead th{background:#bfa66c1c}
 .ib-secondary{background:#3a3417;color:#e8d48a}.ib-verify{background:#3a1f17;color:#f0a98f}.ib-advocate{background:#2a1f3a;color:#c9aef0}
+
+.vl-option.right{border-color:#3f9b6b;background:rgba(63,155,107,.14)}
+.vl-option.wrong{border-color:#c0504d;background:rgba(192,80,77,.12)}
+.vl-option:disabled{cursor:default}
