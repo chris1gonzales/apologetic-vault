@@ -138,3 +138,31 @@ const PHF=PHR.map(g=>({h:g.h.map(fold),r:(g.r||[]).map(fold)})).map(g=>({...g,hr
 export function expandQuery(q:string){const fq=fold(q.toLowerCase()).trim();const out=new Set<string>();for(const g of PHF){for(const [t,re] of g.hr){if(!re.test(fq))continue;const isHead=g.h.includes(t);const targets=isHead?[...g.h,...g.r]:g.h;for(const u of targets)if(u!==t)out.add(fq.replace(re,(_m,a,b)=>a+u+b))}}out.delete(fq);return [...out].slice(0,8)}
 export function run(all:Entry[],q:string,area:string):Hit[]{const base=runOne(all,q,area);const ex=expandQuery(q);if(!ex.length)return base;const best=new Map<Entry,Hit>();for(const h of base)best.set(h.e,h);for(const x of ex){for(const h of runOne(all,x,area)){const sc=h.score*0.85;const o=best.get(h.e);if(!o||(o.part&&!h.part)||(o.part===h.part&&sc>o.score))best.set(h.e,{...h,score:sc})}}const full:Hit[]=[],part:Hit[]=[];for(const h of best.values())(h.part?part:full).push(h);full.sort((a,b)=>b.score-a.score);part.sort((a,b)=>b.score-a.score);return [...full,...part.slice(0,60)]}
 export function snippet(e:Entry,q:string){const toks=tokens(q);const xl=e.x.toLowerCase();let at=-1;for(const w of toks){const i=xl.indexOf(w);if(i>=0&&(at<0||i<at))at=i}if(at<0)return e.x.slice(0,170);const s=Math.max(0,at-60);return (s>0?'…':'')+e.x.slice(s,s+190)+(s+190<e.x.length?'…':'')}
+
+// ---- Typo tolerance and "Did you mean" (3.138) ----
+type Vocab={words:string[];freq:Map<string,number>;n:number};
+let vocabCache:Vocab|null=null;
+function getVocab(all:Entry[]):Vocab{
+if(vocabCache&&vocabCache.n===all.length)return vocabCache;
+const freq=new Map<string,number>();
+for(const e of all){const el=(e.f??=fold(e.l));for(const w of el.split(/[^\p{L}\p{N}']+/u)){if(w.length<4||w.length>24||/\d/.test(w))continue;freq.set(w,(freq.get(w)||0)+1)}}
+const words=[...freq.keys()].sort();
+vocabCache={words,freq,n:all.length};return vocabCache}
+function hasPrefix(words:string[],p:string){let lo=0,hi=words.length;while(lo<hi){const m=(lo+hi)>>1;if(words[m]<p)lo=m+1;else hi=m}return lo<words.length&&words[lo].startsWith(p)}
+function osa(a:string,b:string,max:number){
+if(Math.abs(a.length-b.length)>max)return max+1;
+const n=a.length,m=b.length;let p2:number[]=[],p1:number[]=[],c:number[]=[];
+for(let j=0;j<=m;j++)p1[j]=j;
+for(let i=1;i<=n;i++){c=[i];let best=i;for(let j=1;j<=m;j++){const cost=a[i-1]===b[j-1]?0:1;let v=Math.min(p1[j]+1,c[j-1]+1,p1[j-1]+cost);if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])v=Math.min(v,p2[j-2]+1);c[j]=v;if(v<best)best=v}if(best>max)return max+1;p2=p1;p1=c}
+return p1[m]}
+function fixWord(v:Vocab,w:string):string|null{
+if(w.length<4||/\d/.test(w)||STOP.has(w))return null;
+if(v.freq.has(w)||hasPrefix(v.words,w))return null;
+const max=w.length>=7?2:1;let best:string|null=null,bd=99,bf=0;
+for(const c of v.words){if(Math.abs(c.length-w.length)>max)continue;const d=osa(w,c,max);if(d>max)continue;const f=v.freq.get(c)||0;if(d<bd||(d===bd&&f>bf)){best=c;bd=d;bf=f}}
+return best}
+export function didYouMean(all:Entry[],q:string):string|null{
+const toks=tokens(q);if(!toks.length)return null;
+const v=getVocab(all);let changed=false;
+const out=toks.map(w=>{const f=fixWord(v,w);if(f){changed=true;return f}return w});
+return changed?out.join(' '):null}
