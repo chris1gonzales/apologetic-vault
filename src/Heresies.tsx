@@ -1,9 +1,12 @@
-import {useMemo,useState} from 'react';
+import {useEffect,useMemo,useState} from 'react';
+import {takeKey} from './searchHint';
 import {Search} from 'lucide-react';
 import {RefsText} from './bibleLink';
 import {heresies,hAreas,covered} from './heresiesData';
 import './otherTeachings.css';
 export default function Heresies({nav}:{nav:(p:any)=>void}){
+const [openId]=useState(()=>takeKey('heresies'));
+useEffect(()=>{if(!openId)return;const t=[100,500].map(ms=>setTimeout(()=>document.getElementById('h-'+openId)?.scrollIntoView({block:'start',behavior:'smooth'}),ms));return()=>t.forEach(clearTimeout)},[openId]);
 const [kind,setKind]=useState<'All'|'heresy'|'error'>('All');const [era,setEra]=useState<'All'|'Historical'|'Current'>('All');const [area,setArea]=useState('All');const [q,setQ]=useState('');
 const words=q.toLowerCase().split(/\s+/).filter(Boolean);
 const shown=useMemo(()=>heresies.filter(h=>(kind==='All'||(kind==='error')===!!h.kind)&&(era==='All'||h.era===era)&&(area==='All'||h.area===area)&&words.every(w=>(h.name+' '+h.teaching+' '+h.who+' '+h.scripture+' '+h.answer+' '+h.opponents).toLowerCase().includes(w))),[kind,era,area,q]);
@@ -18,7 +21,7 @@ return <div className="ot"><div className="page-head"><span className="eyebrow">
 <div className="ot-chips"><button className={area==='All'?'active':''} onClick={()=>setArea('All')}>All topics</button>{hAreas.map(a=><button key={a} className={area===a?'active':''} onClick={()=>setArea(a)}>{a} <span>{heresies.filter(h=>h.area===a).length}</span></button>)}</div>
 <p className="hint">{shown.length} of {heresies.length} entries</p>
 <div className="ot-list">{shown.length===0&&<p className="empty">No entries match. <button type="button" className="text-btn" onClick={()=>{setQ('');setKind('All');setEra('All');setArea('All')}}>Clear filters</button></p>}
-{shown.map((h,i)=><details className="ot-card" key={h.id} open={i===0&&!q&&era==='All'&&area==='All'}><summary><span className="ot-title"><strong>{h.name}</strong><small>{h.kind?'Doctrinal error · ':'Heresy · '}{h.era} · {h.area} · {h.when}</small></span><span className={'ot-badge '+(h.badge==='checked'?'ot-checked':'ot-verify')}>{h.badge==='checked'?'Checked':'Verify'}</span></summary>
+{shown.map((h,i)=><details className="ot-card" id={'h-'+h.id} key={h.id} open={openId?h.id===openId:i===0&&!q&&era==='All'&&area==='All'}><summary><span className="ot-title"><strong>{h.name}</strong><small>{h.kind?'Doctrinal error · ':'Heresy · '}{h.era} · {h.area} · {h.when}</small></span><span className={'ot-badge '+(h.badge==='checked'?'ot-checked':'ot-verify')}>{h.badge==='checked'?'Checked':'Verify'}</span></summary>
 <div className="ot-body"><h3>What it taught</h3><p>{h.teaching}</p><h3>Who held it</h3><p>{h.who}</p>
 <h3>Scripture</h3><p><RefsText t={h.scripture}/></p><h3>The answer from Scripture</h3><p>{h.answer}</p>
 <h3>Supporting confession</h3><p>{h.confession}</p><h3>Opponents</h3><p>{h.opponents}</p><h3>How it was settled</h3><p>{h.settled}</p><p className="hint">{h.read}</p></div></details>)}</div>

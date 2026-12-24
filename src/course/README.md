@@ -1,4 +1,4 @@
-# Learning path (v3.139)
+# Learning path (v3.141)
 
 Self-contained section of the Study course. Rules that keep it separable as its own app later:
 

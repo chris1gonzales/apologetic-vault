@@ -3,6 +3,8 @@ type Go={page:string;title:string;tab?:string;key?:string;hd?:string};
 type Item={title:string;where:string;since:string;go:Go};
 const CARD='torahQuran';
 export const whatsNew:Item[]=[
+{title:'A search result for a heresy or doctrinal error now opens the Heresies page at that card, already expanded',where:'Search',since:'3.141',go:{page:'heresies',title:'Heresies and doctrinal errors'}},
+{title:'Search now finds the Heresies page (all 21 entries), and whole-word matches rank above matches buried inside other words, so “Gnosticism” no longer drowns in “Agnosticism”',where:'Search',since:'3.140',go:{page:'search',title:'Search'}},
 {title:'Heresies page now includes doctrinal errors: middle knowledge, conditional election, eternal functional subordination, eternal justification, antinomianism, dispensational two-peoples teaching and Federal Vision (filter by Heresies or Doctrinal errors)',where:'Heresies',since:'3.139',go:{page:'heresies',title:'Heresies and doctrinal errors'}},
 {title:'Search now forgives misspellings: “Did you mean…?” offers the closest word in the app, and close matches are shown too',where:'Search',since:'3.138',go:{page:'search',title:'Search'}},
 {title:'Gnosticism now has its own entry on the Heresies page (the lesser creator, secret knowledge, salvation by gnosis), and the old combined card is now Docetism only, with the two linked by name',where:'Theology and history › Heresies',since:'3.137',go:{page:'heresies',title:'Heresies'}},
